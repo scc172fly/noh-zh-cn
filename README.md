@@ -1,5 +1,7 @@
 # NOH 简体中文语言包与单机练习工具
 
+**[打开 HoN 中文资料站](https://scc172fly.github.io/noh-chinese-site/)**
+
 针对 Heroes of Newerth Reborn 0.13.5 的简中翻译、资源包构建脚本，以及 Windows 单机练习启动器源码。
 
 ## 构建简体中文语言包
@@ -18,6 +20,6 @@ offline/source/ 保存 Windows 选图启动器源码、英雄名称表及同步�
 
 英雄名称以中文资料站的英雄详情页标题为准。先构建资料站，然后将它的根目录、现有练习语言资源包和输出文件路径交给 offline/source/sync_hero_names.py。同步工具会核对游戏实体名称与练习列表名称，并更新 hero-names.tsv。
 
-[NOH 中文资料站](https://github.com/scc172fly/noh-chinese-site)
+[资料站源码与构建说明](https://github.com/scc172fly/noh-chinese-site)
 
 游戏客户端、游戏引擎及地图资源由原权利人保有权利。仓库包含翻译和工具的维护文件。
