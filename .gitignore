@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+/.install-test-*/
+*.jz
+*.zip
+*.exe
+*.dll
+*.pdb
+*.log
+/.venv/
+/offline/bin/
+/offline/data/
+.env
+.env.*

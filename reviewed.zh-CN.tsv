@@ -1,0 +1,777 @@
+interface	DIVIDE	小键盘 /
+interface	general_afk	暂离
+interface	options_submen_faq	常见问题
+interface	game_scores_label_k	击杀
+interface	game_scores_label_d	死亡
+interface	game_scores_label_a	助攻
+interface	game_scores_label_tab_k	击杀
+interface	game_scores_label_tab_d	死亡
+interface	game_scores_label_tab_a	助攻
+interface	game_shop_label_agi	敏捷
+interface	game_shop_label_str	力量
+interface	game_shop_label_int	智力
+interface	game_label_ally_level	级
+interface	gamechat_indicate_all	全体
+interface	endstats_label_hk	击杀
+interface	endstats_label_d	死亡
+interface	endstats_label_ck	补刀
+interface	endstats_label_cd	反补
+interface	endstats_label_xp_min	经验/分钟
+interface	player_stats_experience_per_minute	每分钟经验
+interface	player_stats_actions_per_minute	每分钟操作
+interface	player_stats_gold_per_minute	每分钟金币
+interface	compendium_attrib_types	力量/敏捷/智力
+interface	compendium_melee_range	近战/远程
+interface	compendium_m_cks	补刀
+interface	compendium_m_cds	反补
+interface	compendium_m_xpm	经验/分钟
+interface	ladder_fieldshort_acc_concedes	投降
+interface	ladder_fieldshort_acc_herokills	击杀
+interface	ladder_fieldshort_acc_herokillsgold	击杀金币
+interface	ladder_fieldshort_acc_teamcreepkills	小兵击杀
+interface	ladder_fieldshort_acc_teamcreepdmg	小兵伤害
+interface	ladder_fieldshort_acc_teamcreepexp	小兵经验
+interface	ladder_fieldshort_acc_teamcreepgold	小兵金币
+interface	ladder_fieldshort_acc_expPerMin	经验/分钟
+interface	ladder_fieldshort_acc_wardsPerGame	守卫/局
+interface	ladder_fieldshort_acc_consumablesPerGame	消耗品/局
+interface	ladder_fieldshort_acc_expPerGame	经验/局
+interface	ladder_fieldshort_acc_goldPerGame	金币/局
+interface	ladder_fieldshort_acc_goldPerMin	金币/分钟
+interface	ladder_fieldshort_acc_spentPerMin	消费/分钟
+interface	ladder_fieldshort_acc_deniesPerMin	反补/分钟
+interface	ladder_fieldshort_acc_deniesPerGame	反补/局
+interface	ladder_fieldshort_acc_buildingsPerGame	建筑/局
+interface	specui_xp	经验/分钟
+interface	specui_gm	金币/分钟
+interface	specui_tab_gpm	金币/分钟
+interface	specui_tab_xpm	经验/分钟
+interface	tpp_daynight	昼夜
+interface	server_quit_viewstreaming_confirm	确定
+interface	shop_maxstock	满库存
+interface	plinko_ticket_redemption	兑换\n门票
+interface	store_equip_error_dismiss	确定
+interface	report_ui_ok	确定
+interface	player_stats_tabs_ladder	普\\n通\\n排\\n行\\n榜\\n \\n
+interface	player_stats_tabs_ladder2	休\\n闲\\n排\\n行\\n榜\\n \\n
+interface	player_stats_tabs_questladder	任\\n务\\n排\\n行\\n榜\\n
+interface	player_stats_tabs_stats	玩\\n家\\n统\\n计\\n \\n
+interface	player_stats_tabs_codexlevelladder	图\\n鉴\\n排\\n行\\n榜\\n
+interface	player_stats_tabs_strikerladder	强\\n袭\\n排\\n行\\n榜\\n \\n \\n \\n
+interface	player_stats_tabs_masteryladder	专\\n精\\n排\\n行\\n榜\\n \\n \\n
+client_messages	chat_whisper_buddies	^066〈已私聊好友〉{message}
+client_messages	chat_whisper_to_buddies	^099〈{sender} 私聊了好友〉{message}
+client_messages	chat_kicked	^279* 你已被踢出频道「^990{channel}^279」，操作者为 ^990{kicker}^279。
+client_messages	chat_channel_banned	^279* 你已被禁止进入频道「^990{channel}^279」，操作者为 ^990{banner}^279。
+client_messages	chat_unbanned	^279* 你在频道「^990{channel}^279」的封禁已解除，操作者为 ^990{unbanner}^279。
+client_messages	chat_promote_success	^279* ^990{name}^279 已晋升为 ^990{rank}^279，操作者为 ^990{promoter}^279。
+client_messages	chat_demote_success	^279* ^990{name}^279 已降为 ^990{rank}^279，操作者为 ^990{demoter}^279。
+client_messages	chat_invited_to_game	^900* {inviter} 邀请你加入对局「{gamename}」。
+client_messages	chat_command_help_whisper	^279*^707 /whisper <nickname> <message>^279　向指定玩家发送私聊。
+client_messages	chat_command_help_reply	^279*^707 /reply <message>^279　回复最近收到的私聊。
+client_messages	chat_command_help_buddy	^279*^707 /friend <command> <arguments>^279　管理好友。
+client_messages	chat_command_help_clan	^279*^707 /clan <command> <arguments>^279　管理战队。
+client_messages	chat_command_help_join	^279*^707 /join <channel> "password"^279　加入指定频道。需要密码时，请将密码放在引号中。
+client_messages	chat_command_help_clear	^279*^707 /clear^279　清除聊天记录。
+client_messages	chat_command_help_invite	^279*^707 /invite <user>^279　邀请指定玩家加入当前对局。
+client_messages	chat_command_help_whois	^279*^707 /whois <user>^279　查看指定玩家的信息。
+client_messages	chat_command_help_stats	^279*^707 /stats <user> [pop]^279　查看指定玩家的统计数据。可加 pop 展开统计面板。
+client_messages	chat_command_help_joingame	^279*^707 /joingame <type> <param>^279　加入对局。
+client_messages	chat_command_help_topic	^279*^707 /topic [topic]^279　查看或设置当前频道的主题。
+client_messages	chat_command_help_kick	^279*^707 /kick <user>^279　将玩家踢出频道。需要频道管理员权限。
+client_messages	chat_command_help_ban	^279*^707 /ban <user>^279　禁止指定玩家进入频道。需要频道管理员权限。
+client_messages	chat_command_help_unban	^279*^707 /unban <user>^279　解除指定玩家的频道封禁。需要频道管理员权限。
+client_messages	chat_command_help_silence	^279*^707 /silence <user> <duration>^279　禁言指定玩家 <duration> 分钟。需要频道管理员权限。
+client_messages	chat_command_help_promote	^279*^707 /promote <user>^279　提升指定玩家的频道权限。需要频道管理员权限。
+client_messages	chat_command_help_demote	^279*^707 /demote <user>^279　降低指定玩家的频道权限。需要频道管理员权限。
+client_messages	chat_command_help_banlist	^279*^707 /banlist <command> <arguments>^279　管理封禁名单。
+client_messages	chat_command_help_ignore	^279*^707 /ignore <command> <arguments>^279　管理屏蔽名单。
+client_messages	chat_command_help_ignorechat	^279*^707 /ignorechat^279　切换是否屏蔽队伍聊天或全体聊天。
+client_messages	chat_command_help_friendlychat	^279*^707 /friendlychat^279　切换是否屏蔽好友和战队成员以外玩家的消息。
+client_messages	chat_command_help_notes	^279*^707 /notes <command> <arguments>^279　管理备注。
+client_messages	chat_command_help_auth	^279*^707 /auth <command> <arguments>^279　管理频道准入名单。需要频道管理员权限。
+client_messages	chat_command_help_password	^279*^707 /password <password>^279　设置当前频道的密码。需要频道管理员权限。
+client_messages	chat_command_help_password_clear	^279*^707 /password^279　清除当前频道的密码。需要频道管理员权限。
+client_messages	chat_command_help_roll	^279*^707 /roll <low> <high>^279　从给定范围随机抽取一个整数（允许的范围为 1 至 32,767）。
+client_messages	chat_command_help_emote	^279*^707 /emote <message>^279　以你的用户名发出动作消息。
+client_messages	chat_command_help_time	^279*^707 /time^279　显示当前系统时间。
+client_messages	chat_command_help_ping	^279*^707 /ping^279（仅限对局内）　显示当前到游戏服务器的延迟。
+client_messages	chat_command_help_matchup	^279*^707 /matchup^279（仅限对局内）　显示对局玩家的队伍、名字、颜色和英雄。
+client_messages	chat_command_help_gameinfo	^279*^707 /gameinfo^279（仅限对局内）　显示当前对局信息。
+client_messages	chat_command_help_available	^279*^707 /available^279　将聊天状态切换为在线。
+client_messages	chat_command_help_afk	^279*^707 /afk <afk message>^279　切换暂离状态，并用指定消息自动回复私聊。
+client_messages	chat_command_help_dnd	^279*^707 /dnd <dnd message>^279　切换勿扰状态。开启时拦截私聊，并用指定消息自动回复。
+client_messages	chat_command_help_weather	^279*^707 /weather^279（仅限对局内）　设置天气效果。
+game_messages	ping_ext_alt_shop_item_lack_of_gold	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：还差 ^y{param} 金币^*才能购买 ^667{item}^*。
+game_messages	ping_ext_alt_inventory_item_cooldown	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：^667{item}^*还有 ^y{param} 秒^*冷却完毕。
+game_messages	ping_ext_alt_inventory_item_lack_of_mana	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：使用 ^667{item}^* 还差 ^379{param}^* 点法力值。
+game_messages	ping_ext_alt_ability_cooldown	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：^o{ability}^*还有 ^y{param} 秒^*冷却完毕。
+game_messages	ping_ext_alt_ability_lack_of_mana	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：施放 ^o{ability}^* 还差 ^379{param}^* 点法力值。
+game_messages	ping_ext_alt_game_time	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：对局已进行 ^y{totalGameTime}^*，当前为{currentTimeOfDay}。距{otherTimeOfDay}还有 ^y{remainingTime}^*。
+game_messages	ping_ext_alt_buyback_enough_gold	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：我有 ^y{param}^* 金币，可以买活。
+game_messages	ping_ext_alt_buyback_lack_of_gold	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：我有 ^y{param}^* 金币，无法买活。
+game_messages	ping_ext_alt_buyback_info_enoughgold	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：我有 ^y{param}^* 金币，可以买活（剩余 {remaining_buybacks} 次）。
+game_messages	ping_ext_alt_buyback_info_shortofgold	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：我有 ^y{param}^* 金币，买活还差 ^y{remaining_gold} 金币^*。
+game_messages	ping_ext_alt_buyback_info_zeroleft	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：我有 ^y{param}^* 金币，买活次数已用完。
+game_messages	ping_ext_alt_scoreboard_bounty	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：^199{hero_name}^*的赏金为 ^o{bounty}^*。
+game_messages	ping_ext_alt_scoreboard_boss_respawn_time	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：孔戈尔将在 {boss_respawn_time} 后重生。
+game_messages	ping_ext_alt_scoreboard_boss_respawn_time_alive	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：孔戈尔存活。
+game_messages	ping_ext_alt_scoreboard_boss2_respawn_time	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：凤凰将在 {boss_respawn_time} 后重生。
+game_messages	ping_ext_alt_scoreboard_boss2_respawn_time_alive	{account_color}{player_name}^*^; {player_color}({player_hero_name})^*：凤凰存活。
+game_messages	masters_legacy_target_applied	{account1_color}{player1}^*^; 将^g大师的传承^*授予了^r你^*！
+bot_messages	glhf2	祝大家好运，玩得开心！
+bot_messages	ggwp2	精彩的一局，大家打得好！
+interface_test_suite	test_server_max	最大
+entities	ImmunityType_BossImmunity	首领免疫
+entities	TargetScheme_all_other_nonboss_units	所有非首领单位
+entities	TargetScheme_boss	首领单位
+entities	TargetScheme_other_bosses	其他首领单位
+entities	TargetScheme_enemy_nonboss_units	非首领敌人
+entities	TargetScheme_enemy_nonboss_npc_units	敌方非首领 NPC
+entities	TargetScheme_nonboss_organic_enemy_units	敌方生物单位
+entities	Popup_multicast	{value} 倍多重施法！
+entities	Ability_Artillery1_name	远程导弹（LRM）
+entities	State_Artillery_Ability1_name	远程导弹（LRM）
+entities	Mode_MidWars_Beta	中路乱斗测试版
+entities	State_MidWarsBeta_name	中路乱斗测试版
+entities	Item_TeleportationStone_name:Teleport.TP-800	传送石 TP-800 型
+entities	Item_TeleportationStone_MidWars_name:Teleport.TP-800	传送石 TP-800 型
+entities	Item_TeleportationStone_description_simple	引导 4 秒后，^o传送至目标建筑^*。\n\n摧毁目标区域内的树木。传送石的引导不会被沉默打断，但会被禁用物品的效果打断。\n\n冷却结束后，使用会消耗金币。金币消耗随时间降低。
+entities	Item_TeleportationStone_description_simple:tp_gold_cost_active	^r消耗与充能层数相同的金币才能使用。^*消耗每秒降低 1 金币。\n\n引导 4 秒后，^o传送至目标建筑^*。\n\n摧毁目标区域内的树木。传送石的引导不会被沉默打断，但会被禁用物品的效果打断。\n\n冷却结束后，使用会消耗金币。金币消耗随时间降低。
+entities	Item_TeleportationStone_IMPACT_effect	引导 4 秒后，^o传送至目标建筑^*。\n\n摧毁目标区域内的树木。传送石的引导不会被沉默打断，但会被禁用物品的效果打断。
+entities	Item_TeleportationStone_description_simple:alt_PostHaste	引导结束后，^o传送^*至目标^g友方单位^*或^o建筑^*，获得 ^o200 点移动速度^*，持续 ^o5 秒^*。^r引导期间目标无法行动。^*禁用物品的效果会打断引导。
+entities	Item_TeleportationStone_description_simple:alt_PegasusBoots	引导 3 秒后，^o传送^*至目标^g真实友方英雄^*、^o友方单位或建筑^*，获得 ^o200 点移动速度^*，持续 ^o5 秒^*。禁用物品的效果会打断引导。
+entities	Item_Raven_description_simple	从泉水召唤一只^o渡鸦^*，令它飞向目标树木。落地后提供 ^o1000/750 范围内的视野^*，并侦测和显形 600 范围内的^r敌方渡鸦^*。\n\n^o渡鸦^*被攻击 2 次后死亡，持续 90 秒，处于隐身状态，视为守卫。
+entities	Item_Raven_description_simple:raven_buff_offense	从泉水召唤一只^o渡鸦^*，令它飞向目标树木。落地后提供 ^o1000/750 范围内的视野^*，^g击杀 1300 范围内的敌方渡鸦^*，并侦测和显形 600 范围内的^r敌方渡鸦^*。^g击杀渡鸦会使该技能的冷却时间减少 30 秒。^*\n\n^o渡鸦^*被攻击 2 次后死亡，持续 90 秒，处于隐身状态，视为守卫。
+entities	Item_Raven_description_simple:raven_buff_defense	从泉水召唤一只^o渡鸦^*，令它飞向目标树木。落地后提供 ^o1000/750 范围内的视野^*，并侦测和显形 600 范围内的^r敌方渡鸦^*。^g你的英雄可以侦测 1000 范围内的敌方渡鸦^*。\n\n^o渡鸦^*被攻击 2 次后死亡，持续 90 秒，处于隐身状态，视为守卫。
+entities	Item_Raven_IMPACT_effect	选定一棵树，从泉水召唤一只^o渡鸦^*并令其飞向这棵树。落地后提供 ^o1000/750 范围内的视野^*，并侦测和显形 600 范围内的^r敌方渡鸦^*。\n\n^o渡鸦^*被攻击 2 次后死亡，持续 90 秒，处于隐身状态，视为守卫。
+entities	Ability_Accursed4_description_simple	以火焰龙卷环绕自身，移除^o减益效果^*，并将^o受到的 100% 伤害转化为生命值恢复^*，持续 ^o{3,4,5} 秒^*。\n\n^g大师之杖^*将持续时间延长至 ^o{5,6,7} 秒^*，并允许在沉默或眩晕时施放此技能。
+entities	Ability_Accursed4_description_simple:ult_boost	以火焰龙卷环绕自身，移除^o减益效果^*和^g眩晕^*，并将^o受到的 100% 伤害转化为生命值恢复^*，持续 ^o{5,6,7} 秒^*。^g可在沉默或眩晕时施放^*。
+entities	Ability_Klanx1_name	B.A.N.G. 闪光弹
+entities	Ability_Klanx1_description_simple	向指定位置投掷闪光弹，短暂延迟后爆炸。\n\n面向闪光的敌人受到 ^o{70,100,130,160} 点魔法伤害^*，并受到^o逐渐衰减的 90% 移速降低和 {15,20,25,30}% 的攻击落空概率^*，持续 2 秒。未面向闪光的敌人只受到 ^o{35,50,65,80} 点魔法伤害^*。\n\n此技能可储存 ^o2 层充能^*，^o每 6 秒^*恢复一层。
+entities	Ability_Klanx2_name:ult_boost	^gH.A.W.K. 滑翔翼 2.0^*
+entities	Ability_Klanx2_description_simple	获得^o无视地形移动^*和 ^o+{5,10,15,20}% 移动速度^*，持续 {10,20,30,40} 秒。\n\n^oH.A.W.K. 滑翔翼^*生效期间，受到敌方英雄 3 次攻击后将被迫落地。\n\n右键可切换自动施放。\n\n^g大师之杖^*：迫降所需的命中次数提高至 5，持续时间延长至 {30,60,90,120} 秒。生效期间额外召唤一名^o跟班^*。
+entities	Ability_Klanx3_name:ult_boost	^g跟班*^*
+entities	Ability_Klanx3_description_simple	每次攻击时，^o跟班^*会向同一目标发射火箭，造成 ^o{30,40,50,60} 点魔法伤害^*，并对目标附近的其他敌人造成 0.33 倍伤害。\n\n^g大师之杖^*：^o跟班^*的伤害类型改为高级魔法伤害。
+entities	Ability_Klanx4_description_simple	召唤 {1,2,3} 架无人机，协同攻击 20 秒。\n\n^o第一架：^*对 3 个目标造成 30 点魔法伤害。\n^o第二架：^*造成 20 点魔法伤害，并使目标移动速度降低 20%，持续 2 秒。\n^o第三架：^*造成相当于卡兰克斯基础攻击伤害 20% 的高级魔法伤害。
+entities	Ability_Parasite1_description_simple	^o汲取^*一名敌人的精华，造成 ^o{90,150,210,270} 点魔法伤害^*，并窃取 ^o{50,75,100,125} 点移动速度^*，持续 ^o4 秒^*。
+entities	Ability_Parasite2_name:ult_boost	^g寄生*^*
+entities	Ability_Parasite2_description_simple	控制目标小兵并藏身其中，使其^o获得 {20,40,60,80} 点攻击速度、相当于寄生者等级 {2,3,4,5} 倍的伤害，以及 {25,50,75,100} 点移动速度^*。\n\n被寄生单位^o每秒失去 {2.25,1.5,0.75,0}% 最大生命值^*，并^o受到敌方玩家控制单位的伤害提高 +20%^*。\n\n可以吞噬被控制的小兵，为寄生者恢复相当于该小兵^o当前生命值 {30,40,50,60}%^* 的生命值。\n\n离开被寄生的小兵后，技能至少冷却 ^o3 秒^*。\n\n^g大师之杖^*：可以控制远古野怪。
+entities	Ability_Parasite2_Target_description_simple	杀死被寄生的小兵，为寄生者恢复相当于该小兵^o当前生命值 {30,40,50,60}%^* 的生命值。\n\n被寄生的小兵死亡时，寄生者获得 125 经验和 75 金币，寄生友方小兵时除外。若被寄生小兵在死亡前 10 秒内受到敌方队伍的伤害，敌方玩家也会平分同等数量的经验与金币。
+entities	Ability_Parasite3_description_simple	攻击或技能命中^o非首领^*单位时，使目标感染^o蚀毒^*。你受到该单位的所有伤害降低 ^o{6,12,18,24}%^*，你对其造成的所有伤害提高相同比例。\n\n你控制的寄生单位攻击目标，或你对目标施放技能时，也会施加^o蚀毒^*。
+entities	Ability_Parasite4_description_simple	扑向目标敌人，^o将自己的减益与目标的增益互换^*，造成 ^o{250,400,550} 点魔法伤害^*，并^o使其沉默 {2,3,4} 秒^*。
+entities	Ability_Pearl1_description_simple	向目标发射气泡。若目标是^o友军^*，移除其所有^o减益^*。若目标是^o敌人^*，移除其^o增益^*，造成 ^o{40} 点魔法伤害^*，并施加 ^o80% 移速降低^*，持续 0.6 秒。\n\n1.5 秒后气泡爆裂，对 400 范围内的敌方单位再次^o移除所有增益^*，造成 ^o{80,120,160,200} 点魔法伤害^*，并施加 ^o80% 移速降低^*，持续 ^o{0.6,0.9,1.2,1.5} 秒^*。
+entities	Ability_Pearl2_description_simple	向指定方向释放一个气泡，^o拖拽沿途命中的敌方英雄^*。气泡在终点爆裂，对 ^o275 范围^*内的敌人造成 ^o{90,150,210,270} 点魔法伤害^*。
+entities	Ability_Pearl3_description_simple	附近^o每有一名^*友方英雄，附近的友方英雄就获得 ^o{1.2,1.6,2.0,2.4} 点生命恢复^*。\n\n主动施放可^o立即为附近所有友军恢复^* ^o{100,150,200,250} 点生命值^*，技能冷却期间^o失去被动效果^*。
+entities	Ability_Pearl3b_description_simple	跳向目标位置，并在 0.75 秒后落地。受到伤害后，跳跃距离^o降低 50%^*，持续 3 秒。
+entities	Ability_Pearl4_description_simple	^o推开附近的敌人^*，在 1 秒的推开过程中使其眩晕。生成庇护区域，使友军^o受到区域另一侧敌人造成的所有伤害降低 {45,60,75}%^*。友军在气泡外、敌方英雄在气泡内时同样减伤。\n\n施放时，为友军^o恢复 {150,250,350} 点生命值^*。区域持续 ^o{7,8.5,10}^* 秒。\n\n^g大师之杖：^*珀尔可在首次施放后重新放置气泡一次，重新触发全部效果，治疗量为 50%。
+interface	shop_add_qb	加入快购
+interface	shop_add_qb_method	Shift＋左键
+interface	shop_remove_qb	移出快购
+interface	shop_remove_qb_method	Shift＋右键
+interface	game_label_hero_kd_hero_garena	击杀/死亡/助攻：
+interface	award_mvp	最佳选手
+entities	Ability_Klanx1_IMPACT_effect	向目标区域投掷闪光弹，短暂延迟后爆炸。\n\n面向闪光的敌人受到 ^o{70,100,130,160} 点魔法伤害^*，并受到^o逐渐衰减的 90% 移速降低和 {15,20,25,30}% 的攻击落空概率^*，持续 2 秒。未面向闪光的敌人只受到 ^o{35,50,65,80} 点魔法伤害^*。\n\n此技能可储存 2 层充能，每 6 秒恢复一层。
+entities	Ability_Klanx2_description2	^g大师之杖可强化此技能。^*\n\n^g法杖效果：^*使卡兰克斯迫降所需的命中次数提高至 5，持续时间延长至 {30,60,90,120} 秒。
+entities	Ability_Klanx2_description_simple:ult_boost	获得^o无视地形移动^*和 ^o+{5,10,15,20}% 移动速度^*，并^g召唤一名额外的跟班协助作战，持续 {30,60,90,120} 秒。^*\n\n^oH.A.W.K. 滑翔翼^*生效期间，受到敌方英雄 ^g5^* 次攻击后将被迫落地。\n\n你攻击敌人时，目标会获得你的视野，持续 2 秒。\n\n右键可切换自动施放。
+entities	Ability_Klanx2_IMPACT_effect	施放后获得^o无视地形移动^*和 ^o+{5,10,15,20}% 移动速度^*，持续 {10,20,30,40} 秒。\n\nH.A.W.K. 滑翔翼生效时有 3 层充能。受到敌方玩家控制单位的非持续伤害时，消耗 1 层充能并进入 3 秒冷却。充能降至 0 层时失去滑翔效果，技能进入 10 秒冷却。\n\n卡兰克斯攻击敌人时，目标会获得他的视野，持续 2 秒。右键可切换自动施放。
+entities	Ability_Klanx3_description2	^g大师之杖可强化此技能。^*\n\n^g法杖效果：^*使^o跟班^*的伤害类型改为高级魔法伤害。
+entities	Ability_Klanx3_description_simple:ult_boost	每次攻击时，^o跟班^*会向同一目标发射火箭，造成 ^g{30,40,50,60} 点高级魔法伤害^*，并对目标附近的其他敌人造成 0.33 倍伤害。
+entities	Ability_Klanx3_ATTACK_effect	跟班会向你的攻击目标发射火箭，造成 ^o{30,40,50,60} 点魔法伤害^*，并对目标附近的其他敌人造成 0.33 倍伤害。火箭飞行速度为 1200，最远飞行 1000。\n\n幻象也能触发此效果，但只造成 33% 的伤害。
+entities	Ability_Klanx4_IMPACT_effect	召唤 {1,2,3} 架无人机，协同攻击 20 秒。\n\n^o第一架：^*对 3 个目标造成 30 点魔法伤害。\n^o第二架：^*造成 20 点魔法伤害，并使目标移动速度降低 20%，持续 2 秒。\n^o第三架：^*造成相当于卡兰克斯基础攻击伤害 20% 的高级魔法伤害。
+entities	Ability_Parasite1_IMPACT_effect	对目标敌人造成 {90,150,210,270} 点魔法伤害，使目标受到胆汁汲取的效果，自己获得饱食效果，持续 4 秒。
+entities	Ability_Parasite2_description2	^g大师之杖可强化此技能。^*\n\n^g法杖效果：^*可控制远古野怪。
+entities	Ability_Parasite2_description_simple:ult_boost	控制目标小兵^g或远古野怪^*并藏身其中，使其^o获得 {20,40,60,80} 点攻击速度、相当于寄生者等级 {2,3,4,5} 倍的伤害，以及 {25,50,75,100} 点移动速度^*。\n\n被寄生单位^o每秒失去 {2.25,1.5,0.75,0}% 最大生命值^*，并^o受到敌方玩家控制单位的伤害提高 +20%^*。\n\n可用目标获得的技能杀死被寄生的小兵，为寄生者恢复相当于该小兵^o当前生命值 {30,40,50,60}%^* 的生命值。\n\n技能在 1 级时无法以友军为目标。
+entities	Ability_Parasite2_IMPACT_effect	控制目标单位并藏身其中，使其获得 {20,40,60,80} 点攻击速度、相当于寄生者等级 {2,3,4,5} 倍的伤害，以及 {25,50,75,100} 点移动速度。\n\n被寄生单位每秒失去 {2.25,1.5,0.75,0}% 最大生命值，并^o受到敌方玩家控制单位的伤害提高 +20%^*。\n\n可用目标获得的技能杀死被寄生的小兵，为寄生者恢复相当于该小兵当前生命值 {30,40,50,60}% 的生命值。\n\n技能在 1 级时无法以友军为目标。
+entities	Ability_Parasite2_Target_IMPACT_effect	杀死被寄生的小兵，为寄生者恢复相当于该小兵^o当前生命值 {30,40,50,60}%^* 的生命值。\n\n被寄生的小兵死亡时，寄生者获得 125 经验和 75 金币，寄生友方小兵时除外。若被寄生小兵在死亡前 10 秒内受到敌方队伍的伤害，敌方玩家也会平分同等数量的经验与金币。
+entities	Ability_Parasite3_ATTACK_IMPACT_effect	对目标施加蚀毒，持续 3 秒。对首领无效。
+entities	Ability_Parasite4_IMPACT_effect	扑向目标敌人。\n\n命中时，你的减益转移给目标，目标的增益转移给你。\n\n对目标造成 {250,400,550} 点魔法伤害，并使其沉默 {2,3,4} 秒。
+entities	Ability_Pearl1_IMPACT_effect	向目标发射气泡。若目标是^o友军^*，移除其所有减益。若目标是^o敌人^*，移除其增益，造成 ^o{40} 点魔法伤害^*，并施加 ^o80% 移速降低^*，持续 0.6 秒。1.5 秒后气泡爆裂，对 400 范围内的敌方单位再次^o移除所有增益^*，造成 ^o{80,120,160,200} 点魔法伤害^*，并施加 ^o80% 移速降低^*，持续 ^o{0.6,0.9,1.2,1.5} 秒^*。
+entities	Ability_Pearl2_IMPACT_effect	向指定方向释放一个气泡，^o拖拽沿途命中的敌方英雄^*。气泡在终点爆裂，对 ^o275 范围^*内的敌人造成 ^o{90,150,210,270} 点魔法伤害^*。
+entities	Ability_Pearl3_IMPACT_effect	使范围内的目标恢复 {100,150,200,250} 点生命值。技能冷却期间，光环效果暂时失效。
+entities	Ability_Pearl3b_IMPACT_effect	跳向目标位置，并在 0.75 秒后落地。受到伤害后，跳跃距离^o降低 50%^*，持续 3 秒。
+entities	Ability_Pearl4_description_simple:ult_boost	^o推开附近的敌人^*，在 1 秒的推开过程中使其眩晕。生成庇护区域，使友军^o受到区域另一侧敌人造成的所有伤害降低 {45,60,75}%^*。友军在气泡外、敌方英雄在气泡内时同样减伤。\n\n施放时，为友军^o恢复 {150,250,350} 点生命值^*。区域持续 ^o{7,8.5,10}^* 秒。^g首次施放后可重新放置气泡一次，重新触发全部效果，治疗量为 50%。^*
+entities	Ability_Pearl4_description_simple:pearl_R_can_move	将气泡移到目标位置，重新触发全部效果，并提供原治疗量 50% 的治疗。
+entities	Ability_Pearl4_IMPACT_effect	^o推开附近的敌人^*，在 1 秒的推开过程中使其眩晕。生成庇护区域，使友军^o受到区域另一侧敌人造成的所有伤害降低 {45,60,75}%^*。友军在气泡外、敌方英雄在气泡内时同样减伤。\n\n施放时，为友军^o恢复 {150,250,350} 点生命值^*。区域持续 ^o{7,8.5,10}^* 秒。
+client_messages	chat_command_join_help	^279*^707 /join <channel> "password"。密码请放在引号内。
+client_messages	chat_command_topic_set_help	^279*^707 /topic <topic>　设置频道主题。需要频道管理员权限。
+client_messages	chat_command_kick_info	/kick <user>　将玩家踢出频道。需要频道管理员权限。
+client_messages	chat_command_ban_help	^279*^707 /ban <user>　禁止玩家进入频道。需要频道管理员权限。
+client_messages	chat_command_unban_help	^279*^707 /unban <user>　解除频道封禁。需要频道管理员权限。
+client_messages	chat_command_silence_help	^279*^707 /silence <user> <duration in min>　按指定分钟数禁言玩家。需要频道管理员权限。
+client_messages	chat_command_promote_help	^279*^707 /promote <user>　提升玩家权限。需要频道管理员权限。
+client_messages	chat_command_demote_help	^279*^707 /demote <user>　降低玩家权限。需要频道管理员权限。
+client_messages	chat_command_auth_enable_help	^279*^707 /auth enable　只允许准入名单中的玩家加入频道。
+client_messages	chat_command_password_set_help	^279*^707 /password　清除频道密码。需要频道管理员权限。
+client_messages	chat_command_password_clear_help	^279*^707 /password <password>　设置频道密码。需要频道管理员权限。
+client_messages	chat_command_roll_help	^279*^707 /roll <low> <high>　从给定范围随机抽取整数（允许的范围为 1 至 32,767）。
+client_messages	chat_command_colors_info	^279*^707 /colors　列出聊天中可用的文字颜色代码。
+client_messages	chat_command_admin_cmd_help	^279*^707 /admincmd <command...>　发送远程命令。
+interface	report_ui_header	举报玩家
+interface	report_ui_header_submitted	举报已提交
+interface	report_ui_header_failed	举报提交失败
+interface	report_ui_reporting	举报对象：
+interface	report_ui_reason	举报原因
+interface	report_ui_match_time	对局时间
+interface	report_ui_details	发生了什么？（选填）
+interface	report_ui_details_placeholder	请提供能帮助管理员在录像中找到相关行为的线索。
+interface	report_ui_confirm	确认
+interface	report_ui_success	举报已提交，管理团队将进行审核。
+interface	report_ui_quota_used_up	你已用完本周的举报次数。此次举报已记录，但不会进入审核。举报次数每周重置。
+interface	report_ui_error_unknown	发生未知错误。
+interface	report_ui_error_already_reported	你已举报过这名玩家。
+interface	report_ui_error_permission_denied	你无法举报这名玩家。
+interface	report_ui_error_invalid	请求无效。
+interface	report_ui_time_now	刚刚
+interface	report_ui_time_1m	1 分钟前
+interface	report_ui_time_3m	3 分钟前
+interface	report_ui_time_5m	5 分钟前
+interface	report_ui_time_10m	10 分钟前
+interface	report_ui_communication	违规发言
+interface	report_ui_communication_report	仇恨言论、侮辱性称呼、威胁、定向骚扰或泄露他人个人信息。
+interface	report_ui_communication_not	玩家一时激动说了脏话时，屏蔽其发言即可。
+interface	report_ui_feeding	故意送人头
+interface	report_ui_feeding_report	反复故意送死，或蓄意输掉比赛。
+interface	report_ui_feeding_not	队友发挥不佳、操作失误或水平有差距时，请勿按故意送人头举报。
+interface	report_ui_afk_evasion	规避挂机检测
+interface	report_ui_afk_evasion_report	仅做足以绕过挂机检测的动作，实际没有参与对局。
+interface	report_ui_afk_evasion_not	玩家实际挂机时，系统会标记该玩家，队友可以投票将其踢出。
+interface	report_ui_not_participating	消极参赛
+interface	report_ui_not_participating_report	玩家仍在操作，却完全不配合队伍，例如基地失守时仍在野区刷怪。
+interface	report_ui_not_participating_not	玩家因战术意见不同而选择在另一条兵线发育时，请勿按消极参赛举报。
+interface	report_ui_ability_abuse	滥用技能或物品
+interface	report_ui_ability_abuse_report	用技能或物品妨害己方队伍，或恶意销毁、出售或交易物品。
+interface	report_ui_ability_abuse_not	单次抢补刀、抢击杀或抢物品无需举报。
+interface	report_ui_role_refusal	拒绝履行分配的职责
+interface	report_ui_role_refusal_report	拒绝担任已分配的位置，或故意破坏队伍阵容。
+interface	report_ui_role_refusal_not	对位置分配有分歧时，请先在游戏内沟通。
+interface	report_ui_cheating	利用漏洞或作弊
+interface	report_ui_cheating_report	使用脚本、宏、第三方软件或游戏漏洞获取优势。
+interface	report_ui_cheating_not	合理利用按设计运行的游戏机制时，无需举报。
+interface	report_ui_boosting	小号炸鱼或代练
+interface	report_ui_boosting_report	高水平玩家使用远低于自身水平的账号，或让他人代打以提升自己的段位。
+interface	report_ui_boosting_not	此类举报将直接交给高级管理员或官方人员处理，他们可以查看常规审核无法访问的账号记录。
+entities	Item_TeleportationStone_IMPACT_effect:alt_PostHaste	引导结束后，^o传送^*至目标^g友方单位^*或^o建筑^*，获得 ^o200 点移动速度^*，持续 ^o5 秒^*。^r引导期间目标无法行动。^*禁用物品的效果会打断引导。
+entities	Item_TeleportationStone_IMPACT_effect:alt_PegasusBoots	引导 3 秒后，^o传送^*至目标^g真实友方英雄^*、^o友方单位或建筑^*，获得 ^o200 点移动速度^*，持续 ^o5 秒^*。禁用物品的效果会打断引导。
+entities	Item_TeleportationStone_MidWars_description_simple:alt_PostHaste	引导结束后，^o传送^*至目标^g友方单位^*或^o建筑^*，获得 ^o200 点移动速度^*，持续 ^o5 秒^*。^r引导期间目标无法行动。^*禁用物品的效果会打断引导。
+entities	Item_TeleportationStone_MidWars_description_simple:alt_PegasusBoots	引导 3 秒后，^o传送^*至目标^g真实友方英雄^*、^o友方单位或建筑^*，获得 ^o200 点移动速度^*，持续 ^o5 秒^*。禁用物品的效果会打断引导。
+entities	Item_TeleportationStone_MidWars_IMPACT_effect:alt_PostHaste	引导结束后，^o传送^*至目标^g友方单位^*或^o建筑^*，获得 ^o200 点移动速度^*，持续 ^o5 秒^*。^r引导期间目标无法行动。^*禁用物品的效果会打断引导。
+entities	Item_TeleportationStone_MidWars_IMPACT_effect:alt_PegasusBoots	引导 3 秒后，^o传送^*至目标^g真实友方英雄^*、^o友方单位或建筑^*，获得 ^o200 点移动速度^*，持续 ^o5 秒^*。禁用物品的效果会打断引导。
+entities	Ability_Aluna2_IMPACT_effect	投出射程为 1700 的武器，对命中的敌人造成 ^o{150,220,290,360}^* 点魔法伤害，并摧毁命中的树木。\n\n^o翡翠红效果：^*力量投掷的施法距离扩大至全图，并获得 2 层可免费施放的充能。
+entities	Ability_Aluna2_IMPACT_effect:aluna_red	投出射程为 1700 的武器，对命中的敌人造成 ^o{150,220,290,360}^* 点魔法伤害，并摧毁命中的树木。\n\n^o翡翠红效果：^*力量投掷的施法距离扩大至全图，并获得 2 层可免费施放的充能。
+entities	Ability_Aluna3_IMPACT_effect	此技能可施放 ^o3^* 次。\n\n^r第 1 次：^*获得 ^o+{30,35,40,45}% 移动速度^*，并无视单位碰撞，最多持续 ^o{3,4,5,6} 秒^*。\n\n^r第 2 次：^*派出一个影子返回首次施放的位置。碰到影子的敌人会受到 ^o{25,30,35,40}% 移速降低^*，持续 ^o{3,3.5,4,4.5} 秒^*。\n\n^r第 3 次：^*传送到影子所在位置。\n\n影子消失时移速加成解除。若首次施放后效果自然到期，影子会从阿露娜当前位置出现，并返回首次施放的位置。\n\n^o翡翠红效果：^*碰到阿露娜的敌人也会被减速。移速加成提高至 ^o{45,50,55,60}%^*，并获得 ^o100% 闪避^*。
+entities	Ability_Aluna3_IMPACT_effect:button2	此技能可施放 ^o3^* 次。\n\n^r第 1 次：^*获得 ^o+{30,35,40,45}% 移动速度^*，并无视单位碰撞，最多持续 ^o{3,4,5,6} 秒^*。\n\n^r第 2 次：^*派出一个影子返回首次施放的位置。碰到影子的敌人会受到 ^o{25,30,35,40}% 移速降低^*，持续 ^o{3,3.5,4,4.5} 秒^*。\n\n^r第 3 次：^*传送到影子所在位置。\n\n影子消失时移速加成解除。若首次施放后效果自然到期，影子会从阿露娜当前位置出现，并返回首次施放的位置。\n\n^o翡翠红效果：^*碰到阿露娜的敌人也会被减速。移速加成提高至 ^o{45,50,55,60}%^*，并获得 ^o100% 闪避^*。
+entities	Ability_Aluna3_IMPACT_effect:button3	此技能可施放 ^o3^* 次。\n\n^r第 1 次：^*获得 ^o+{30,35,40,45}% 移动速度^*，并无视单位碰撞，最多持续 ^o{3,4,5,6} 秒^*。\n\n^r第 2 次：^*派出一个影子返回首次施放的位置。碰到影子的敌人会受到 ^o{25,30,35,40}% 移速降低^*，持续 ^o{3,3.5,4,4.5} 秒^*。\n\n^r第 3 次：^*传送到影子所在位置。\n\n影子消失时移速加成解除。若首次施放后效果自然到期，影子会从阿露娜当前位置出现，并返回首次施放的位置。\n\n^o翡翠红效果：^*碰到阿露娜的敌人也会被减速。移速加成提高至 ^o{45,50,55,60}%^*，并获得 ^o100% 闪避^*。
+entities	Ability_FlintBeastwood4_IMPACT_effect:ult_boost	引导 1.7 秒后发射一枪，命中时造成 ^o{350,525,700} 点魔法伤害^*并眩晕 0.2 秒。^g还会向目标 1500 范围内最近的另一名敌方英雄发射第二枪，威力为 35%。^*\n\n可取消引导而不消耗法力或触发冷却。引导期间在目标周围提供 1800 的白天视野和 800 的夜间视野，并使目标显形。\n\n^g弗林特·比斯特伍德击杀一名真实敌方英雄时，重置冷却。^*
+entities	Ability_Riftwalker4_IMPACT_effect	引导 0.5 至 2 秒后传送到目标位置，对范围内的敌人造成 {250,350,450} 点魔法伤害，并使其眩晕 {2,2.25,2.5} 秒。\n\n^g在 {2,2.25,2.5} 秒内再次施放，可将自己与范围内所有敌人传送回施法前的位置。^*
+interface	Shop_Search_Shop	搜索…
+entities	Item_WardOfSight_description	消耗品。可放入^296消耗品栏^*。\n\n库存：2/4（初始/上限）\n补货时间：2 分 30 秒\n信使无法使用
+entities	Item_WardOfSight_description_simple	放置后可获得附近区域的视野，持续 6 分钟。
+entities	Item_WardOfRevelation_description	消耗品。可放入^296消耗品栏^*。\n\n库存：2/6（初始/上限）\n补货时间：1 分钟\n信使无法使用
+entities	Item_WardOfRevelation_description_simple	放置后使附近的隐身目标显形，持续 3 分钟。
+entities	Item_WardOfRevelation_IMPACT_effect	在目标位置放置一个^o真视守卫^*，持续 ^o3 分钟^*或直至被摧毁。守卫昼夜均提供 200 视野，可^o使隐身单位和守卫显形^*，范围为 850。守卫自身处于隐身状态。\n\n放置时，如果 425 范围内的战争迷雾中已有敌方守卫，即可获得这些守卫的视野，持续 12 秒。\n\n被攻击 4 次后摧毁。\n\n敌方守卫被摧毁时，如范围内存在真视守卫，赏金归距离最近的真视守卫的所有者。
+entities	Hero_Devourer_role	吞噬者是一名移动缓慢、擅长承伤的前排英雄。他可以用肉钩将敌人拉到身边，并通过吞噬附近的敌人壮大自己。
+entities	Item_DustOfRevelation_description_simple	使用后暂时使大范围内的隐身单位和渡鸦显形。\n^y有 2 层充能。^*
+entities	Item_DustOfRevelation_IMPACT_effect	使范围内的敌方单位和渡鸦^o显形^*，持续 ^o10 秒^*。同时在 1000 范围内提供^o无视地形遮挡的视野^*，持续 ^o2 秒^*。
+entities	Item_HomecomingStone_description_simple	将你传送至一座友方建筑。
+entities	Item_HomecomingStone_IMPACT_effect	使目标建筑缴械 3 秒，效果可以叠加。引导结束后，^o传送至该建筑^*。\n\n传送至 1 塔需引导 4 秒，传送至 2 塔需引导 3.5 秒，传送至其他建筑需引导 3 秒。\n\n摧毁目标区域的树木。禁用物品的效果会打断引导。
+entities	Item_RunedCleaver_description_simple	使近战英雄的普通攻击附带溅射伤害。远程英雄无法获得此效果。
+entities	Item_RunedCleaver_ATTACK_IMPACT_effect	普通攻击对 300 范围内的其他敌人造成 ^o60% 分裂伤害^*。仅限近战英雄。
+entities	Item_SinnersInscription_IMPACT_effect	^o推动^*目标玩家控制单位，^o沿其面朝方向^*移动 600 距离。推动期间摧毁目标周围 100 范围内的树木。\n\n若目标是友方单位，^o提高其移动速度^* ^o15%，持续 1.5 秒^*。\n若目标是敌方单位，^o降低其移动速度^* ^o15%，持续 1.5 秒^*。\n\n会打断引导。\n\n无法对被定身或束缚的目标施放。
+entities	Item_FlameBelcher_description_simple	提高攻击距离，可主动击退敌人。
+entities	Item_FlameBelcher_IMPACT_effect	向前方喷射火焰，对命中的敌人造成 ^o250 点物理伤害^*，并^o使其眩晕 1 秒^*。^o远程英雄^*使用时会^o击退^*敌人，近战英雄使用时则会把敌人拉向自己。
+entities	Item_PhantasmalTreads_description_simple	^o移动强化^*\n增加 85 点移动速度。主动使用可无视单位碰撞并进一步提速。移动可为暴击蓄力。
+entities	Item_PhantasmalTreads_IMPACT_effect	获得^o相位^*效果，持续 ^o3.5 秒^*。近战单位获得 +25% 移动速度，远程单位获得 +20% 移动速度，并获得 75% 减速抗性。
+entities	Item_GhostMarchers_description_simple	^o移动强化^*\n增加 60 点移动速度。主动使用可无视单位碰撞并进一步提速。
+entities	Item_GhostMarchers_IMPACT_effect	获得^o相位^*效果，持续 ^o3.5 秒^*。近战单位获得 +20% 移动速度，远程单位获得 +15% 移动速度。
+entities	Item_BarrierIdol_description_simple	^o提升魔法抗性、眩晕抗性和减益抗性^*\n主动施放可为友军提供吸收魔法伤害的屏障。
+entities	Item_BarrierIdol_IMPACT_effect	为范围内的目标施加^o屏障^*，持续 ^o10 秒^*。^o非英雄单位^*获得的屏障^o持续时间和吸收量^*均为 2 倍。\n\n同一单位每 50 秒最多获得一次屏障。
+entities	Item_BloodChalice_description_simple	消耗 175 点生命值，获得 100 点法力值。
+entities	Item_BloodChalice_IMPACT_effect	使用时^o消耗 175 点生命值^*，并^o获得 100 点法力值^*。\n\n若接下来的 15 秒内有^o敌方英雄在范围内死亡^*，^o返还^*消耗的生命值。若尚未使用圣杯，敌方英雄死亡会为圣杯^o充能^*。\n\n已有充能时，使用圣杯会消耗充能，免除生命值消耗。最多储存 ^c1 层充能^*。
+entities	Item_BarbedArmor_description_simple	主动使用后，将减免前的伤害反弹给攻击者。
+entities	Item_BarbedArmor_IMPACT_effect	对自身施加^o倒刺^*效果，持续 ^o4 秒^*。
+entities	Item_BarbedArmor_IMPACT_effect:OnlyMidMap	对自身施加^o倒刺^*效果，持续 ^r3 秒（中路乱斗）^*。
+entities	Item_BarbedArmor_IMPACT_effect:rapidfire	对自身施加^o倒刺^*效果，持续 ^r3 秒（闪电模式）^*。
+entities	Item_Insanitarius_IMPACT_effect	^o开启^*时立即恢复 ^o525 点生命值^*，并对自身施加^o狂乱面具^*效果，直至关闭。
+entities	Item_Insanitarius_IMPACT_effect:insanitarius_active	^o关闭^*后移除狂乱面具效果，自身失去 525 点生命值。失去的生命值不会致死。
+entities	Item_Insanitarius_IMPACT_effect:insanitarius_shopdescription	^o开启^*时立即恢复 ^o525 点生命值^*，并对自身施加^o狂乱面具^*效果，直至关闭。
+entities	Item_ImmortalPride_IMPACT_effect	^o开启^*时立即恢复 ^o525 点生命值^*，并对自身施加^o不朽骄傲^*效果，直至关闭。
+entities	Item_ImmortalPride_IMPACT_effect:insanitarius_active	^o关闭^*后移除不朽骄傲效果，自身失去 525 点生命值。失去的生命值不会致死。
+entities	Item_ImmortalPride_IMPACT_effect:insanitarius_shopdescription	^o开启^*时立即恢复 ^o525 点生命值^*，并对自身施加^o不朽骄傲^*效果，直至关闭。
+entities	Item_Puzzlebox_description_simple	召唤两名仆从，近战仆从可使隐身目标显形。\n^r可升级 2 次。^*
+entities	Item_Puzzlebox_IMPACT_effect	召唤你可以操控的^c魔盒法师^*和^c魔盒战士^*，持续 ^o35 秒^*。两名仆从均有 ^o{450,650,850} 点生命值、{6,8,10} 点护甲、12 点魔法护甲和 {350,370,390} 点移动速度^*。\n\n^y魔盒法师^*\n- ^o{40,65,90} 点攻击伤害^*、^o500 攻击距离^*。\n- 可施放法力燃烧：^o燃烧目标 {125,175,225} 点法力值^*，并造成相当于燃烧量 100% 的魔法伤害。其光环为友军提供 ^o+{3,6,9}% 移动速度^*和 ^o{3,6,9} 点攻击速度^*。\n\n^y魔盒战士^*\n- ^o{35,55,75} 点攻击伤害^*。^o普通攻击燃烧 {25,50,75} 点法力值^*，并造成相当于燃烧量 100% 的物理伤害。\n- 使 ^o{300,650,1000} 范围^*内的敌人和守卫显形。死亡时对击杀者造成 ^o{200,400,600} 点真实伤害^*。
+entities	Item_Soultrap_IMPACT_effect	可对友方单位或自己使用，^o在 10 秒内恢复 400 点生命值^*。受到敌方伤害时解除，但兵线小兵造成的伤害除外。\n\n对敌人使用时，^o在 10 秒内造成 200 点魔法伤害^*。
+entities	Item_SandScepter_IMPACT_effect	对^g友军^*或自己使用：^o驱散减益^*，并提供 ^o+40% 移动速度^*，持续 ^o1.5 秒^*。\n\n对^922敌人^*使用：^o驱散增益^*，并^o使其定身^* ^o1.5 秒^*。同时让目标^o显形^*并^o提供其视野^*。
+entities	Item_Dreamcatcher_IMPACT_effect	可对友方单位或自己使用，^o在 10 秒内恢复 300 点生命值^*，期间所受治疗和生命恢复提高 50%。受到敌方伤害时，效果降低 60%，兵线小兵造成的伤害除外。\n\n对敌人使用时，^o在 10 秒内造成 300 点魔法伤害^*，期间所受治疗降低 75%。
+entities	Item_MonsterHunter_description_simple	被动效果：在 7 秒内进行第 3 次攻击后，对 350 范围内^o符合条件的敌方中立野怪（远古野怪及首领除外）^*额外造成 ^o100 点魔法伤害^*，按额外伤害的 15% 恢复生命值，并获得 1 层充能。\n\n主动使用可^o降低敌方英雄的移速^*，或^g提高友方英雄的移速^*。消耗所有充能，每层改变 1% 的移速。最多 30 层充能。\n\n击杀符合条件的中立野怪时，恢复相当于其最大生命值 3% 的法力值。
+entities	Item_MonsterHunter_IMPACT_effect	主动使用可^o降低敌方英雄的移速^*，或^g提高友方英雄的移速^*。消耗所有充能，每层改变 1% 的移速。最多 30 层充能。
+entities	Item_FluffyFletchingArrows_IMPACT_effect	+100 攻击距离\n\n主动使用后获得 ^o+500/250 攻击距离^*，并^o降低 50% 移动速度^*，持续 4 秒。
+entities	Item_MagmaGauntlet_IMPACT_effect	^o传送^*至目标位置。落地时使你周围 600 范围内的敌人减速 50%，持续 2 秒。落地后 3 秒内，你受到的伤害降低 50%。\n\n受到敌方玩家的伤害时进入 3 秒冷却。
+entities	Item_HolyHandGrenade_IMPACT_effect	消耗一半的^o当前法力值^*，将手雷扔到指定位置。2.5 秒后手雷爆炸，对爆心 500 范围内所有敌人造成^o魔法伤害^*，伤害量等于消耗法力值的 100%。
+entities	Ability_Deadwood2_description_simple	拔起一棵树，使接下来 4 次攻击获得 ^o{15,30,45,60} 点额外攻击伤害。^*\n\n持树时可选定一名敌方单位，将树投向它，造成等同于自身攻击伤害的物理伤害，使其^o短暂眩晕^*，并施加逐渐衰减的 ^o-75% 移速^*减益。如果最后一次攻击时仍持有树木，会自动施放^o投掷橡木^*。\n\n^g大师之杖：^*攻击附带 ^o50% 物理溅射伤害^*，且每第 4 次攻击会使目标短暂眩晕并减速。你将^o永久持有树木^*，即使投掷也不会失去。
+entities	Ability_Deadwood2_IMPACT_effect	拔起一棵树，使接下来 4 次攻击获得 ^o{15,30,45,60} 点额外攻击伤害。^*\n\n持树时可选定一名敌方单位，将树投向它，造成等同于自身攻击伤害的物理伤害，使其^o短暂眩晕^*，并施加逐渐衰减的 ^o-75% 移速^*减益。
+entities	Ability_Deadwood2_description_simple:ult_boost	^g永久持有一棵树，增加^* ^o{15,30,45,60} 点攻击伤害。^*\n\n^g攻击对目标周围的敌人造成 50% 物理溅射伤害。^*\n\n^g每第 4 次攻击使目标短暂眩晕，并施加持续 1 秒、逐渐衰减的减速。^*\n\n可以向目标敌方单位投出树木，造成等同于自身攻击伤害的物理伤害，使其^o短暂眩晕^*，并施加逐渐衰减的 ^o-75% 移速^*减益。\n\n^g投掷树木后，死木仍然持有这棵树。^*
+entities	Ability_FlintBeastwood4_description_simple	选定最远 ^o{2000,2500,3000} 距离^*内的一名敌人。引导 ^o1.7 秒^*后发射一枪，造成 ^o{350,525,700} 点魔法伤害^*，并^o使其眩晕 0.2 秒^*。目标离开 4000 范围时，引导会取消。\n\n^g大师之杖^*将^o法力消耗降至 {100,200,300}^*，并^o以 35% 的威力发射第二枪^*，攻击目标 1500 范围内最近的另一名敌方英雄。目标离开范围时，^o致命一击^*的引导将继续。每次击杀敌方英雄时，^o重置冷却^*。
+entities	Ability_FlintBeastwood4_IMPACT_effect	引导 1.7 秒后发射一枪，命中时造成 ^o{350,525,700} 点魔法伤害^*并眩晕 0.2 秒。\n\n可取消引导而不消耗法力或触发冷却。目标离开 ^o4000 范围^*时，引导会取消。引导期间在目标周围提供 1800 的白天视野和 800 的夜间视野，并使目标显形。
+entities	Ability_FlintBeastwood4_description_simple:ult_boost	瞄准敌人，^o引导 1.7 秒后^*发射一枪，造成 ^o{350,525,700} 点魔法伤害^*，并^o使目标眩晕 0.2 秒^*。^g还会向目标 1500 范围内最近的另一名敌方英雄发射第二枪，威力为 35%。^*\n\n^g击杀一名敌方英雄时，重置冷却。^*
+entities	Ability_Pharaoh3_description_simple	可以向^o全图^*任意地点释放一个受折磨的灵魂。灵魂飞行时提供^o视野^*，命中时造成 ^o{80,120,160,200} 点魔法伤害^*，并^o降低目标 60% 移动速度，减速在 1.5 秒内逐渐衰减^*。
+entities	Ability_Pharaoh3_IMPACT_effect	向目标地点发射灵魂。灵魂飞行时昼夜均提供 500 范围的无遮挡视野。\n\n抵达目标地点后，对范围内的敌人造成 ^o{80,120,160,200} 点魔法伤害^*，并施加^o逐渐衰减的 60% 移速降低，持续 ^o1.5 秒^*。在目标地点昼夜均提供 600 范围的无遮挡视野，持续 5 秒。
+entities	Ability_WarBeast1_description_simple	从地狱召唤 ^o2 只地狱猎犬^*。每只拥有 ^o{400,425,450,475} 点生命值^*、^o{30,38,46,54} 点攻击伤害^*、3 点护甲和 2 点魔法护甲。攻击中立单位时额外造成 10 点攻击伤害，并有 ^o30% 概率暴击^*，造成 ^o{1.5,1.6,1.7,1.8} 倍伤害^*。\n\n4 级的地狱猎犬^o在不攻击时隐身^*。\n\n^g大师之杖^*将地狱猎犬的最大生命值提高至 ^o{800,850,900,950}^*。它们攻击时会为周围 600 范围内的友军提高 4% 基础攻击伤害，持续 6 秒，最多叠加 20 层。
+entities	Ability_WarBeast1_description_simple:ult_boost	从地狱召唤 ^o2 只地狱猎犬^*。每只拥有 ^g{800,850,900,950} 点生命值^*、^o{30,38,46,54} 点攻击伤害^*、3 点护甲和 2 点魔法护甲。攻击中立单位时额外造成 10 点攻击伤害，并有 ^o30% 概率^*暴击，造成 ^o{1.5,1.6,1.7,1.8} 倍伤害^*。^g它们攻击时会为周围 600 范围内的友军提高 4% 基础攻击伤害，持续 6 秒，最多叠加 20 层。^*4 级的地狱猎犬在不攻击时隐身。
+entities	Ability_WarBeast1_IMPACT_effect	召唤 2 只地狱猎犬，同时最多存在 2 只。\n\n每只地狱猎犬拥有 ^o{400,425,450,475} 点生命值^*，每次攻击造成 ^o{30,38,46,54} 点物理伤害^*，拥有 3 点护甲，对中立单位额外造成 10 点攻击伤害，攻击间隔为 1.25 秒。普通攻击有 30% 概率造成 ^o{1.5,1.6,1.7,1.8} 倍伤害^*。\n\n4 级的地狱猎犬在不攻击时隐身。\n\n战争野兽在 925 范围内时，地狱猎犬才能攻击防御塔。
+entities	Ability_WarBeast1_IMPACT_effect:ult_boost	召唤 2 只地狱猎犬，同时最多存在 2 只。\n\n每只地狱猎犬拥有 ^g{800,850,900,950} 点生命值^*，每次攻击造成 ^o{30,38,46,54} 点物理伤害^*，拥有 3 点护甲，对中立单位额外造成 10 点攻击伤害，攻击间隔为 1.25 秒。普通攻击有 30% 概率造成 ^o{1.5,1.6,1.7,1.8} 倍伤害^*。^g它们攻击时会为周围 600 范围内的友军提高 4% 基础攻击伤害，持续 6 秒，最多叠加 20 层。^*\n\n4 级的地狱猎犬在不攻击时隐身。\n\n战争野兽在 925 范围内时，地狱猎犬才能攻击防御塔。
+entities	Ability_SirBenzington2_tooltip_flavor@9748	谁说骑士一定要长得高大威猛？
+entities	Ability_SirBenzington2_tooltip_flavor@9758	巴尔里克使出了猛击！
+entities	Ability_Tundra3_description_simple	被动召唤飞行侦察员^o凛翼^*，以 ^o{300,325,350,375} 的速度^*跟随你，提供 ^o{750,900,1050,1200} 范围的无遮挡视野^*。只要敌人没有靠近，^o凛翼^*便保持^o隐身^*。受到 ^o1 次攻击^*后死亡。\n\n主动召唤^o棘牙^*，拥有 {350,400,450,500} 点生命值、{15,25,35,45} 点攻击伤害和 550 攻击距离。^o棘牙^*的普通攻击^o降低目标 {10,20,30,40} 点攻击速度和 {10,20,30,40}% 移动速度^*，持续 3 秒。\n\n^g大师之杖：^*额外召唤一只^o棘牙^*。^o棘牙^*的最大生命值提高至 {900,1000,1100,1200}。
+entities	Ability_Tundra3_description_simple:ult_boost	被动召唤飞行侦察员^o凛翼^*，以 ^o{300,325,350,375} 的速度^*跟随你，提供 ^o{750,900,1050,1200} 范围的无遮挡视野^*。只要敌人没有靠近，^o凛翼^*便保持^o隐身^*。受到 ^o1 次攻击^*后死亡。\n\n主动召唤 ^g2 只棘牙^*，每只拥有 ^g{900,1000,1100,1200} 点生命值^*、{15,25,35,45} 点攻击伤害和 550 攻击距离。^o棘牙^*的普通攻击^o降低目标 {10,20,30,40} 点攻击速度和 {10,20,30,40}% 移动速度^*，持续 3 秒。\n\n
+entities	Ability_Tundra3_IMPACT_effect	召唤^o棘牙^*，拥有 {350,400,450,500} 点生命值、{15,25,35,45} 点攻击伤害和 550 攻击距离。^o棘牙^*的普通攻击^o降低目标 {10,20,30,40} 点攻击速度和 {10,20,30,40}% 移动速度^*，持续 3 秒。\n\n被动召唤飞行侦察员^o凛翼^*，以 ^o{300,325,350,375} 的速度^*跟随你，提供 ^o{750,900,1050,1200} 范围的无遮挡视野^*。只要敌人没有靠近，^o凛翼^*便保持^o隐身^*。受到 ^o1 次攻击^*后死亡。
+entities	Ability_Tundra3_IMPACT_effect:ult_boost	召唤 ^g2 只棘牙^*，每只拥有 ^g{900,1000,1100,1200} 点生命值^*、{15,25,35,45} 点攻击伤害和 550 攻击距离。^o棘牙^*的普通攻击^o降低目标 {10,20,30,40} 点攻击速度和 {10,20,30,40}% 移动速度^*，持续 3 秒。\n\n被动召唤飞行侦察员^o凛翼^*，以 ^o{300,325,350,375} 的速度^*跟随你，提供 ^o{750,900,1050,1200} 范围的无遮挡视野^*。只要敌人没有靠近，^o凛翼^*便保持^o隐身^*。受到 ^o1 次攻击^*后死亡。
+entities	Ability_Succubus4_description	魅魔持续汲取敌人的精华，造成伤害并窃取法力值。目标在被汲取期间无法行动。
+entities	Ability_Parasite1_description	寄生者汲取目标敌人的精华，造成伤害并窃取移动速度。
+entities	Ability_DrunkenMaster3_description_simple	^o畅饮^*以备战，最多持续 ^o2 秒^*，立即获得 ^o{3,6,9,12} 层醉意^*。持续引导可额外获得 ^o{8,12,16,20} 层醉意^*，并且^o每引导一秒^*，^o猛扑^*与^o踉跄步^*的冷却时间缩短 2 秒。最多储存 ^o{18,27,36,45} 层醉意^*。\n\n每层^o醉意^*提供 ^o1% 闪避、1% 减益持续时间缩短，以及 1% 概率造成 {1.3,1.4,1.5,1.6} 倍暴击伤害^*。每 2 秒自然消失一层，并^o恢复 7 点生命值^*。\n\n击杀或协助击杀敌方英雄时，获得 ^o10 层醉意^*。
+entities	Ability_DrunkenMaster3_IMPACT_effect	立即获得 {3,6,9,12} 层醉意。最多可引导畅饮 2 秒，每引导 0.25 秒获得 ^o{2,3,4,5} 层醉意^*，并使猛扑和踉跄步的冷却缩短 0.5 秒。最多储存 {18,27,36,45} 层醉意。\n\n每层醉意提供 ^o1% 闪避、1% 减益持续时间缩短，以及 1% 概率造成 {1.3,1.4,1.5,1.6} 倍暴击伤害^*。每 2 秒自然消失一层，并^o恢复 7 点生命值^*。\n\n施放^r猛扑^*时，^o消耗 6 层醉意来附加 30% 减速^*。施放^r踉跄步^*时，^o消耗 4 层醉意以额外获得 +50 点移动速度^*。击杀或协助击杀真实敌方英雄时获得 10 层醉意。
+entities	Ability_Tarot1_IMPACT_effect	向目标敌人发射一枚飞镖，造成 ^o相当于自身攻击伤害 75% + {60,80,100,120} 的物理伤害^*，并对初始目标周围范围内的所有单位施加逐渐衰减的 60% 移速降低，持续 4 秒。\n\n飞镖会在 650 范围内的敌人之间^o最多弹跳 {2,4,6,8} 次^*，每次造成 ^o{10,20,30,40} +（6 × 弹跳序号）点物理伤害^*。\n\n习得^o抽签好运^*后，初次命中及弹跳均可暴击。
+entities	Ability_Artillery1_IMPACT_effect	向指定方向持续发射火箭。每枚火箭命中碰到的第一个敌人，并消耗 4 点法力值。火箭命中时在 200 范围内造成相当于攻击伤害 ^o10 + {7,13,19,25}%^* 的物理伤害，对非英雄单位造成 0.8 倍伤害。同一次引导中，^o自第一枚火箭之后，每多发射一枚，伤害倍率额外提高 1.25%^*。\n\n每层充能可发射 1 枚火箭，最多可储存 20 层。每 0.5 秒恢复一层，引导期间也会恢复。\n\n^o引导期间可再次施放，使远程导弹朝向鼠标指针。^*
+entities	Ability_Artillery1_IMPACT_effect:Artillery_Machinegun	向指定方向持续发射火箭。每枚火箭命中碰到的第一个敌人，并消耗 4 点法力值。火箭命中时在 200 范围内造成相当于攻击伤害 ^o10 + {7,13,19,25}%^* 的物理伤害，对非英雄单位造成 0.8 倍伤害。同一次引导中，^o自第一枚火箭之后，每多发射一枚，伤害倍率额外提高 1.25%^*。\n\n每层充能可发射 1 枚火箭，最多可储存 20 层。每 0.5 秒恢复一层，引导期间也会恢复。\n\n^o引导期间可再次施放，使远程导弹朝向鼠标指针。^*
+entities	Ability_Gravekeeper4_IMPACT_effect:ult_boost	在目标地点召唤 ^o{10,16,24} 只不可控制的僵尸^*，种类包括不稳定僵尸和蹒跚僵尸。不稳定僵尸爆炸时对 200 范围内的敌人^o造成 {55,70,85} 点魔法伤害^*。蹒跚僵尸每次攻击^o造成 {30,35,40} 点物理伤害^*，无视伤害格挡，攻击间隔为 1.25 秒。\n\n蹒跚僵尸持续 8 秒，不稳定僵尸持续 5 秒。两种僵尸均有 400 移动速度、{350,500,650} 点生命值和 5.5 点护甲。\n\n- 僵尸会提供其追逐目标的视野。\n\n^g施放投掷尸体、尸体爆炸或僵尸末日时，也会额外召唤一只随机僵尸。^*
+entities	Ability_ShadowBlade2_IMPACT_effect	跳向目标，命中时造成 ^o{70,120,170,220} 点魔法伤害^*。若目标是玩家控制的敌人，^o窃取其 {10,20,30,40}% 攻击伤害^*，持续 5 秒。对 NPC 单位效果为 0.5 倍。\n\n进入佯攻形态 15 秒，获得 ^o{4,8,12,16} 点敏捷和 {25,30,35,40} 点移动速度^*。同时只能维持一种形态。
+entities	Ability_Bombardier2_IMPACT_effect	在 2 秒内向目标区域发射 ^o4 波炮弹^*。每波造成 ^o{25,40,55,70} 点魔法伤害^*，并施加^o逐渐衰减的 {40,50,60,70}% 移速降低^*，持续 1 秒。\n\n可伤害建筑，对建筑造成 0.5 倍伤害。
+entities	Ability_Dampeer4_IMPACT_effect:ult_boost	撕咬目标，造成 ^o{200,300,400} 点魔法伤害^*，并恢复等同于所造成伤害的生命值。达姆皮尔每拥有一层^r精华^*，额外^o造成 {30,50,70} 点伤害^*。此技能会立刻击杀小兵。\n\n每次施放吞食，获得一层^r精华^*。若用吞食击杀敌方英雄，获得 3 层^r精华^*。最多持有 ^g6 层精华^*。^g死亡时，若有 3 层或更少则失去 1 层，否则失去 2 层。^*
+entities	Ability_Dampeer4_description_simple:ult_boost	撕咬目标，造成 ^o{200,300,400} 点魔法伤害^*，并恢复等同于所造成伤害的生命值。达姆皮尔每拥有一层^r精华^*，额外^o造成 {30,50,70} 点伤害^*。此技能会立刻击杀小兵。\n\n每次施放吞食，获得一层^r精华^*。若用吞食击杀敌方英雄，获得 3 层^r精华^*。最多持有 ^g6 层精华^*。^g死亡时，若有 3 层或更少则失去 1 层，否则失去 2 层。^*
+entities	Ability_Bushwack4_description_simple	普通攻击或使用^y致残飞镖^*时，对非首领敌人施加^o丛林毒素^*，持续 2.5 秒，最多叠加 ^o20 层^*。\n\n^o丛林毒素使目标显形^*，每秒造成 ^o{6,10,14}^* 点物理伤害，并^o每层窃取 {10,15,20} 点攻击速度^*。\n\n敌人的攻击速度最多降低 50 点，你获得的^o额外攻击速度上限为 {200,300,400} 点^*。攻击其他目标时，攻速加成重置。\n\n^g大师之杖^*：切换攻击目标时保留攻速加成，并^o提供目标视野^*。
+entities	Ability_Solstice3_description:Day_Solstice	^r白天^*\n每第 3 次攻击在 250 范围、180 度的扇形区域内造成 ^o{65,85,110,135} 点分裂物理伤害^*，并获得 ^o{10,15,20,25}% 生命偷取^*。额外伤害对小兵提高 120%。
+entities	Ability_PlagueRider4_description_simple	向目标敌方单位释放^o瘟疫载体^*，造成 ^o{280,370,460} 点魔法伤害^*，附加^o短暂眩晕^*并^o降低 30% 移动速度，持续 3 秒^*。瘟疫会在附近敌人之间弹射 ^o10 次^*。\n\n^o瘟疫载体^*会立即击杀非精英的宠物单位，并获得远古野怪 ^o{60,80,100}% 的经验和金币。\n\n^g大师之杖^*可让^o瘟疫载体^*^o无限弹射^*。
+entities	Ability_PlagueRider4_description_simple:ult_boost	向目标敌方单位释放^o瘟疫载体^*，造成 ^o{280,370,460} 点魔法伤害^*，附加^o短暂眩晕^*并^o降低 30% 移动速度，持续 3 秒^*。瘟疫会在 600 范围内的附近敌人之间^g无限弹射^*。\n\n瘟疫载体会立即击杀非精英的宠物单位，并获得远古野怪 ^o{60,80,100}% 的经验和金币。
+entities	Ability_PollywogPriest1_description_simple	电击一名敌方单位，对目标和其身后锥形范围内的所有敌人造成 ^o{105,170,235,300} 点魔法伤害^*。\n\n装备^g大师之杖^*后，^o冷却时间缩短至 4 秒^*，范围内的^o巫毒守卫^*提高 175 点攻击速度，持续 1 秒。
+entities	Item_OpheliasPact_description	每名玩家只能购买一次。不可丢弃。奖励永久生效。\n\n与奥菲莉娅缔结契约。累计 ^g25 点积分^*后，可选择一项永久的^o渡鸦^*强化。\n\n^o积分获取方式：^*\n- 协助击杀：^g+1 点^*\n- 囤积一波野怪：^g+3 点^*\n- 放置侦查守卫：^g+2 点^*\n- 摧毁敌方侦查守卫：^g+3 点^*\n- 放置渡鸦：^g+1 点^*\n\n达到 25 点后，从以下三项永久奖励中选择一项：\n\n^p守望者同盟^*：^o渡鸦^*视野范围 +300，持续时间 +30 秒，落地时提供 10 秒无遮挡视野。\n\n^c渡鸦先知^*：获得能显形 1000 范围内^o渡鸦^*的光环，^o渡鸦^*的施放距离 +400。\n\n^r渡鸦克星^*：^o渡鸦^*落地时击杀 1300 范围内的敌方^o渡鸦^*。每击杀一只敌方^o渡鸦^*，^o渡鸦^*的冷却时间缩短 30 秒。\n\n选择任意奖励后，击杀敌方^o渡鸦^*均额外获得 50 金币。
+entities	Item_OpheliasPact_description_simple	完成辅助行动可获取积分，累计 25 点后可任选一项永久的渡鸦强化。
+entities	Ability_Kane4_name	正面对决
+entities	Ability_Kane4_name:ult_boost	^g正面对决*^*
+entities	Ability_Kane4_description	凯恩总是冲在最前面。一旦他向敌人发出挑战，对方只能被迫应战。
+entities	Ability_Kane4_description2	^g该技能可由大师之杖强化。^*\n\n^g法杖效果：^*对决期间，凯恩受到来自对决目标以外的伤害降低 50%。
+entities	Ability_Kane4_description_simple	选择一名敌方英雄或一座敌方防御塔，强制双方互相攻击 ^o{3.5,4.25,5}^* 秒。\n\n^o对决^*双方会被显形、暴露视野，并获得最大移动速度。你还会获得 ^o{25,50,75}^* 点攻击速度。\n\n对防御塔使用时，技能冷却时间改为 20 秒。若敌方目标是英雄（幻象除外），且在^o正面对决^*期间死亡，^o正面对决^*永久获得 ^o{5,7,9} 层^*，每层提供 ^o1 点攻击力^*。\n\n^g大师之杖^*效果：对决期间，凯恩受到来自对决目标以外的伤害降低 50%。
+entities	Ability_Kane4_description_simple:ult_boost	^g对决期间，凯恩受到来自对决目标以外的伤害降低 50%。^*\n\n选择一名敌方英雄或一座敌方防御塔，强制双方互相攻击 ^o{3.5,4.25,5}^* 秒。\n\n^o对决^*双方会被显形、暴露视野，并获得最大移动速度。你还会获得 ^o{25,50,75}^* 点攻击速度。\n\n对防御塔使用时，技能冷却时间改为 20 秒。若敌方目标是英雄（幻象除外），且在^o正面对决^*期间死亡，^o正面对决^*永久获得 ^o{5,7,9} 层^*，每层提供 ^o1 点攻击力^*。
+entities	Ability_Kane4_IMPACT_effect	选择一名敌方英雄或一座敌方防御塔，强制双方互相攻击 ^o{3.5,4.25,5}^* 秒。\n\n对决双方会被显形、暴露视野，并获得最大移动速度。凯恩还会获得 ^o{25,50,75}^* 点攻击速度。\n\n对防御塔使用时，技能冷却时间改为 20 秒。若敌方目标是英雄（幻象除外），且在对决期间死亡，正面对决永久获得 ^o{5,7,9} 层^*，每层提供 ^o1 点攻击力^*。
+entities	Ability_Kane4_IMPACT_effect:ult_boost	选择一名敌方英雄或一座敌方防御塔，强制双方互相攻击 ^o{3.5,4.25,5}^* 秒。\n\n对决双方会被显形、暴露视野，并获得最大移动速度。凯恩还会获得 ^o{25,50,75}^* 点攻击速度。\n\n对防御塔使用时，技能冷却时间改为 20 秒。若敌方目标是英雄（幻象除外），且在对决期间死亡，正面对决永久获得 ^o{5,7,9} 层^*，每层提供 ^o1 点攻击力^*。^g对决期间，凯恩受到来自对决目标以外的伤害降低 50%。^*
+entities	Ability_Solstice3_description:Day_Solstice_Ult	^r白天^*\n每第 3 次攻击在 250 范围、180 度的扇形区域内造成 ^g{85,105,130,155} 点分裂物理伤害^*，并获得 ^g{25,30,35,40}% 生命偷取^*。\n额外伤害对小兵提高 120%。\n^r白天^*
+entities	Ability_Solstice3_description_simple:Day_Solstice_Ult	主动切换^r白天^*与^b夜晚^*形态。\n\n^r白天^*\n每第 3 次攻击附带 ^g{85,105,130,155} 点分裂物理伤害^*，并获得 ^g{25,30,35,40}% 生命偷取^*。\n\n额外伤害对小兵提高 120%。\n^r白天^*\n\n
+entities	Ability_Solstice3_description_simple:Day_Solstice	主动切换^r白天^*与^b夜晚^*形态。\n\n^r白天^*\n每第 3 次攻击附带 ^o{65,85,110,135} 点分裂物理伤害^*，并获得 ^o{10,15,20,25}% 生命偷取^*。\n\n额外伤害对小兵提高 120%。\n^r白天^*\n\n装备^g大师之杖^*后，移除技能冷却。白天的^o额外伤害提高 20 点^*，^o生命偷取提高 15%^*。夜晚额外造成^o目标最大生命值 5% 的伤害^*。
+entities	Ability_Solstice3_description_simple	主动切换^r白天^*与^b夜晚^*形态。\n\n^r白天^*\n每第 3 次攻击附带 ^o{65,85,110,135} 点分裂物理伤害^*，并获得 ^o{10,15,20,25}% 生命偷取^*。额外伤害对小兵提高 120%。\n^b夜晚^*\n每第 3 次攻击附带 ^o{90,125,160,195} 点物理伤害^*，并获得 ^o{10,15,20,25}% 生命偷取^*。\n\n装备^g大师之杖^*后，移除技能冷却。白天的^o额外伤害提高 20 点^*，^o生命偷取提高 15%^*。夜晚额外造成^o目标最大生命值 5% 的伤害^*。
+entities	Ability_Solstice3_description_simple:Night_Solstice	主动切换^r白天^*与^b夜晚^*形态。\n\n^b夜晚^*\n每第 3 次攻击附带 ^o{90,125,160,195} 点物理伤害^*，并获得 ^o{10,15,20,25}% 生命偷取^*。\n^b夜晚^*\n\n装备^g大师之杖^*后，移除技能冷却。白天的^o额外伤害提高 20 点^*，^o生命偷取提高 15%^*。夜晚额外造成^o目标最大生命值 5% 的伤害^*。
+entities	Ability_Solstice3_description_simple:Night_Solstice_Ult	主动切换^r白天^*与^b夜晚^*形态。\n\n^b夜晚^*\n每第 3 次攻击附带 ^g{90,125,160,195} 点加目标最大生命值 5% 的物理伤害^*，并获得 ^o{10,15,20,25}% 生命偷取^*。\n^b夜晚^*
+entities	Ability_Solstice3_description:Night_Solstice	^b夜晚^*\n每第 3 次攻击附带 ^o{90,125,160,195} 点物理伤害^*，并获得 ^o{10,15,20,25}% 生命偷取^*。\n^b夜晚^*
+entities	Ability_Solstice3_description:Night_Solstice_Ult	^b夜晚^*\n每第 3 次攻击附带 ^g{90,125,160,195} 点加目标最大生命值 5% 的物理伤害^*，并获得 ^o{10,15,20,25}% 生命偷取^*。\n^b夜晚^*
+interface	watch_system_bettitle_1stblood	第 1 滴血
+interface	watch_system_bet_tip_title3	预测第 1 滴血
+interface	watch_system_pickfirstblood	预测第 1 滴血
+entities	Ability_Thunderbringer4_IMPACT_effect:OnlyMidMap	^r中路乱斗：^*在目标位置召唤^o雷云^*，持续 ^o9 秒^*。期间落下 ^o{4,5,6} 道闪电^*，每道闪电击中 400 范围内的所有敌方单位，造成 ^o{150,175,200} 点魔法伤害^*并^o短暂击晕敌人^* 0.05 秒。
+entities	Ability_Thunderbringer4_description_simple:OnlyMidMap	^r中路乱斗：^*在目标位置召唤^o雷云^*，持续 ^o9 秒^*。期间落下 ^o{4,5,6} 道闪电^*，每道闪电击中 400 范围内的所有敌方单位，造成 ^o{150,175,200} 点魔法伤害^*并^o短暂击晕敌人^* 0.05 秒。
+entities	Ability_Gladiator4_IMPACT_effect	在身后召唤一辆战车，沿指定方向行进 2000 距离。战车为沿途的友军施加战争号角，持续 6 秒。\n\n抵达终点时，战车对 450 范围内的敌人造成 {300,450,600} 点魔法伤害并使其眩晕 1 秒。\n\n战车在昼夜均提供周围 800 范围的无遮挡视野。视野保留 3.34 秒。
+entities	Ability_Ophelia2_description_simple	对目标单位施加^o奥菲莉亚的审判^*。目标为友军时，在 ^o{5.5,5,4.5,4} 秒^*后将其传送回己方基地。若目标是你控制的单位，则立即传送。目标为敌人时，造成 ^o{90,160,230,300} 点魔法伤害^*。\n\n对自己施放时，在 3 秒后将所有受控单位传至身旁。\n\n无法对兵线小兵使用，但可以将己方攻城单位传送回安全地点。
+entities	Ability_Ophelia3_description_simple	以^o统御^*永久控制一个中立单位，最多同时控制 ^o{1,1,2,3}^* 个单位。\n\n受控单位的^o基础最大生命值至少为 {600,700,800,900}^*，并额外获得 ^o{0,60,90,120} 点最大生命值^*、^o{15,20,25,30} 点移动速度^*、^o{25,50,75,100} 点最大魔法值^*，以及^o每秒 {0.5,1,1.5,2} 点魔法恢复^*。\n\n最多储存 ^c{1,1,2,3} 次充能^*，每 ^c{24,21,18,15} 秒^*恢复 1 次。\n\n装备^g大师之杖^*后，可控制^o远古野怪^*；远古野怪可获得^o统御^*提供的完整^o移动速度^*加成。
+entities	Ability_Kraken2_IMPACT_effect	沿指定方向冲锋 {700,800,900,1000} 距离，期间对 200 范围内的敌人造成 ^o{60,90,120,150} 点魔法伤害^*。海啸冲锋撞到树木、悬崖或建筑时停止。\n\n冲锋期间，撞到的敌方英雄会被裹挟在身前。裹挟敌方英雄时若撞上地形，该英雄额外受到 ^o{50,100,150,200} 点魔法伤害^*并^o眩晕 {1,1.33,1.66,2} 秒^*。\n\n在冲锋停止处提供 500 范围的无遮挡视野，昼夜均有效，持续 5 秒。
+entities	Ability_Flux4_IMPACT_effect	将附近的敌方英雄朝你^o拉近或推离^* ^o{400,600,800}^* 距离，无视沿途障碍。\n\n在目标周围提供白天 1000、夜晚 700 范围的无遮挡视野，并显形 900 范围内的目标（含守卫），持续 3 秒。
+entities	Ability_Flux4_IMPACT_effect:ult_boost	从^g全地图^*将附近的敌方英雄朝你^o拉近或推离^* ^g{500,700,900}^* 距离，无视沿途障碍。\n\n在目标周围提供白天 1000、夜晚 700 范围的无遮挡视野，并显形 900 范围内的目标（含守卫），持续 3 秒。
+entities	Ability_Kraken3_ATTACK_IMPACT_effect	对 ^o325 范围内的目标造成额外 {55,110,165,220} 点物理伤害^*。\n\n攻击会缩短 1 秒冷却时间。\n\n幻象只造成 33% 的伤害。
+entities	Ability_Scout3_ATTACK_IMPACT_effect	使对手^o缴械 2 秒^*，并造成 ^o{1.4,1.6,1.8,2.0} 倍暴击伤害^*。\n\n攻击会缩短 1 秒冷却时间。
+entities	Item_GraveLocket_description	被动效果：囤积一波野怪时，你获得 25 金币和经验。你或与你同步的友方英雄^o反补^*己方小兵时，你获得^o该小兵 10% 的金币^*。\n\n在友方英雄附近停留 0.5 秒后自动^o同步^*。双方距离超过 1500 后，同步将在 12 秒后失效。\n\n同步期间，队友击杀敌方小兵时^o你获得 20% 金币^*；你击杀敌方小兵时^o队友获得 50% 金币^*。
+entities	Item_OrbOfZamos_description	被动效果：囤积一波野怪时，你获得 25 金币和经验。你或与你同步的友方英雄^o反补^*己方小兵时，你获得^o该小兵 10% 的金币^*。\n\n在友方英雄附近停留 0.5 秒后自动^o同步^*。双方距离超过 1500 后，同步将在 12 秒后失效。\n\n同步期间，队友击杀敌方小兵时^o你获得 20% 金币^*；你击杀敌方小兵时^o队友获得 50% 金币^*。
+entities	Ability_SirBenzington4_IMPACT_effect	^o引导 2 秒^*后跃至空中，进入无敌状态 1 秒。\n\n目标地点会出现逐渐扩大的影子。引导结束 1 秒后，本辛顿爵士落在该处，对 ^o{400,500,600} 范围^*内的敌人造成 ^o{300,400,500} 点魔法伤害^*，并施加^o骑士陨落^*，持续 2 秒。\n\n- 无论敌人身在何处，都能听到蓄力音效。
+entities	Ability_Martyr1_description_simple	惩击一名敌人，造成 ^o{75,100,125,150}^* 点伤害，并使目标周围 250 范围内的敌人^o降低 15% 移动速度。根据你^o已损失的^*生命值，额外造成最多 ^o{100,200,300,400} 点魔法伤害^*，并额外降低最多 ^o35%^* 移动速度。\n\n每点^o智力^*使效果达到上限的生命值阈值提高 0.2%。
+entities	Ability_Adrenaline4_IMPACT_effect	在阿德里纳林周围制造死亡光环，持续 ^o{4,4.5,5} 秒^*，并竖起碎片围墙。^o被困在死亡光环内的单位均无法离开^*。若有单位到了光环外，就会被强制传送回光环半径一半以内的位置。\n\n生效期间，^o阿德里纳林获得 100% 减速抗性和 100% 移动速度。每困住一名真实英雄，还额外获得 {3,4,5} 点力量、5 点攻击速度、1 点护甲和 1 点魔法护甲^*（敌方英雄按 2 倍计算）。加成最多叠加 7 层。\n\n施放 2 秒后可提前解除死亡光环。阿德里纳林死亡时，光环立即消失。阿德里纳林每累计受到相当于最大生命值 25% 的伤害，光环持续时间缩短 1 秒。
+entities	Ability_Adrenaline4_description_simple	在阿德里纳林周围制造死亡光环，持续 ^o{4,4.5,5} 秒^*，并竖起碎片围墙。^o被困在死亡光环内的单位均无法离开^*。若有单位到了光环外，就会被强制传送回光环半径一半以内的位置。\n\n生效期间，^o阿德里纳林获得 100% 减速抗性和 100% 移动速度。每困住一名真实英雄，还额外获得 {3,4,5} 点力量、5 点攻击速度、1 点护甲和 1 点魔法护甲^*（敌方英雄按 2 倍计算）。加成最多叠加 7 层。\n\n施放 2 秒后可提前解除死亡光环。阿德里纳林死亡时，光环立即消失。阿德里纳林每累计受到相当于最大生命值 25% 的伤害，光环持续时间缩短 1 秒。
+entities	State_Adrenaline_Ability4_Self_FRAME_effect	碎片围墙内每有一名真实英雄，你就获得 {3,4,5} 点力量、5 点攻击速度、1 点护甲和 1 点魔法护甲（敌方英雄按 2 倍计算）。\n阿德里纳林每累计受到相当于最大生命值 25% 的伤害，死亡光环的持续时间缩短 1 秒。
+entities	Ability_PuppetMaster1_description_simple	用傀儡丝线束缚敌方单位，施加 ^o{2.6,3.3,3.9,4.5} 秒的束缚^*，牵引力为 {80,100,120,140}。目标远离中心时会^o被拉回^*。
+entities	Item_Raven_description_simple:raven_buff_utility	从己方泉水召唤^o渡鸦^*，命令它飞向目标树木。渡鸦提供 ^g1300/1050 范围的^*^o视野^*，落地后^g提供 10 秒无遮挡视野^*，并暴露视野及显形 600 范围内的^r敌方渡鸦^*。\n\n^o渡鸦^*受到 2 次攻击后死亡，最多存在 ^g120 秒^*。渡鸦处于隐身状态，视为守卫。
+entities	Ability_PuppetMaster4_description_simple	获得 ^o{15,30,45} 点攻击速度^*。\n\n选定一名敌方单位，生成一个可被攻击、拥有 ^o{500,750,1000} 点生命值的傀儡^*。傀儡与目标相连，连线范围为 1500。傀儡会对目标造成相当于^o自身所受伤害 {110,120,130}% 的魔法伤害^*。\n\n施加在傀儡身上的减益与眩晕都会转移给目标。生命值降至 0 后，^o巫毒傀儡仍会存在 {1.5,2.25,3} 秒^*。\n\n装备^g大师之杖^*后，传递的魔法伤害提高至 {130,155,180}%，连线范围扩大至 2000。
+entities	Ability_PuppetMaster4_description_simple:ult_boost	获得 ^o{15,30,45} 点攻击速度^*。选定一名敌方单位，生成一个可被攻击、拥有 ^o{500,750,1000} 点生命值的傀儡^*。傀儡与目标相连，连线范围为 ^g2000^*。傀儡会对目标造成相当于^g自身所受伤害 {130,155,180}% 的魔法伤害^*。\n\n施加在傀儡身上的减益与眩晕都会转移给目标。生命值降至 0 后，^o巫毒傀儡仍会存在 {1.5,2.25,3} 秒^*。
+entities	State_WretchedHag_Ability4_FRAME_effect	必须学习缠绕，被缠绕状态才会生效。\n立即造成 {50,75,100,125} 点魔法伤害。\n此后每 3 秒造成 {15,25,40,50} 点魔法伤害。\n初始降低 {20,30,40,50}% 移动速度，减速在 7 秒内逐渐消退。
+entities	Ability_SnotterBoss1_description	受到攻击后，每 2 秒进行一次判定。有 30% 几率在 650 范围内随机一名敌方英雄所在的位置生成 7 只小鼻涕虫。\n\n小鼻涕虫拥有 250 点生命值、20 点攻击力、3 点护甲和 5.5 点魔法护甲，持续 7 秒。它们攻击非建筑单位时会施加可叠加的 1% 移速降低，持续 3 秒。
+entities	Ability_SnotterBoss1_description_simple	受到攻击后，每 2 秒进行一次判定。有 30% 几率在 650 范围内随机一名敌方英雄所在的位置生成 7 只小鼻涕虫。\n\n小鼻涕虫拥有 250 点生命值、20 点攻击力、3 点护甲和 5.5 点魔法护甲，持续 7 秒。它们攻击非建筑单位时会施加可叠加的 1% 移速降低，持续 3 秒。
+entities	Item_Chaosbrand_FRAME_effect	\n在四种元素形态间随机切换。^o每过一秒或每次攻击时^*，有 ^o5% 几率^*切换形态。不同形态提供不同加成：\n\n^o余烬霜寒^*：攻击使目标^o移动速度^*降低 40%，持续 2 秒。\n^o星陨^*：非持续伤害会在 2 秒内额外造成 ^o75 点魔法伤害^*。\n^o黄昏之怒^*：非持续伤害还会使目标损失相当于该伤害 27% 的^o魔法值^*。若目标已无魔法值，则改为扣除生命值。\n^o铁根^*：攻击使目标^o攻击速度^*降低 25%，持续 2 秒。\n\n主动使用时同时获得^o全部^*效果，持续 10 秒。
+entities	Ability_Prisoner4_IMPACT_effect:ult_boost	选定一名敌方英雄或自己，^g投掷一枚投射物^*，造成 ^o{100,150,200} 点高级物理伤害^*，并对目标和作用范围内的所有敌方英雄施加^o束缚之链^*，持续 2 秒。\n\n同时^g对目标施加当前等级的枷锁^*。^g对自己施放时，生效延迟为原来的 0.5 倍^*。
+entities	Ability_Electrician2_description_simple	消耗最多^o最大魔法值的 20%^*（至少需要 10 点魔法值），生成持续 ^o12 秒^*的护盾。护盾^o吸收所受伤害的 50%^*，吸收上限是^o施放时消耗的魔法值的 {0.75,0.9,1.05,1.2} 倍^*，并对附近的敌方单位^o每秒造成 {15,30,45,60} 点魔法伤害^*。可以在引导期间开启。\n\n装备^g大师之杖^*后，电磁护盾可以^o随时开关^*。即使电击兵的魔法值降到 0，伤害光环也会持续生效。
+entities	Ability_Electrician2_description_simple:ult_boost	^g可随时开关^*。\n消耗最多^o最大魔法值的 20%^*（至少需要 10 点魔法值），生成持续 ^o12 秒^*的护盾。护盾^o吸收所受伤害的 50%^*，吸收上限是^o施放时消耗的魔法值的 {0.75,0.9,1.05,1.2} 倍^*，并对附近的敌方单位^o每秒造成 {15,30,45,60} 点魔法伤害^*。可以在引导期间开启。
+entities	Ability_Adrenaline3_name	余烬碎片
+entities	State_Adrenaline_Ability3_Restrained_name	余烬碎片
+entities	State_Adrenaline_Ability3_Self_name	余烬碎片
+entities	State_Adrenaline_Ability3_name	余烬碎片
+entities	Ability_Kane1_name	伏击
+entities	State_Kane_Ability1_Slow_name	伏击
+entities	Item_Flayer_name	剥皮刀
+entities	Ability_Bushwack4_IMPACT_effect:ult_boost	每次攻击都会对敌人施加^o丛林毒素^*，持续 2.5 秒，最多叠加 ^o20 层^*。\n\n^o丛林毒素使目标显形^g并提供其视野^*^*，每秒造成 ^o{6,10,14}^* 点物理伤害（对首领最高 100 点），并^o每层窃取 {10,15,20} 点攻击速度^*。\n\n敌人的攻击速度最多降低 50 点。^o巨魔猎手最多获得 {200,300,400} 点额外攻击速度^*。
+entities	Ability_Bushwack4_description_simple:ult_boost	普通攻击或使用^y致残飞镖^*时，对非首领敌人施加^o丛林毒素^*，持续 2.5 秒，最多叠加 ^o20 层^*。\n\n^o丛林毒素使目标显形^g并提供其视野^*^*，每秒造成 ^o{6,10,14}^* 点物理伤害，并^o每层窃取 {10,15,20} 点攻击速度^*。\n\n敌人的攻击速度最多降低 50 点。^o你最多获得 {200,300,400} 点额外攻击速度^*。
+entities	Ability_Bushwack4_IMPACT_effect	普通攻击或使用^y致残飞镖^*时，对敌人施加^o丛林毒素^*，持续 2.5 秒，最多叠加 ^o20 层^*。\n\n^o丛林毒素使目标显形^*，每秒造成 ^o{6,10,14}^* 点物理伤害（对首领最高 100 点），并^o每层窃取 {10,15,20} 点攻击速度^*。\n\n敌人的攻击速度最多降低 50 点。^o巨魔猎手最多获得 {200,300,400} 点额外攻击速度^*。命中其他目标时，攻速加成重置。
+entities	Ability_FlintBeastwood4_description2	^g该技能可由大师之杖强化。^*\n\n^g法杖效果：^*魔法消耗降低至 {100,200,300}，并向目标 1500 范围内最近的另一名敌方英雄发射第二枪，威力为 35%。目标离开范围时，致命一击仍会继续引导。弗林特·比斯特伍德击杀真实的敌方英雄时，重置冷却。
+entities	Ability_PhoenixBoss1_IMPACT_effect	凤凰向空中发射火球^*，最多选中 600 范围内 8 个英雄所在的位置，并在地面留下标记。\n\n落地时^o造成 100 点魔法伤害^*并使目标燃烧，^o每秒受到的魔法伤害逐渐增加^*，直到目标接触地面的^c水^*。
+entities	Ability_PhoenixBoss1_description_simple	凤凰向空中发射火球^*，最多选中 600 范围内 8 个英雄所在的位置，并在地面留下标记。\n\n落地时^o造成 100 点魔法伤害^*并使目标燃烧，^o每秒受到的魔法伤害逐渐增加^*，直到目标接触地面的^c水^*。
+entities	Ability_DrunkenMaster1_description_simple	^o突进^*到敌人面前并打出一次^o强化攻击^*，造成 ^o50% 的攻击伤害 + {30,50,70,90} 点物理伤害^*，随后^o绕着目标旋转^*最多 1.5 秒。\n\n旋转结束或^o再次施放技能^*时，再打出一次^o强化攻击^*，将目标推离 300 距离，并使其^o降低 {15,20,25,30}% 移动速度^*，持续 2 秒。\n\n消耗 ^o6 层醉意^*可额外^o降低 30% 移动速度^*。
+entities	Ability_CorruptedDisciple4_description_simple:ult_boost	用电能使护甲过载，持续 ^o20 秒^*。每 ^g{0.7,0.6,0.5} 秒^*对附近^o当前生命值最低的目标^*造成 ^o{37.5,50,62.5} 点物理伤害^*和 ^o-1 点护甲^*，并^g弹射两次^*。始终优先选中受^o腐化链接^*影响的敌人。
+entities	Ability_CorruptedDisciple4_IMPACT_effect	每 ^o{0.8,0.7,0.6} 秒^*释放一道电弧，命中你周围 525 范围内当前生命值最低的目标，造成 ^o{37.5,50,62.5} 点物理伤害^*并施加一层感电，持续 3 秒。\n\n始终优先选中受腐化链接影响的敌人。技能持续 20 秒。
+entities	Ability_Gauntlet3_description_simple:Gauntlet_W1	停止攻击时每 ^o{0,0.8,0.6,0.4,0.2} 秒^*获得一层充能，最多 ^o{0,25,30,35,40} 层^*。\n\n^o攻击^*敌方英雄或首领时消耗全部充能。每消耗一层，使目标的移速和攻速降低、并窃取其攻击伤害，幅度均为 ^o1%^*。目标的施法速度每层还会降低 1 点。\n\n^c主动施放抓钩，将一名敌人^o拉到^*你正前方 100 距离处。^*
+entities	Ability_Gauntlet3_description_simple:Gauntlet_W2	停止攻击时每 ^o{0,0.8,0.6,0.4,0.2} 秒^*获得一层充能，最多 ^o{0,25,30,35,40} 层^*。\n\n^o攻击^*敌方英雄或首领时消耗全部充能。每消耗一层，使目标的移速和攻速降低、并窃取其攻击伤害，幅度均为 ^o1%^*。目标的施法速度每层还会降低 1 点。\n\n^c主动施放抓钩，将一名敌人^o拉到^*你正前方 100 距离处。^*
+entities	Ability_Gauntlet3_description_simple:Gauntlet_W3	停止攻击时每 ^o{0,0.8,0.6,0.4,0.2} 秒^*获得一层充能，最多 ^o{0,25,30,35,40} 层^*。\n\n^o攻击^*敌方英雄或首领时消耗全部充能。每消耗一层，使目标的移速和攻速降低、并窃取其攻击伤害，幅度均为 ^o1%^*。目标的施法速度每层还会降低 1 点。\n\n^c主动施放抓钩，将一名敌人^o拉到^*你正前方 100 距离处。^*
+entities	Ability_Gauntlet3_description_simple:Gauntlet_W4	停止攻击时每 ^o{0,0.8,0.6,0.4,0.2} 秒^*获得一层充能，最多 ^o{0,25,30,35,40} 层^*。\n\n^o攻击^*敌方英雄或首领时消耗全部充能。每消耗一层，使目标的移速和攻速降低、并窃取其攻击伤害，幅度均为 ^o1%^*。目标的施法速度每层还会降低 1 点。\n\n^c主动施放抓钩，将一名敌人^o拉到^*你正前方 100 距离处。^*
+entities	Ability_Tarot1_description_simple	向目标敌人发射飞镖，造成 ^o相当于自身攻击伤害 75% + {60,80,100,120} 的物理伤害^*，并使初始目标附近的所有单位移动速度降低 60%，减速效果在 4 秒内逐渐衰减。\n\n飞镖会在附近的敌人之间^o最多弹射 {2,4,6,8} 次^*，造成少量物理伤害。\n\n习得^o抽签好运^*后，初次命中和弹射均可暴击。
+entities	Ability_Moraxus2_description_simple	获得 ^o{0,2,4,6,8} 点护甲^*。\n\n^o吸收^*接下来 ^o2.5 秒^*内以你为目标的一项技能或技能投射物。成功吸收时，你造成的^o全部伤害提高 {0,15,20,25,30}%^*，并获得 ^o{0,200} 点移动速度^*与 ^o{0,40,60,80,100}% 减速抗性^*，持续 7 秒。
+entities	Ability_Pyromancer4_IMPACT_effect:ult_boost	对目标造成 ^g{750,1000,1250}^* 点魔法伤害，并^g对目标周围 600 范围内的敌人造成该伤害的 50%。^*
+interface	jade_sale_eyebrow	黑色星期五
+interface	jade_sale_title	翡翠全场立减 {percent}%
+interface	jade_sale_chip	-{percent}%
+interface	jade_sale_badge_unit	翡翠
+interface	jade_sale_ends_in	剩余 {time}
+interface	jade_sale_left_days	{days}天{hours}小时{minutes}分
+interface	jade_sale_left_hours	{hours}小时{minutes}分{seconds}秒
+entities	Ability_Pyromancer4_description	炎术士借助索尔赐予的力量，向一名敌人投掷炽热的火球，造成大量伤害。
+entities	Ability_Pyromancer4_description2	^g该技能可由大师之杖强化。^*\n\n^g法杖效果：^*伤害从 {450,725,1000} 提高至 {750,1000,1250}，并对目标周围 600 范围内的敌人造成该伤害的 50%。
+entities	Ability_Pyromancer4_description_simple	向一名敌方单位投掷炽热的火球，造成 ^o{450,725,1000} 点魔法伤害^*。\n\n装备^g大师之杖^*后，伤害提高至 ^o{750,1000,1250}^*，并对目标周围 600 范围内的敌人^o造成该伤害的 50%^*。
+entities	Ability_Pyromancer4_IMPACT_effect	对目标造成 {450,725,1000} 点魔法伤害。
+entities	Ability_Pyromancer4_description_simple:ult_boost	向一名敌方单位投掷炽热的火球，造成 ^g{750,1000,1250} 点魔法伤害^*，并^g对目标周围 600 范围内的敌人造成该伤害的 50%。^*
+entities	Item_ManaBattery_description	附近的^o敌人施放技能^*时获得一次充能。主动使用时消耗全部充能。
+entities	Item_ManaBattery_description_simple	敌人施放技能时积攒充能。主动使用可恢复少量生命值和魔法值。
+entities	Item_PowerSupply_description	附近的^o敌人施放技能^*时获得一次充能。主动使用时消耗全部充能。
+entities	Item_PowerSupply_description_simple	敌人施放技能时积攒充能。主动使用可消耗充能，恢复生命值和魔法值。
+interface	general_usd	美元
+interface	mstore_usd	美元
+interface	pofeatures_oneusd	美元
+interface	endstats_label_apm	手速
+interface	endstats_label_gpm	金币/分
+interface	player_stats_mmr	匹配评分
+interface	player_stats_psr	技术评分
+interface	player_stats_apm	手速
+interface	compendium_m_gpm	金币/分
+interface	compendium_m_apm	手速
+interface	ladder_field_acc_pub_skill	技术评分
+interface	ladder_field_acc_k:d:a	击杀/阵亡/助攻
+interface	ladder_field_acc_k_d_a	击杀/阵亡/助攻
+interface	ladder_fieldshort_acc_pub_skill	技术分
+interface	ladder_fieldshort_acc_k:d:a	击/亡/助
+interface	ladder_fieldshort_acc_k_d_a	击/亡/助
+interface	ladder_fieldshort_PlayerSkillRating	技术分
+interface	tpp_fps	帧率
+interface_test_suite	test_server_smoothline_type_v	垂直
+interface_test_suite	test_server_smoothline_type_h	水平
+entities	Hero_Adrenaline_role	阿德里纳林擅长游走抓人。面对超过 1 名敌方英雄时，碎片爆破更能发挥威力。余烬碎片和死亡光环能有效克制高机动性的英雄。
+entities	Hero_Chi_role	齐擅长操纵生命力，把敌人的力量反过来对付他们。致残穿刺可限制依赖普通攻击的英雄。大彻大悟会强化齐的其他技能，并按目标的额外普攻每秒伤害造成额外伤害。
+entities	Hero_Grinex_role	裂隙潜行者格里内克斯擅长游走抓人，用隐身和诡计接近敌人，再以爆发伤害击杀。利用他强势的对线能力，可以在对手成型前压制他们。
+entities	Hero_Jeraziah_role	杰拉西亚适合作为半核心或核心。内在之光能提供强力治疗，守护符咒赋予魔法免疫，索尔的祝福可为队伍提供物理抗性。他更适合承担核心职责，发挥这些技能的价值。
+entities	Hero_Klanx_role	卡兰克斯是依赖站位的核心英雄，能够跨越地形。他的跟班会协同攻击，造成可观伤害，敌人也可以躲开。借助 H.A.W.K.，卡兰克斯能从意想不到的位置包抄敌人。
+entities	Hero_Bramble_role	荆棘兽是耐打的力量英雄，擅长抵挡范围伤害，还能用缠结藤墙把敌方队伍分隔开。
+entities	Hero_Tundra_role	坦卓通常负责游走抓人，用凛冬之唤侦察目标。穿刺碎片和雪崩都能穿透免疫效果，因此在各个阶段都能有效限制敌方输出核心。
+entities	Item_IoynStone_IMPACT_effect:ioyn_stone_illusion	目标的技能冷却时间和魔法消耗降低 10%，持续 12 秒。为选中的友军或自己生成一个幻象。幻象造成 35% 伤害，承受 300% 伤害，持续 10 秒。\n\n丢下艾恩石会清空全部充能。
+entities	Item_GrimoireOfPower_description_simple	^o灼伤、魔法吸血修正^*\n缩短冷却时间，提高技能伤害。
+entities	Item_GrimoireOfPower_FRAME_effect	25% 非持续魔法伤害吸血（对非英雄单位为 7%）。
+entities	Item_SpellSunder_FRAME_effect	\n^o对玩家控制的单位造成魔法伤害时^*施加减益，每秒造成相当于^o目标当前生命值 4% 的魔法伤害^*，并^o降低目标 75% 的生命恢复^*，持续 3 秒。\n\n若触发该效果的是持续伤害，减益伤害降至 33%。\n\n法术裂解的减益无法叠加，其自身造成的持续伤害也不会再次触发。
+entities	Item_Brutalizer_ATTACK_IMPACT_effect:brutalizer_shopdescription	^g近战^*单位有 ^o25% 概率^*对目标造成 100 点额外物理伤害并^o使其眩晕 1.5 秒^*。\n\n^g远程^*单位的触发概率为 ^o10%^*。
+entities	Item_ImmortalPride_description_simple	^o眩晕与减益抗性修正^*\n主动开启可大幅提高力量与伤害，期间会持续消耗自身生命值。
+entities	Item_ShamansHeaddress_description_simple	^o魔法护甲、眩晕与减益抗性修正^*\n10 点魔法护甲\n每秒恢复 8 点生命值
+entities	Item_Soultrap_description	你周围 1000 范围内的^o敌方英雄阵亡^*时，灵魂陷阱获得一次充能。\n\n每次使用消耗 1 次充能。虚无宝石无法抵挡该物品的效果。
+entities	Item_StaffOfTheMaster_description_simple	可强化多名英雄的技能。查看技能提示可确认哪些技能支持强化。
+entities	Item_WhisperingHelm_IMPACT_effect	^o支配目标^*，获得其控制权，并永久改变其所属阵营。同一时间最多支配^o一个单位^*。\n\n被支配单位的^o最大生命值至少为 700^*，获得 ^o1 点魔法恢复^*、相当于^o你自身伤害 15%^*的额外伤害，以及相当于^o你自身移动速度 10%^*的额外移动速度。
+entities	Item_Wingbow_description	^g远程英雄^*获得 ^o150 攻击距离与 20% 闪避^*。\n\n^g近战英雄^*获得 ^o75 攻击距离、35% 闪避、无视单位碰撞，以及 25 点移动速度^*。
+entities	Item_Dreamcatcher_description	你周围 1000 范围内的^o敌方英雄阵亡^*时，捕梦者获得一次充能。\n\n每次使用消耗 1 次充能。虚无宝石无法抵挡该物品的效果。充能未满时，每 3 分钟自动获得 1 次充能。
+entities	Item_SavageMace_description	^o100% 概率触发必中^*，使你的攻击不会落空。\n\n攻击时有 ^o40% 概率^*对目标造成 ^o120 点额外物理伤害^*，并使其眩晕 0.1 秒。\n\n幻象也能触发此效果，但只造成 33% 的额外伤害，且不会造成眩晕。
+entities	Item_SavageMace_description_simple	攻击时有概率造成短暂眩晕。\n使攻击必中。
+interface	player_role_carry_tip	核心英雄前期较弱，但到了^688后期^*会变得非常强大。积累足够的^688金币和经验^*后，他们的任务是打出^688高额伤害^*，带领队伍取胜。
+interface	lobby_timer_waiting_for_server	正在等待游戏服务器…
+client_messages	game_countdown	^279* 游戏将在 {value} 秒后开始…
+interface	options_search_terms	输入搜索词
+entities	Ability_Adrenaline1_description_simple	朝目标方向投出高速穿透碎片，对命中的敌方单位造成相当于 ^o{75,110,145,180} + 自身力量的 {30,40,50,60}%^* 的魔法伤害（对非英雄单位为 0.75 倍），并使其^o移动速度降低 15%，持续 2 秒^*。后续每枚碎片使命中的目标额外减速 5%，最多叠加 ^o{1,2,3,4} 层^*。\n\n若碎片^c命中至少 2 名敌方英雄^*，则^o在 7 秒内使本技能的冷却时间缩短 0.6 秒、法力消耗降低 {10,15,20,25}^*（最多触发 2 次）。每命中一名敌方英雄，还会使冲锋的冷却时间缩短 1 秒。
+entities	Ability_Adrenaline1_IMPACT_effect	朝目标方向投出高速穿透碎片，对命中的敌方单位造成相当于 ^o{75,110,145,180} + 自身力量的 {30,40,50,60}%^* 的魔法伤害（对非英雄单位为 0.75 倍），并使其^o移动速度降低 15%，持续 2 秒^*。后续每枚碎片使命中的目标额外减速 5%，最多叠加 ^o{1,2,3,4} 层^*。\n\n若碎片^c命中至少 2 名敌方英雄^*，则^o在 7 秒内使本技能的冷却时间缩短 0.6 秒、法力消耗降低 {10,15,20,25}^*（最多触发 2 次）。每命中一名敌方英雄，还会使冲锋的冷却时间缩短 1 秒。
+entities	Ability_Berzerker2_IMPACT_effect	给一名敌方英雄施加死亡印记，持续 ^o10 秒^*。期间你可以获得该目标的视野。\n\n面朝目标或向目标移动时，获得 ^o{15,20,25,30}% 移动速度和 {30,40,50,60} 攻击速度^*，并无视单位碰撞。离开触发条件后，效果仍持续 1.5 秒。\n\n若目标在死亡印记生效期间阵亡，重置本技能与链刃穿刺的冷却时间。
+entities	Ability_Berzerker2_description	一旦狂战士锁定目标，任何阻碍都拦不住他。
+entities	Ability_Berzerker2_description_simple	给一名敌方英雄施加^o死亡印记^*，持续 ^o10 秒^*。期间你可以获得该目标的视野。\n\n面朝目标或向目标移动时，获得 ^o{15,20,25,30}% 移动速度和 {30,40,50,60} 攻击速度^*，并无视单位碰撞。离开触发条件后，效果仍持续 1.5 秒。\n\n若目标在^o死亡印记^*生效期间阵亡，重置本技能和^o链刃穿刺^*的冷却时间。
+entities	Ability_Goldenveil2_description_simple	^r栖息\n跳上目标树木，获得 ^o无障碍视野并进入 ^o隐身状态。\n\n^r俯冲\n跳向目标地点。若从树上发动，对范围内所有敌人造成 ^o{60,120,180,240} 点魔法伤害^*，并使其^o眩晕 {1.3,1.6,1.9,2.2} 秒^*。若直接从地面发动，施法距离、滞空时间、魔法伤害和眩晕时间均减少 50%。随后栖息进入 ^o{12,11,10,9} 秒冷却。\n\n^R受到敌方英雄或玩家控制单位的伤害时，栖息的冷却时间会设为 ^o{1.75,1.5,1.25,1} 秒。
+entities	Ability_Hellbringer4_description_simple	在目标地点召唤大恶魔，对范围内所有敌人造成 ^o100 点魔法伤害，并在 3 秒内额外造成 {50,100,150} 点魔法伤害^*，同时使其^o眩晕 1 秒^*。\n\n玛尔法斯对自身周围 225 范围内的敌人每秒造成 ^o{20,40,60} 点高阶魔法伤害^*，拥有 ^o{20,40,60} 额外攻击速度^*，并对建筑造成 ^o25% 额外伤害^*。\n\n^g大师之杖：^*首次施法 0.25 秒后在同一位置^o再次发动^*，召唤第二只 ^o玛尔法斯^*。玛尔法斯的最大生命值和攻击伤害降低 ^o25%^*。
+entities	State_Ichor_Ability1_FRAME_effect	攻击命中时，攻击者回复 {15,25,35,45} + 自身已损失生命值的 {2}%（若已受到生命汲取限制，则只回复 0.5 倍）。\n若攻击者当前没有生命汲取限制，则施加该状态，持续 1.2 秒。
+entities	Ability_KingKlout1_IMPACT_effect	学习后，每 6 秒获得 1 名跟随你的仆从，最多 ^o7 名^*。对敌人施放时，投出队首的仆从，效果取决于其颜色：\n\n- ^b蓝色^*：造成 ^o{70,90,110,130} 点魔法伤害^*，并弹向附近敌人。\n- ^r红色^*：除 ^b蓝色^*的效果外，还会在 {3} 秒内对范围内的敌人造成可叠加的 ^o{15,20,25,30} 点魔法伤害^*（最多 5 层），并施加 ^o{10,15,20,25}% 逐渐衰减的移动减速^*。\n- ^g绿色^*：与 ^r红色^*相同，但额外弹向两名附近的敌人。\n\n- 附近有敌方英雄阵亡时，若仆从少于 7 名，则生成一名 ^r红色^*仆从，否则升级一名现有仆从。\n- 每第 5 名生成的仆从为 ^r红色^*。\n- 生成 ^b蓝色^*仆从时，有 10% 概率升级成 ^r红色^*。\n- 生成 ^r红色^*仆从时，有 25% 概率升级成 ^g绿色^*。
+entities	Ability_KingKlout1_IMPACT_effect:ult_boost	学习后，每 ^g3 秒^*获得 1 名跟随你的仆从，最多 ^o7 名^*。对敌人施放时，投出队首的仆从，效果取决于其颜色：\n\n- ^r红色^*：强化为 ^r红色^*，保留 ^b蓝色^*的效果，并在 {3} 秒内对范围内的敌人造成可叠加的 ^o{15,20,25,30} 点魔法伤害^*（最多 5 层），以及 ^o{10,15,20,25}% 逐渐衰减的移动减速^*。\n- ^g绿色^*：与 ^r红色^*相同，但额外弹向两名附近的敌人。\n\n- 附近有敌方英雄阵亡时，若仆从少于 7 名，则生成一名 ^g绿色^*仆从，否则升级一名现有仆从。\n- 每第 5 名生成的仆从为 ^r红色^*。\n- 生成 ^r红色^*仆从时，有 ^g50% 概率^*升级成 ^g绿色^*。
+entities	Ability_Klanx1_tooltip_flavor	致盲防菜鸟手雷
+entities	Ability_Klanx2_tooltip_flavor	高空滑翔翼
+entities	Ability_MasterOfArms4_description_simple	为自己或一名友方英雄施加护盾，^o吸收减伤后实际受到的 {200,400,600} 点伤害^*，最长持续 8 秒。\n\n无论护盾是否存在，你都会获得武器加成，持续 14 秒：^r猎豹^*获得 ^o{100,150,200} 攻击速度^*，^b推土机^*获得 ^o{40,50,60} 额外攻击伤害^*。此外，在最初 6 秒内获得 ^o{60,90,120} 逐渐衰减的移动速度^*。\n\n^g大师之杖^*会使本技能提供的攻击速度和攻击伤害加成降为原来的 70%。
+entities	Ability_MasterOfArms4_description_simple:ult_boost	为自己或一名友方英雄施加护盾，^o吸收减伤后实际受到的 {200,400,600} 点伤害^*，最长持续 8 秒。\n\n无论护盾是否存在，你都会获得 ^o{70,105,140} 攻击速度^*和 ^o{28,35,42} 额外攻击伤害^*，持续 14 秒。此外，在最初 6 秒内获得 ^o{60,90,120} 逐渐衰减的移动速度^*。
+entities	Ability_MasterOfArms4_IMPACT_effect	为自己或一名友方英雄施加护盾，^o吸收减伤后实际受到的 {200,400,600} 点伤害^*，最长持续 8 秒。\n\n无论护盾是否存在，你都会获得武器加成，持续 14 秒：^r猎豹^*获得 ^o{100,150,200} 攻击速度^*，^b推土机^*获得 ^o{40,50,60} 额外攻击伤害^*。此外，在最初 6 秒内获得 ^o{60,90,120} 逐渐衰减的移动速度^*。
+entities	Ability_MasterOfArms4_IMPACT_effect:ult_boost	为自己或一名友方英雄施加护盾，^o吸收减伤后实际受到的 {200,400,600} 点伤害^*，最长持续 8 秒。\n\n无论护盾是否存在，你都会获得 ^g{70,105,140} 攻击速度^*和 ^g{28,35,42} 额外攻击伤害^*，持续 14 秒。此外，在最初 6 秒内获得 ^o{60,90,120} 逐渐衰减的移动速度^*。
+entities	Ability_Mimix3_description	每次使用技能时，被动获得可叠加的 ^o{30,40,50,60} 攻击速度（附近每个己方幻象额外提供 {10,15,20,25}）^*，持续 8 秒，最多增加 300 攻击速度。\n\n若己方幻象在森普勒周围 900 范围内消失，他会额外获得 ^o{5,10,15,20} 攻击速度，持续 6 秒^*，最多增加 {20,40,60,80} 攻击速度。此加成可与前一项叠加。
+entities	Ability_Mimix3_description_simple	每次使用技能时，被动获得可叠加的 ^o{30,40,50,60} 攻击速度（附近每个己方幻象额外提供 {10,15,20,25}）^*，持续 8 秒，最多增加 300 攻击速度。\n\n若己方幻象在森普勒周围 900 范围内消失，他会额外获得 ^o{5,10,15,20} 攻击速度，持续 6 秒^*，最多增加 {20,40,60,80} 攻击速度。此加成可与前一项叠加。
+entities	Ability_Bramble1_description_simple	持续 2.5 秒向前方喷出孢子，^o在 3 秒内最多造成 {100,175,250,325} 点魔法伤害^*，并回复相当于对敌方英雄造成伤害 0.4 倍的生命值。伤害效果额外残留 0.5 秒。2.5 秒后，仍在锥形范围内的敌人会被^o眩晕 1.75 秒^*。\n\n^o溢出的治疗会转为持续 5 秒的护盾^*，护盾最多吸收 300 点伤害。
+entities	Ability_Bramble1_IMPACT_effect	向前方 100 度、半径 400 的锥形范围喷出孢子，持续 2.5 秒。孢子使敌人在 3 秒内受到 ^o{100,175,250,325} 点持续魔法伤害^*，并为你回复相当于对敌方英雄造成伤害 0.4 倍的生命值。敌人离开范围后，持续伤害残留 0.5 秒。\n\n2.5 秒后，仍在孢子范围内的敌人会被眩晕 1.75 秒。\n\n^o溢出的治疗会转为持续 5 秒的护盾^*，护盾最多吸收 300 点伤害。
+entities	Ability_Bramble3_description_simple	技能冷却完毕时，下次攻击会啃咬目标，造成^o相当于荆棘兽最大生命值 {0,5,6,7,8}% 的额外魔法伤害，最多 300 点^*，并回复相当于该伤害 0.4 倍的生命值，随后技能进入冷却。^o溢出的治疗会转为持续 5 秒的护盾^*，护盾最多吸收 300 点伤害。\n\n^g大师之杖^*使你的最大生命值提高 10%，每次击杀或助攻再提高 1%，并将技能冷却缩短至 3 秒。
+entities	Ability_Bramble3_description_simple:ult_boost	技能冷却完毕时，下次攻击会啃咬目标，造成^o相当于荆棘兽最大生命值 {0,5,6,7,8}% 的额外魔法伤害，最多 300 点^*，并回复相当于该伤害 0.4 倍的生命值，随后技能进入冷却。^o溢出的治疗会转为持续 5 秒的护盾^*，护盾最多吸收 300 点伤害。\n\n^g被动使你的最大生命值提高 10%，每次击杀或助攻再提高 1%。^*
+entities	Ability_Bramble3_ATTACK_IMPACT_effect	技能冷却完毕时，下次攻击会啃咬目标，造成^o相当于荆棘兽最大生命值 {0,5,6,7,8}% 的额外魔法伤害，最多 300 点^*，并回复相当于该伤害 0.4 倍的生命值，随后技能进入冷却。\n\n^o溢出的治疗会转为持续 5 秒的护盾^*，护盾最多吸收 300 点伤害。
+entities	Ability_Revenant4_description_simple	你可以在 ^o灵魂裹尸布^*效果下施放所有技能。随着显形等级提高，其他技能也会得到^o强化^*：\n• ^c1 级^*：灵魂裹尸布提高 18% 移动速度。\n• ^c2 级^*：亵渎额外提供 120 攻击速度，完成一次攻击后消耗。\n• ^c3 级^*：苦痛折磨使目标受到的治疗、吸血和生命恢复降低 33%。\n\n^o你的技能会复制^*到范围内最多 ^o{0,1,2}^* 个额外目标。\n\n可在英雄达到 ^o4、8 和 12 级时升级^*。\n\n^g大师之杖^*：本技能提高一级，最高 4 级。\n^o显形^*达到 4 级时，你的技能会复制到范围内最多 4 个额外目标。
+entities	Ability_Bear2_description_simple:Yogiq_Boosted	被动使^o对野怪的攻击伤害^*提高 ^y+100%^*。\n\n^y强化：^*额外伤害加倍至 100%。
+entities	Ability_Zephyr2_description_simple:ult_boost	每 ^g4 秒^*或击杀一个单位时，生成一个 ^o旋风^*，最多 ^g{7,9,11,13} 个旋风^*。每个 ^o旋风^*在风神周围每秒造成 ^o9 点魔法伤害^*，持续 40 秒。\n\n主动消耗一个 ^o旋风^*，^o恢复 20 点生命值^*。^o旋风^*自然消失时也会恢复等量生命值。
+entities	State_Hypercrown_FRAME_effect	每受到 4 次攻击，释放一次电击，对攻击者和附近 6 名敌人各造成 200 点魔法伤害。
+entities	Ability_Magmus3_tooltip_flavor	谁点的特脆款？
+entities	Ability_Gemini4_description_simple:ult_boost	分化为^g三道^*精魂：^r火^*、^b冰^*和^g光^*。^o每道精魂继承^*你的移动速度，拥有 {6,9,12} 点魔法护甲，其属性相当于你属性的 100%^*。它们保留你当前的生命值和法力值百分比。^o任何一道精魂死亡，你也会死亡^*。\n\n^r火^*、^b冰^*和^g光^*可以重新合为^o双子狼^*。^r光同时靠近火和冰时，造成的伤害降低 67%。^*
+entities	Ability_Skrap4_description_simple	选择一条兵线，在该路召唤不可控制的沃拉克斯。它拥有 ^o{2000,3500,5000} 点生命值^*和 ^o{100,120,140} 点攻击伤害^*。^o按召唤时已过去的每分钟计算，额外获得 2 点攻击伤害、0.3 点护甲和 20 点最大生命值^*。\n\n沃拉克斯会推进兵线，攻击时^o使敌方防御塔无法攻击^*，但自身会损失最大生命值的 1/12。\n\n敌人始终可以看到沃拉克斯。沃拉克斯击杀小兵时，若斯卡普与它相距超过 1500，只能获得 65% 的金币赏金。
+entities	Ability_SandWraith1_IMPACT_effect	向 2000 距离内的敌方单位或地点释放沙漠诅咒，对命中的敌人造成 ^o{70,120,170,220} 点魔法伤害^*。若直接以敌人为目标，目标会在身后留下沙径，且附近属于沙之怨灵的幻象会获得急速效果并攻击该目标。\n\n沙之怨灵在沙地上获得^o熟悉地形^*，离开后效果仍持续 3 秒。敌人进入沙地时受到^o沙漠诅咒^*，离开后效果仍持续 1 秒。
+interface	main_login_password_saved	〈已保存〉
+interface	mstore_package_6voucher_count	1 份
+interface	mm_ru_region	独联体
+entities	Ability_MonkeyKing1_description_simple	向前^o冲刺^*，对沿途敌人造成相当于^o攻击力 + {15,30,45,60}^* 的物理伤害。\n\n^o首次冲刺^*命中敌人后，^o2 秒内可再次冲刺^*。\n\n装备^g大师之杖^*后，首次冲刺命中即可解锁^o第三段冲刺^*。
+entities	Ability_MonkeyKing1_description_simple:ult_boost	向前^o冲刺^*，对沿途敌人造成相当于^o攻击力 + {15,30,45,60}^* 的物理伤害。\n\n^o首次冲刺^*命中后，可在^o2 秒内^*再^g冲刺 2 次^*。^g末段冲刺造成 0.7 倍伤害。^*
+entities	Ability_MonkeyKing1_description	齐天大圣向前冲刺，对沿途敌人造成伤害。命中敌人后，2 秒内可再次冲刺。
+entities	Ability_MonkeyKing1_description2	^g大师之杖可强化此技能。^*\n\n^g强化效果：^*首次冲刺命中敌人后，可施放第三段冲刺。末段造成 0.7 倍伤害。
+entities	Ability_MonkeyKing1_IMPACT_effect	沿可通行路径向前冲刺 300 距离，对沿途敌人造成^o相当于攻击力 + {15,30,45,60} 的物理伤害^*。\n\n首次冲刺造成伤害后，2 秒内可再次冲刺。定身或束缚期间无法冲刺。
+entities	Ability_MonkeyKing1_IMPACT_effect:ult_boost	沿可通行路径向前冲刺 300 距离，对沿途敌人造成^o相当于攻击力 + {15,30,45,60} 的物理伤害^*。\n\n首次冲刺造成伤害后，2 秒内^g最多可再冲刺 2 次^*。定身或束缚期间无法冲刺。^g末段造成 0.7 倍伤害。^*
+entities	Ability_MonkeyKing1_IMPACT_effect:CloudCutter	沿可通行路径向前冲刺 300 距离，对沿途敌人造成相当于攻击力的物理伤害。
+entities	Ability_MonkeyKing2_description	齐天大圣借目标之力腾空翻越，将其向后推开。
+entities	Ability_MonkeyKing2_description_simple	翻越^m单位^*或^y建筑^*，落在其身后 ^m300^*/^y600^* 距离处。若目标为^o敌方单位^*，还会将其击退。^o2.35 秒内可再次跳跃^*。\n\n被翻越或处于落点附近的敌人受到 ^o{100,150,200,250} 点物理伤害^*，并^o减速 {20,40,60,80}%^*，减速在 2 秒内逐渐消退。连续命中同一敌人时，每次伤害为上一次的 50%。\n\n装备^g大师之杖^*后，^o可额外跳跃 1 次^*，也可^o借树木起跳^*。
+entities	Ability_MonkeyKing2_description_simple:ult_boost	翻越^m单位^*或^y建筑^*，落在其身后 ^m300^*/^y600^* 距离处。若目标为^o敌方单位^*，还会将其击退。2.35 秒内^g最多可再跳跃 2 次^*。\n\n被翻越或处于落点附近的敌人受到 ^o{100,150,200,250} 点物理伤害^*，并^o减速 {20,40,60,80}%^*，减速在 2 秒内逐渐消退。连续命中同一敌人时，每次伤害为上一次的 50%。
+entities	Ability_MonkeyKing2_description2	^g大师之杖可强化此技能。^*\n\n^g强化效果：^*可额外跳跃 1 次，并可借树木起跳。
+entities	Ability_MonkeyKing2_description2:ult_boost	^g可额外跳跃 1 次，并可借树木起跳。^*
+entities	Ability_MonkeyKing2_IMPACT_effect:MonkeyKingVault2	再次施放蜻蜓点水。若目标在过去 3 秒内已被此技能击中，本次伤害减半。
+entities	Ability_MonkeyKing3_description	齐天大圣猛击前方地面，隆起一座土丘。土丘升起和崩塌时都会击飞附近敌人。
+entities	Ability_MonkeyKing3_description_simple	^o猛击^*前方地面，隆起一座土丘，将附近敌人^o击飞 0.5 秒^*并造成 ^o{70,100,130,160} 点魔法伤害^*。\n\n2 秒后土丘崩塌，再次击飞附近敌人并造成相同伤害。\n\n^o使用蜻蜓点水时，可将土丘当作建筑翻越。^*
+entities	Ability_MonkeyKing3_IMPACT_effect	在前方隆起半径为 200 的土丘，对范围内敌人造成 {70,100,130,160} 点魔法伤害并击飞 0.5 秒。\n\n2 秒后土丘崩塌，再次对附近敌人造成相同效果。\n\n^o可用蜻蜓点水翻越土丘，效果与翻越建筑相同。^*
+entities	Ability_MonkeyKing4_description	脱离战斗后，齐天大圣唤来筋斗云，大幅提高移动速度，并加快魔法恢复。
+entities	Ability_MonkeyKing4_description_simple	驾上筋斗云，获得 ^o{10,20,30}% 移动速度加成^*和 ^o{3,5,7} 点魔法恢复^*。\n\n受到^o敌方英雄伤害^*时，^o筋斗云消散，技能进入冷却^*。
+entities	Ability_MonkeyKing4_IMPACT_effect	连续 5 秒未受伤害后，获得 ^o{10,20,30}% 移动速度加成^*和 ^o{3,5,7} 点魔法恢复^*。\n\n受到敌方英雄伤害时，筋斗云消散。
+entities	Gadget_MonkeyKing_Ability3_name	土丘
+entities	Item_Madfreds_BrassKnuckles_description	每次击杀敌方英雄或获得助攻，积累一层充能。^o每层永久增加 4 点攻击力^*，最多积累 ^c5 层^*。\n\n^c充能叠满^*时，还会获得 ^o15 点移动速度^*。
+entities	Item_Madfreds_BrassKnuckles_description_simple	击杀敌方英雄或获得助攻可叠加充能，提升攻击力。
+entities	Ability_MonkeyKing3_IMPACT_effect:Speeding	在前方隆起半径为 200 的土丘，对范围内敌人造成 {70,100,130,160} 点魔法伤害并击飞 0.5 秒。\n\n2 秒后土丘崩塌，再次对附近敌人造成相同效果。\n\n^o可用蜻蜓点水翻越土丘，效果与翻越建筑相同。^*
+entities	Ability_MonkeyKing2_IMPACT_effect	翻越目标，将其推开 200 距离；若目标为敌人，则对其施加腾跃效果。落在目标身后 300 距离处（建筑为 600），产生持续 0.3 秒的冲击波，对半径 250 内的敌人施加腾跃效果。\n\n2.35 秒内可再次施放，施法距离提高至 300。\n\n首次命中造成 {100,150,200,250} 点物理伤害，并使目标减速 {20,40,60,80}%，减速在 2 秒内逐渐消退。连续命中时，每次伤害减半。快速连跳可将目标推入第一次冲击波，使其受到 3 次效果。
+entities	Ability_MonkeyKing2_IMPACT_effect:ult_boost	翻越目标^g或树木^*，将其推开 200 距离；若目标为敌人，则对其施加腾跃效果。落在目标身后 300 距离处（建筑为 600），产生持续 0.3 秒的冲击波，对半径 250 内的敌人施加腾跃效果。\n\n2.35 秒内^g最多可再施放 2 次^*，施法距离提高至 300。\n\n首次命中造成 {100,150,200,250} 点物理伤害，并使目标减速 {20,40,60,80}%，减速在 2 秒内逐渐消退。连续命中时，每次伤害减半。快速连跳可将目标推入第一次冲击波，使其受到 3 次效果。
+entities	Item_Arcana_name	奥秘法杖
+entities	Item_AcolytesStaff_name	侍僧之杖
+entities	Ability_Tarot4_description	塔萝的射击极为精准，经常能击中致命的弱点。
+entities	State_ManaPotion_FRAME_effect	受到非兵线小兵、非Boss中立单位的伤害时效果驱散
+entities	State_Berzerker_Ability1_Self_description	已连接目标！再次激活以定身目标。
+entities	Ability_Andromeda1_description	安德洛墨达从自己的维度中扯出一颗彗星砸向敌人，对其造成伤害并使其眩晕。
+entities	Ability_Nomad2b_description	流浪者派遣一个幻象代替自己向对手发起冲锋，造成巨额伤害。
+entities	Ability_Gladiator3_ATTACK_IMPACT_effect	在技能未冷却时，增加 {20,40,60,80} 伤害。\n\n攻击敌方单位时，你的下一次攻击将在 {380,420,460,500} 范围内造成 100% 溅射的真实伤害。\n\n攻击防御塔或建筑会触发冷却，但不触发溅射伤害.攻击友方单位不会触发冷却，但仅增加 0.5 倍的额外伤害。
+entities	Ability_WarBeast1_description	战争野兽从冥界召唤地狱犬来攻击他的敌人。
+entities	Ability_Solstice1_description:Night_Solstice	索尔丝将自己隐匿于月光之下，向她的敌人发起冲锋。
+entities	Ability_Solstice1_description:Night_Solstice_Ult	索尔丝将自己隐匿于月光之下，向她的敌人发起冲锋。
+entities	Ability_Warchief4_IMPACT_effect	使用时，释放一个光环，对 900 范围内的自身和友方英雄施加 ^o战吼^*,持续 ^o{8,10,12} 秒^*.\n\n^o对于战争酋长自身，冷却时间以 3.5 倍速减少.^*
+entities	Ability_Legionnaire4_description_simple	尝试 ^o斩首^*一名受伤的敌方单位，如果其生命值低于 ^o{300,450,600}^*,则 ^o直接将其击杀^*.\n\n否则，对其造成 ^o{150,250,350} 点魔法伤害^*.\n\n^g大师之仗^*现在会在你 ^o成功斩首^*一名英雄时，立即 ^o刷新你的所有技能^*.
+entities	Ability_Andromeda3_description	安德洛墨达与她家乡维度的链接，将力量赐予附近的盟友，使他们能通过攻击造成更多伤害。
+entities	Ability_Kinesis4_description	同时举起多个实体并将它们一次性砸下。
+entities	Ability_Shellshock3_FRAME_effect	被动为 600 范围内的友方单位提供 ^o{1,2,3,4} 点魔法抗性^*,并降低 600 范围内的敌方单位 ^o{-1,-2,-3,-4} 点魔法抗性^*.\n\n死亡时，谢尔肖克会掉落庇护之石，可被友方拾取，使拾取者获得该技能当前的效果，直到谢尔肖克复活为止。\n\n即使未被拾取，石头也会散发光环，但可以被敌方摧毁。
+entities	Ability_Ellonia4_IMPACT_effect:ult_boost	向目标方向发射一枚宝珠.宝珠在 2.4 秒内移动 1200 单位，每 0.2 秒释放一次 400 范围的脉冲，共 12 次脉冲.每次脉冲最多造成 ^o{70,110,150} 点超级魔法伤害^*（伤害随距离中心变远而递减）,并施加 ^t{2,3,4} 层霜寒^*,持续 4 秒。\n\n宝珠周围 1000 范围内提供昼夜真实视域。\n\n^g投射物到达目的地后会飞回艾洛妮亚身边，并在返回途中对沿途击中的敌人施加瞬间冻结.^*
+entities	Ability_Nomad2a_description	流浪者不顾一切地向对手发起冲锋，造成巨额伤害并倾泻出一阵猛攻。
+entities	State_Empath_Ability4_Target_description:ult_boost	通灵者在里面，赋予你 ^g大师之仗^* 的效果。
+entities	Ability_MasterOfArms3_description_simple:MasterOfArms_Electrical	^b推土机^*\n推土机增加 ^o{0,105,120,135,150} 攻击范围^* 和 ^o{0,8,16,24,32} 点攻击力^*.\n\n激活以切换至猎豹枪。\n^b推土机^*\n\n^g大师之仗^* 将同时赋予 ^b推土机^* 和 ^r猎豹^* 的效果。
+entities	State_Madman_Ability3_Enemy_FRAME_effect	每层受到疯子造成的伤害时，额外承受 {5,6,7,8}% 的伤害。
+entities	Ability_Tarot4_description2:ult_boost	被动提供 ^o25% 的概率^* 在攻击时造成 ^o{2,2.8,3.6} 倍暴击伤害^*。
+entities	Ability_Klanx3_description	被动: 让你的跟班和你一起射击。
+entities	Ability_Solstice2_description:Day_Solstice	索尔丝召唤太阳射线灼烧敌人。
+entities	Ability_Parasite2_description	控制目标单位并将自己隐藏在其体内.寄生者可以随时吞噬目标来治疗自己。
+entities	Item_FrostwolfsSkull_description	在1500范围内进行攻击或施放单体技能时，被动对目标施加 ^o冰冻^*,持续 ^o3秒^*.\n\n若由 ^g近战^* 英雄持有，冰冻会施加 ^o40% 移动速度减缓^*；若由 ^g远程^* 英雄持有，则施加 ^o20% 移动速度减缓^*.
+entities	Ability_Revenant3_description	用裹尸布遮蔽目标的灵魂，使其在持续时间内进入隐身状态。
+entities	Ability_Bombardier4_description_simple	在目标位置呼叫 ^o空袭！^*,投下 6 枚炸弹，每枚对区域内敌方单位造成 ^o{240,300,360} 点魔法伤害^*.\n\n^g大师之仗效果: ^* 每枚炸弹会在地面留下燃烧的凝固汽油，每秒造成 ^o{60,90,120} 点魔法伤害^*.炸弹伤害类型变为高级魔法伤害，技能范围增加至全局.每枚炸弹提供周围视野。
+entities	Ability_SirBenzington1_description	本辛顿向前冲锋，穿过敌人后停下.被击中的敌人会受到眩晕和伤害。
+entities	Ability_Andromeda3_IMPACT_effect	将光环目标模式更改为友方英雄。
+entities	Ability_Nomad2b_description_simple:nomad_w_mirage_teleport	将你传送至你的幻影突袭幻象处。
+entities	Item_SinnersInscription_description2	^g吸血光环^*: ^o近战^*单位为^o15%^*,^o远程^*单位为^o10%^*.该光环提供的^g吸血^*可与其他吸血加成叠加。
+entities	Ability_MasterOfArms3_description	随着武器大师对武器愈发熟练，他的武器将获得额外效果。
+entities	Ability_Armadon3_description	阿玛顿强化他的尖刺，减少从后方和侧面受到的伤害。根据受到的伤害释放额外的脊刺爆发。
+entities	Ability_MasterOfArms2_description	武器大师向指定区域投掷一枚酸液炸弹，对处于其中的敌人造成持续伤害。
+entities	Ability_Ellonia4_IMPACT_effect	向目标方向发射一枚宝珠.宝珠在 2.4 秒内移动 1200 单位，每 0.2 秒释放一次 400 范围的脉冲，共 12 次脉冲.每次脉冲最多造成 ^o{70,110,150} 点超级魔法伤害^*（伤害随距离中心变远而递减）,并施加 ^t{2,3,4} 层霜寒^*,持续 4 秒。\n\n宝珠周围 1000 范围内提供昼夜真实视域。
+entities	Ability_Madman4_description_simple	获得 ^o{5,7,9}% 移动速度^* 和 ^o{80,120,160} 点攻击速度^*,持续 30 秒。\n\n^g大师之仗^* 激活时 ^o使你的死亡延迟 4 秒^*,并在触发时 ^o刷新你的其他法术冷却时间^*.死亡延迟时间 ^o每击杀一个敌人延长 4 秒^*.
+entities	Ability_Kraken4_description_simple:ult_boost	延迟 1 秒后，在目标位置召唤一个持续 ^o{3,4,5} 秒^* 的漩涡。\n\n漩涡每秒造成 ^o{50,60,70} 点物理伤害^*,并对敌人施加 ^o-50% 移动速度和束缚效果^*,同时以 ^g更快的速度^* 将其拉向中心.被拉至中心的敌人将受到 ^o{200,300,400} 点物理伤害^*,^o额外 {10,15,20}% 的物理伤害^*（持续 {3,4,5} 秒）,^o{2,2.5,3} 秒的禁锢效果^*,并被 ^g高级魔法眩晕^* ^g1 秒^*.
+entities	Ability_DementedShaman4_description_simple	在目标位置召唤 ^o风暴云^*，在 575 范围内影响所有英雄，持续 ^o{10,15,20} 秒^*。\n\n敌方每秒失去 ^o2 点护甲^*，最多失去 ^o-{10,15,20} 点护甲^*，然后在剩余时间内逐渐恢复这些 ^o护甲^*。友方每秒获得 ^o2 点护甲^*，最多获得 ^o{10,15,20} 点护甲^*，然后在剩余时间内逐渐失去这些 ^o护甲^*。\n\n^g大师之仗^* 会将护甲的增减量和持续时间提升至 ^o{18,24,30} 秒^*，并将范围扩大至 ^o800^*。
+entities	State_Bombardier_Ability1_description	有人给你安了炸弹！\n每次充能增加 1 秒爆炸眩晕时间。\n\n除非被爆破手引爆，否则炸弹持续 6 秒。
+entities	Ability_Bombardier3_Enemy_description	爆破手在伤害敌人时，将多余的炸弹扔到敌人身上，引发爆炸。
+entities	Ability_Bombardier3_description	爆破手在伤害敌人时，将多余的炸弹扔到敌人身上，引发爆炸。
+entities	State_Armadon_Ability2_FRAME_effect	每层充能使脊刺爆发造成 25 点额外物理伤害
+entities	Ability_MasterOfArms3_description2	^g该技能可被大师之仗强化.^*\n\n^g大师之仗效果: ^* 同时获得“推土机”和“猎豹”的双重效果。
+entities	Ability_Andromeda2_description_simple	震动纽尔斯的磁场，引发 ^o极光^* 沿直线爆发，对命中的敌人造成 ^o{45,70,95,120} 点魔法伤害^* 并施加 ^o{-3,-4,-5,-6} 点护甲^* 减益，持续 ^o8 秒^*.\n\n沿直线提供 ^o5 秒^* 的 ^o视野^*.
+entities	Ability_PuppetMaster2_description	傀儡大师将一名敌方单位奴役为自己的木偶.目标会陷入疯狂，并攻击距离最近的单位，无论是敌是友。
+entities	Ability_ShadowBlade1_IMPACT_effect	对范围内的敌人造成 ^o{70,120,170,220} 点魔法伤害^*,并施加 25% 移动速度减速，持续 ^o{2.5,3,3.5,4} 秒^*.\n\n^o巨像形态^* 持续 15 秒，或直到召唤其他形态。\n^o巨像形态^* 提供 ^o{4,8,12,16} 点力量^*.在形态激活的前 3.5 秒内，还会额外提供 ^o{3,6,9,12} 点护甲和 {1,2,3,4} 点魔法抗性^*.
+entities	Ability_ShadowBlade1_description_simple	对范围内的敌人造成 ^o{70,120,170,220} 点魔法伤害^*,并施加 25% 移动速度减速，持续 ^o{2.5,3,3.5,4} 秒^*.\n\n^o巨像形态^* 持续 15 秒，或直到召唤其他形态。\n^o巨像形态^* 提供 ^o{4,8,12,16} 点力量^*.在形态激活的前 3.5 秒内，还会额外提供 ^o{3,6,9,12} 点护甲和 {1,2,3,4} 点魔法抗性^*.
+entities	Ability_Tarot1_description	塔萝向目标发射一枚特殊的带护盾爆炸弹丸，使其减速，随后弹丸在周围敌人间弹射并造成额外伤害。
+entities	Ability_Madman2_description	疯子进行翻滚突袭，撞碎路径上的敌人，然后滚回原位.被他卷起的敌方单位会受到伤害并减速。
+entities	Ability_Revenant1_description	为目标的下两次攻击附魔，使其附带减速效果与额外伤害。
+entities	Ability_WretchedHag1_description_simple	用一只蝙蝠 ^o缠绕^* 敌方单位，造成 ^o{50,75,100,125} 点魔法伤害^*,并施加 ^o递减的 {-20,-30,-40,-50}% 移动速度减缓^*,持续 15 秒.在持续时间内，目标每 3 秒受到 ^o{15,25,40,50} 点魔法伤害^*.
+entities	State_OpheliasPact_description:quest_opheliaspact_State111	悬赏任务 ^g已完成！^* 请在右侧选择你的奖励。
+entities	Ability_Legionnaire4_description_simple:ult_boost	尝试 ^o斩首^*一名受伤的敌方单位，如果其生命值低于 ^o{300,450,600}^*,则 ^o直接将其击杀^*并 ^g刷新你的技能^*.\n\n否则，对其造成 ^o{150,250,350} 点魔法伤害^*.
+entities	Ability_Tundra3_Patrol_description_simple	使用时，下令在当前位置和目标位置之间 ^o巡逻^*，并攻击遇到的任何敌人。
+entities	Ability_Geomancer4_description2:ult_boost	^g此技能已被大师之仗强化.^*
+entities	Ability_SirBenzington2_description_simple	激活后为自己施加持续4秒的增益效果，并^o重置攻击冷却时间^*.你的^o攻击距离^*增加^o150^*,且^o下一次攻击^*会额外附加^o{30,60,90,120}^*点物理伤害和每层^m充能^*^m{15,30,45,60}点魔法伤害^*.\n\n每次^o成功命中攻击^*会增加^o1^*层充能。\n\n当达到3层充能时，可以右键点击切换为^y自动施放^*.\n\n^g大师之仗^*会被动增加^o250攻击距离^*,并将^o冷却时间缩短至5秒^*.
+entities	Item_WhisperingHelm_description_simple	^o生命偷取修正^*\n提供生命偷取以及精神控制敌方单位的能力。
+entities	Ability_WretchedHag4_description_simple	向目标方向释放一股魔法蝙蝠洪流，对锥形区域内的敌人造成 ^o{300,425,550} 点魔法伤害^*。对命中的敌人施加当前等级的 ^o缠绕^* 效果。\n\n^g大师之仗^* 将伤害类型变更为 ^o高级魔法伤害^*，伤害增加至 ^o{350,550,750}^* 点，冷却时间减少至 ^o80 秒^*。
+entities	Ability_PyromancerTutorial4_description_simple	指定一个敌方单位，对其造成^o{450,675,950}点魔法伤害^*.\n\n^g大师之仗^*会增加造成的伤害。\n\n击杀目标后，在600范围内造成50%的伤害。
+entities	Ability_Deadwood4_description_simple	指定一个敌方单位，窃取其 ^o40% 的力量^*，持续 7 秒，并造成 ^o{200,400,600} 点物理伤害^*，外加基于目标 40% 力量的 ^o额外物理伤害^*。\n\n施加 ^o1.5 秒眩晕^*，并施加持续 5 秒的递减 ^o100% 移动速度减缓^*。\n\n^g大师之仗效果：^* 力量汲取持续时间增加至 30 秒。冷却时间减少至 {85,65,45} 秒。
+entities	Ability_WarBeast2_description	战争野兽发出强大的战吼，为他自身和他指挥的单位增加额外伤害。
+entities	Ability_Riftwalker3_description_simple	撕裂宇宙制造一个短暂的裂口，立即对内圈范围内的敌人造成 ^o{80,140,170,200} 点魔法伤害^*.\n\n裂隙持续 3.6 秒，^o每 0.6 秒造成一次魔法伤害^*.每次脉冲的伤害都会递增，整个持续期间最高造成 ^o{150,200,250,300} 点魔法伤害^*.
+entities	Ability_Aluna3_description_simple	可激活 ^o3^* 次。\n\n^o第一次: ^* 获得 ^o移动时穿透单位^* 和 ^o{30,35,40,45}% 移动速度^*,持续 ^o{3,4,5,6}^* 秒。\n^o第二次: ^* 沿着你从激活时走过的路径释放一个影子，使被击中的敌人 ^o移动速度降低 {-25,-30,-35,-40}%^*,持续 ^o{3,3.5,4,4.5}^* 秒。\n^o第三次: ^* ^o传送^*到影子的位置.^*
+entities	Ability_LordSalforis3_description_simple	^o窃取^* 附近敌人 {30,45,60,75}% 的 ^o生命恢复^*,并将其转移给自己。\n\n被动对附近的敌人每秒造成最高 ^o{15,25,35,45} 点真实伤害^*.该伤害由所有附近的敌人平摊.每秒最低造成 15 点伤害。
+entities	Ability_Nomad2b_IMPACT_effect	赋予 ^o0秒渐隐的隐身状态和单位穿行能力，持续3秒^*,并创造一个无法控制的幻象向目标单位发起冲锋.冲锋期间，幻象获得600移动速度、单位穿行和建筑穿行能力，并在目标周围提供300的日夜视野且将其显形。\n\n到达目标后，幻象会以 ^o{40,60,80,100} 额外物理伤害^* 攻击目标.幻象在冲锋完成、3秒后，或被眩晕、禁锢、束缚时消失.幻象承受和造成100%的伤害。
+entities	Ability_Prophet4_description_simple:ult_boost	对 ^o800 范围内^* 的所有单位施加 ^o同生共死^*，持续 ^o{4,6,8} 秒^*。\n\n受影响的 ^o敌人^* 会受到 ^o40% 移动速度减缓^*，持续 ^o{1,1.5,2} 秒^*，然后缓慢递减。此外，你针对一名敌人的技能也会同时作用于附近其他有效的 ^o敌方英雄^*；你的普通攻击也会传导给他们，造成 ^g100%^* 的伤害。\n\n如果对一名 ^o友方英雄^* 施放振奋，效果将传导给所有受影响的友方英雄。
+entities	Ability_WarBeast_Ability1_Pet_Ability1_description	每次攻击有几率造成致命一击。
+entities	Ability_PyromancerTutorial4_description2	^g该技能可被大师之仗强化.^*\n\n^g大师之仗效果: ^* 将伤害从{450,675,950}增加至{650,875,1150}.击杀目标后，在600范围内造成50%的伤害。
+entities	Ability_Madman3_description_simple	造成非持续伤害（非DoT）时，提供 ^o{5,6,7,8}% 额外伤害^*,持续 3 秒。\n\n在 ^o同一个^* 敌人身上最多叠加 ^o{3,4,5,6}^* 次。
+entities	Item_AbyssalSkull_description2	^g吸血光环^*: ^o近战^*单位为^o12%^*,^o远程^*单位为^o6%^*.\n\n该光环提供的^g吸血^*可与其他吸血加成叠加。
+entities	Ability_Prisoner2_description	囚犯将他最心爱的铁球与锁链拴在目标身上，使其减速并阻止其使用位移技能。
+entities	Ability_Glacius4_IMPACT_effect:ult_boost	在 6 秒内或技能被取消前，每 0.1 秒在范围内的随机位置生成一块冰刺.对冰刺落点 350 范围内的敌方单位造成 {75,100,125} 魔法伤害.^g尚未受到冰封囚牢影响的敌人，被冰刺击中 3 次后将被施加你当前等级的冰封囚牢效果.^* 引导期间，冰川暴雨效果会施加在格拉修斯周围 700 范围内.^g在引导期间，你受到的伤害减少 50%.^*
+entities	Ability_Chi3_description_simple:ult_boost	被动: 每当你使用技能对敌方英雄造成伤害时，会额外造成相当于该英雄额外普攻每秒伤害（DPS）^o{20,40,60,80,100}%^* 的纯粹魔法伤害.额外普攻 DPS 为目标总普攻 DPS 与基础普攻 DPS 之间的差值。\n\n持续伤害效果会在每个游戏帧（0.05秒）应用修正后的 0.75 倍额外伤害。\n\n指定一个位置，在灵魂绞肉机（来自“千刀万剐”）激活期间重新定位它。\n\n^g你的普通攻击会使敌人流失气（Chi）,每秒造成 1 点纯粹魔法伤害，持续 2 秒.这被视为技能伤害，并能触发“大彻大悟”.^*
+entities	Ability_Ravenor4_description_simple	将你的 ^o攻击力转化为高阶魔法伤害^*,并在对敌方英雄造成技能伤害或普通攻击伤害时获得 8 层充能。\n\n每层充能提供 ^o{0.33,0.66,1} 移动速度^* 加成。\n为你的普通攻击附加额外的 ^o{0.5,1,1.5} 点高阶魔法伤害^*.\n\n最多可叠加 160 层充能，对Boss（Boss）无效。
+entities	Ability_Rally4_description_simple	选择一个地点蓄力1秒.蓄力完成后，对前方250范围内的锥形区域造成 ^o{400,650,900} 点物理伤害^*.\n\n^g大师之仗^* 会增加该技能的伤害和影响范围。
+entities	Ability_Defiler4_description2	^g该技能可被大师之仗强化。^*\n\n^g大师之仗效果：^* 生成 ^o{2,3,4} 个永久高阶邪灵^*，攻击附近的敌人，造成 75 点伤害并立即为你恢复等同于造成伤害的生命值。
+entities	Ability_Moraxus4_description_simple:ult_boost	创建一个防御矩阵，在敌人存在时会 ^o变得更强^*。初始拥有 ^o{200,300,400} 点生命值^*，每个附近的敌方英雄会使其每秒增长 ^o{20,25,30} 点生命值^*，最高可达 ^o{400,600,800} 点生命值^*，并 ^o吸收受到的伤害^*。\n\n该护盾在 ^o10 秒后^* 或再次激活此技能时引爆，造成 ^o等同于其生命值的魔法伤害^*，最低伤害为 {200,300,400} 点。\n\n^g激活期间，每 0.25 秒向周围发射更多飞斧。^*
+entities	State_Parasite_Ability3_FRAME_effect	受到寄生者的伤害增加 {6,12,18,24}%,对寄生者造成的伤害减少 {6,12,18,24}%.
+entities	Ability_PollywogPriest1_description	蛙灵祭司使一个目标单位及其附近的部分单位带电，对每个单位造成伤害。
+entities	Ability_Martyr4_description2	^g该技能可被大师之仗强化.^*\n\n^g大师之仗效果: ^* 将你和友方目标的生命值均设置为 100%.移除对敌方目标的最低生命值限制，并在持续期间将其禁锢。
+entities	Ability_Riftwalker1_description_simple	撕裂现实，在 ^o1.5 秒延迟^* 后向内坍缩，造成 ^o{120,160,200,240} 点魔法伤害^* 并将范围内的 ^o敌人拉向^* 中心。每拉入一个敌方英雄，额外造成 ^o{10,12,14,16} 点伤害^*。
+entities	Ability_Kinesis3_description_simple	提供一个 ^o护盾^*,吸收相当于 ^o{20,30,40,50}% 的非持续伤害（非DoT）魔法伤害^*,最高吸收上限为 ^o500 点^*.\n\n当 ^o护盾^* 存在时，你获得 ^o(10 + 护盾值/4) 点移动速度^*.
+entities	Ability_Riftwalker3_description	裂隙行者撕裂宇宙，制造一个短暂的裂口，使毁灭性的能量在周围区域泄漏。
+entities	State_LordSalforis_Ability3_EnemyRegen_FRAME_effect	萨尔福里斯领主窃取了你的 {30,45,60,75}% 生命恢复
+entities	Ability_Tarot4_description_simple	被动提供 ^o25% 的概率^* 在攻击时造成 ^o{2,2.8,3.6} 倍暴击伤害^*。\n\n^g大师之仗^*：允许你激活此技能以强化你的下一个基础技能。\n^o弹射^*：缴械并沉默初始爆炸命中的所有敌人，持续 2 秒。\n^o远视^*：对目标的接下来 4 次攻击获得 165 攻击速度。\n^o命运羁绊^*：额外绑定一对敌人，并束缚所有受此影响的敌人。
+entities	State_HealthPotion_FRAME_effect	每秒恢复40点生命值\n受到非兵线小兵、非Boss中立单位的伤害时效果驱散
+interface	hero_tip_defensive_tip_Hero_Gravekeeper_2	僵尸末日会对范围内的随机目标造成高额伤害。与守墓人交战时，可让队友或召唤物一起分担伤害。
+entities	Ability_Thunderbringer1_description_simple:OnlyMidMap	^r中路大战:^* 向敌方单位释放闪电，在最近的 ^o{4,5,6,7} 个敌人^* 之间弹射，对每个敌人造成 ^o{85,100,115,130} 点魔法伤害^*。弹射搜索半径为 ^o400^*。
+entities	Ability_Parallax2_IMPACT_effect	激活以向支点突进，并释放一道冲击波，对275半径内的敌人造成 ^o{75,105,135,165} 点魔法伤害^*,并施加持续 ^o2.5秒^* 的 ^o1秒沉默^* 和 ^o{20,30,40,50}% 衰减移动速度减缓效果^*.\n\n如果至少命中1名敌方英雄，则 ^o重置^* 该技能的冷却时间。
+entities	Ability_DarkLady3_description_simple	向目标位置发起冲锋，会自动绕过障碍物并瞬间攻击穿过的任何敌人，对后续击中的每个敌人造成的伤害 ^o减少 15%^*。\n\n冲锋结束后，获得 ^o{30,45,60,75} 点攻击速度^*，持续 ^o6 秒^*。\n\n^g大师之仗^*：将 ^o施法距离提升至 750/850/950/1050^*。击杀会刷新该技能的冷却时间，间接击杀和助攻则减少 50% 冷却时间。
+entities	Item_Marchers_description2	该物品包含一个被动的^y移动速度^*加成，不可与自身或其他鞋子叠加。
+entities	Ability_Calamity4_description_simple	指定一个区域生成一堵环形火墙。\n\n火墙成型后，内部的敌人最多受到 ^o{420,560,700} 点魔法伤害^*,越靠近中心的敌人受到的伤害越高。\n\n^g大师之仗^*: 施法距离变为全局，冷却时间降低至 80 秒。
+entities	Item_NullfireBlade_description2	该物品的^y法力燃烧^*效果不可与自身叠加。
+entities	Ability_Fayde2_description	菲德召唤一道黑暗冲击波，使被击中的敌方英雄的影子在短时间内反噬其主.暗影存活期间提供 200 范围的昼夜真实视域。
+entities	Ability_Torturer3_description_simple	用紧缩的锁链缠绕一个敌方单位，对其及最近的 {3,4,5,6} 个敌人造成 ^o{80,140,200,260} 点魔法伤害^*。\n\n所有被击中的单位都会被 ^o拉向主要目标^*。
+entities	State_Solstice_Ability4_Enemy_Night_FRAME_effect	失去角色控制，因恐惧而四处乱跑。
+entities	Ability_Prisoner3_FRAME_effect	被动提供 ^o+{0,15,20,25,30}% 基础伤害^*，并且范围内每有一名可见的敌方英雄，额外提供 ^o{0,15,20,25,30}% 基础伤害^*。
+entities	Ability_Prisoner3_description_simple	被动提供 ^o+{0,15,20,25,30}% 基础伤害^*，并且范围内每有一名可见的敌方英雄，额外提供 ^o{0,15,20,25,30}% 基础伤害^*。
+entities	State_PollywogPriest_Ability2_FRAME_effect	基础移动速度设置为100.\n无视闪避
+entities	Ability_Andromeda3_description_simple	为附近的友方单位提供 ^o{10,14,18,22}% 基础伤害^* 光环。\n\n^o切换^* 以仅影响附近的友方英雄。\n\n^g大师之仗: ^* 当你使用的技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^* 秒。
+entities	Ability_Parallax2_description_simple	激活以向支点突进，并释放一道冲击波，对区域内的敌人造成 ^o{75,105,135,165} 点魔法伤害^*,并施加持续 ^o2.5秒^* 的 ^o1秒沉默^* 和 ^o{20,30,40,50}% 衰减减速效果^*.\n\n如果至少命中1名敌方英雄，则 ^o重置^* 该技能的冷却时间。
+entities	Ability_Pharaoh4_description	法老将全部注意力集中在目标方向。他的专注如此强烈，以至于在前进时化为实体。如果击中敌方单位，将对其造成伤害并使其眩晕，同时法老会向该位置冲锋。
+entities	Ability_PyromancerTutorial4_description_simple:ult_boost	指定一个敌方单位，对其造成^g{650,875,1150}^*点^o魔法伤害^*.\n\n^g击杀目标后，在600范围内造成50%的伤害.^*
+entities	Ability_Artillery4_description_simple	指定一个敌方英雄，向其发射一枚加速的 ^o追踪导弹^*.命中时，造成 ^o{200,250,300} 点魔法伤害^*,并在目标周围区域内施加 ^o长达 4 秒的眩晕^*.\n\n眩晕时长随导弹飞行距离增加而增加，最短 ^o1 秒^*.\n\n^g大师之仗^* 会增加施法距离，减少冷却时间，并允许你指定一个区域发射最多 2 枚导弹。
+entities	Ability_Thunderbringer1_IMPACT_effect:OnlyMidMap	在 ^o400^* 范围内依次靠近的 ^o{4,5,6,7} 个目标^* 之间弹射，对每个目标造成 ^o{85,100,115,130} 点魔法伤害^*。
+entities	Ability_Artesia1_IMPACT_effect	向目标地点发射一只飞行距离为 1200 的精灵。精灵会追踪自身 650 范围内最近的敌方英雄，追踪时最多可额外飞行 400 距离。命中时，对 200 范围内的敌人造成 ^o{125,150,175,200} 点魔法伤害^*并使其^o减速 15%^*，持续 3 秒。\n\n精灵提供周围 280 范围的无阻挡视野。命中目标后，视野保留 1 秒。
+entities	Ability_Sapphire4_IMPACT_effect	在 0.8 秒施法时间后，将范围内所有敌方英雄 ^o结晶化^*,持续最多 ^o{4,5.5,7} 秒^*.结晶化期间，敌人将被眩晕且 ^o无敌^*.效果结束后，敌人将受到 ^o{20,40,60} 点真实伤害并被束缚 1 秒^*.\n\n此技能可以 ^o再次激活以提前结束效果^*.
+entities	Ability_Valkyrie1_IMPACT_effect	对自身周围范围内的可见敌方单位造成 ^o{75,150,225,300} 点魔法伤害^*。\n\n对300范围内近距离的可见敌人额外造成 ^o{50,100,150,200} 点魔法伤害^*，^o优先命中英雄^*。
+entities	Ability_Magmus2_description_simple	^o引导^* 加热你周围的区域，释放蒸汽对附近的敌人每秒造成 ^o{30,50,70,90} 点魔法伤害^*,并使你 ^o隐身^*,最多持续 ^o60 秒^*.^o隐身^* 在 ^o打破引导^* 后还会持续 ^o{0.6,0.9,1.2,1.5} 秒^*.
+entities	Ability_Revenant2_IMPACT_effect	选择一个单位，对 300 范围内的敌人造成 ^o每秒 {15,25,35,45} 点魔法伤害，持续 6 秒^*。\n\n受影响的敌人将 ^o降低 {1,2,3,4} 点魔法抗性^*。
+entities	Ability_Revenant2_IMPACT_effect:Revenant_Ability4_1	选择一个单位，对 300 范围内的敌人造成 ^o每秒 {15,25,35,45} 点魔法伤害，持续 6 秒^*。\n\n受影响的敌人将 ^o降低 {1,2,3,4} 点魔法抗性^*。
+entities	Ability_Revenant2_IMPACT_effect:Revenant_Ability4_1boost	选择一个单位，对 300 范围内的敌人造成 ^o每秒 {15,25,35,45} 点魔法伤害，持续 6 秒^*。\n\n受影响的敌人将 ^o降低 {1,2,3,4} 点魔法抗性^*。
+entities	Ability_Revenant2_IMPACT_effect:Revenant_Ability4_2	选择一个单位，对 300 范围内的敌人造成 ^o每秒 {15,25,35,45} 点魔法伤害，持续 6 秒^*。\n\n受影响的敌人将 ^o降低 {1,2,3,4} 点魔法抗性^*。
+entities	Ability_Revenant2_IMPACT_effect:Revenant_Ability4_2boost	选择一个单位，对 300 范围内的敌人造成 ^o每秒 {15,25,35,45} 点魔法伤害，持续 6 秒^*。\n\n受影响的敌人将 ^o降低 {1,2,3,4} 点魔法抗性^*。
+entities	Ability_Revenant2_IMPACT_effect:Revenant_Ability4_3	选择一个单位，对 300 范围内的敌人造成 ^o每秒 {15,25,35,45} 点魔法伤害，持续 6 秒^*。\n\n受影响的敌人将 ^o降低 {1,2,3,4} 点魔法抗性^*。
+entities	Ability_Revenant2_IMPACT_effect:Revenant_Ability4_3boost	选择一个单位，对 300 范围内的敌人造成 ^o每秒 {15,25,35,45} 点魔法伤害，持续 6 秒^*。\n\n受影响的敌人将 ^o降低 {1,2,3,4} 点魔法抗性^*。
+entities	Ability_Revenant2_description_simple	选择一个单位，对 300 范围内的敌人造成 ^o每秒 {15,25,35,45} 点魔法伤害，持续 6 秒^*。\n\n受影响的敌人将 ^o降低 {1,2,3,4} 点魔法抗性^*。
+entities	Ability_FlintBeastwood1_IMPACT_effect	向目标位置发射照明弹，对撞击到的敌人造成 ^o{25,50,75,100} 魔法伤害^*（对建筑造成 ^o{40,60,80,100}^* 点伤害），并在随后的 2 秒内对生物敌人额外造成 ^o{50,100,150,200} 魔法伤害^*。\n\n留下一个燃烧 4 秒的照明弹，对范围内的敌人施加照明弹效果。该效果残留 1.5 秒。\n\n在燃烧的照明弹周围提供 800 范围的昼夜真实视域。
+entities	Item_PortalKey_IMPACT_effect	将^o自身传送^*至目标位置。\n\n若被其他玩家造成伤害或被拾起时，进入3秒冷却。
+entities	Ability_SirBenzington2_IMPACT_effect	激活后为自己施加持续4秒的增益效果，并^o重置攻击冷却时间^*.你的^o攻击距离^*增加^o150^*,且^o下一次攻击^*会额外附加^o{30,60,90,120}^*点物理伤害和每层^m充能^*^m{15,30,45,60}点魔法伤害^*.\n\n每次^o成功命中攻击^*会增加^o1^*层充能。\n\n当达到3层充能时，可以右键点击切换为^y自动施放^*.
+entities	Ability_ShadowBlade4_description2:ult_boost	^g根据你的主要属性提供额外加成.^*\n\n力量提供 ^g{30,50,70}% 顺劈斩^*.\n敏捷提供 ^g穿兵^* 和 ^g真实打击^*.\n智力使你的攻击窃取相当于你 ^g智力 {40,60,80}%^* 的 ^g法力值^*.
+entities	State_OpheliasPact_PermaBuff1_FRAME_effect	\n完成奥菲莉亚的契约的永久奖励。
+entities	State_OpheliasPact_PermaBuff3_FRAME_effect	\n完成奥菲莉亚的契约的永久奖励。
+entities	Ability_Prisoner3_FRAME_effect:Prisoner_W	被动提供 ^o+{0,15,20,25,30}% 基础伤害^*，并且范围内每有一名可见的敌方英雄，额外提供 ^o{0,15,20,25,30}% 基础伤害^*。\n\n^c激活此技能，可对最近的敌方英雄施放枷锁。^*
+entities	Ability_Prisoner3_description_simple:Prisoner_W	被动提供 ^o+{0,15,20,25,30}% 基础伤害^*，并且范围内每有一名可见的敌方英雄，额外提供 ^o{0,15,20,25,30}% 基础伤害^*。\n\n^c激活此技能，可对最近的敌方英雄施放枷锁。^*
+entities	Ability_WarBeast3_description_simple	为你和你控制的单位提供 ^o{10,15,20,25}% 基础伤害加成^* 和 ^o{2,4,6,8} 点生命恢复^*.
+entities	Ability_Martyr3_description_simple	随着生命值降低，为你提供最高 ^o{4,8,12,16} 点生命恢复^*.\n\n在 {6,5,4,3} 秒内，交换 ^o你的^* 当前生命值和法力值百分比。\n\n^g大师之仗^* 允许你对 600 范围内的 ^o友方英雄^* 使用该技能。
+entities	Ability_Magmus4_IMPACT_effect	引导结束后，每 0.35 秒在你周围释放一次脉冲，最多 ^o{6,8,10} 次^*。\n\n每次脉冲造成 ^o110 点魔法伤害^*，并对敌方英雄施加 ^o火山爆发^* 效果，持续 3 秒（非英雄单位持续 5 秒）。脉冲范围从 300 开始，在 {1.75,2.45,3.15} 秒内扩大至 {550,675,725}。
+entities	Ability_Aluna4_IMPACT_effect	在接下来的 ^o10 秒^*内 ^o强化^* 你的技能，并将你的 ^o施法速度^* 提高 ^o50^*。\n\n^r力量投掷^* 在翡翠红激活期间获得 ^o{0,1,2} 次^* 免费施放的充能。
+entities	Ability_Armadon3_description_simple	^o减少从 ^o正后方^* 受到的伤害^*，最高减少 ^o{16,24,32,40}%^*，在偏离正后方 100 度时降至 0%。该技能每减少 ^o130 点伤害^*，就会释放一次 ^o脊刺爆发^*。
+entities	Ability_Solstice2_description:Night_Solstice	索尔丝召唤月光，强化自身并揭示敌人。
+entities	Ability_Goldenveil1_description_simple	激活后，在 3 秒内每 0.25 秒向周围的敌人挥舞匕首，对最近的可见敌方单位造成 ^o{15,25,35,45} 魔法伤害^*,对其他敌方单位造成 {3.5,5,6.5,8} 魔法伤害。\n\n对主要目标总计造成 ^o{180,300,420,540} 魔法伤害^*.
+entities	State_Revenant_Ability2_Debuff_Aura_Boosted_FRAME_effect	每秒受到 {15,25,35,45} 点魔法伤害。受到的治疗、生命偷取和生命恢复效果降低 33%。
+entities	State_Revenant_Ability2_Debuff_Aura_Boosted_description	每秒受到 {15,25,35,45} 点魔法伤害。受到的治疗、生命偷取和生命恢复效果降低 33%。
+entities	State_Revenant_Ability2_Debuff_Aura_Boosted_description_simple	每秒受到 {15,25,35,45} 点魔法伤害。受到的治疗、生命偷取和生命恢复效果降低 33%。
+entities	Ability_Scout4_description_simple	经过 ^o1.5 秒引导^* 后，对敌人释放毁灭性的远程攻击，造成 ^o250 加上目标最大生命值 {16,24,32}%^* 的魔法伤害，并施加 ^o{-20,-30,-40}% 移动速度^* 持续 4 秒以及 ^o微型眩晕^*。\n\n^g大师之仗^* 允许 ^o在不打破潜行的情况下^* 使用该技能，将其 ^o射程增加至 3500 单位^*，并允许你在射击命中后 ^o快速跃向目标^*，持续最多 3 秒。
+entities	State_Revenant_Ability2_Debuff_description	在 300 范围内每秒造成 {15,25,35,45} 点魔法伤害。
+entities	State_Revenant_Ability2_description	在 300 范围内每秒造成 {15,25,35,45} 点魔法伤害。
+entities	Ability_Monarch3_IMPACT_effect	向目标位置发射一只移动速度为 2000 的毒夜行者。毒夜行者随后被消耗，并生成一团 ^o毒云^*，在 6 秒内半径从 ^o250 扩展至 550^*。\n\n毒云中的敌人每秒受到 ^o{15,22,28,35} 点魔法伤害^* 和 ^o{20,25,30,35}% 的移动速度减缓^*。毒云提供 400 范围内的真实视野。\n\n^o使用此技能会使毒夜行者进入与毒云相同的冷却时间。^*
+entities	State_FlameDragon_Ability3_FRAME_effect	非英雄单位每 4 秒受到 ({20} + 德拉科尼斯 25% 攻击力) × 充能层数 的伤害\n\n英雄单位受到 {0.8,1,1.2,1.4} 倍伤害，但伤害不受充能层数影响
+entities	State_Succubus_Ability1_description	造成的伤害降低 {20,25,30,35}%
+entities	Ability_Ravenor3_IMPACT_effect:ult_boost	在指定位置生成一个持续 7.5 秒的电场.生成时及随后的每 2.5 秒，电场会使其中敌人的移动速度减缓 80%,持续 1 秒；每命中一名敌方英雄，为拉文诺赋予 8 层无尽威能充能。
+entities	Ability_Predator2_IMPACT_effect	驱散负面状态并对自身施加石皮效果，持续 {3.75,4.5,5.25,6} 秒。
+entities	Item_ManaPotion_description_simple	使用: 在20秒内为目标恢复125点魔法值。
+entities	Ability_Andromeda3_description_simple:andromedaauratoggle_heroes	为附近的友方英雄提供 ^o{10,14,18,22}% 基础伤害^* 光环。\n\n^o切换^* 以影响所有附近的友方单位。\n\n^g大师之仗: ^* 当你使用的技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^* 秒。
+entities	State_Hellbringer_Ability4_FRAME_effect	在 3 秒内受到 {50,100,150} 点魔法伤害。
+entities	State_Prisoner_Ability4_FRAME_effect	自然结束时，造成 {200,300,400} 点物理伤害，施加 {1.5,2,2.5} 秒眩晕，并将敌人拉向囚犯。\n\n如果与囚犯的距离超过 600，则移除该效果。
+entities	Ability_PuppetMaster3_description_simple	每 ^o4 次攻击^* 获得 ^o{1.5,1.75,2,2.25} 倍暴击^*，并造成 ^o{25,50,75,100}% 溅射伤害^*。\n\n如果 ^o{12,10,8,6} 秒^* 内不进行攻击，将移除该技能的 1 层充能，从而增加触发下一次 ^o鞭打^* 所需的攻击次数。
+entities	Ability_VoodooJester4_description2	^g该技能可被大师之仗强化.^*\n\n^g大师之仗效果: ^* 灵魂守卫的伤害从 {60,90,120} 提升至 {90,120,150}.灵魂守卫的攻击弹射次数从 {0,0,1} 变更为 {0,1,2} 个额外目标.不再需要持续引导（但受到眩晕、沉默或被击杀时仍会取消）.
+entities	Ability_KeeperOfTheForest3_description_simple	在 ^o900 范围内^*，每有一棵 ^o活化的树木^* 就获得 ^o{5,10,15,20} 点攻击速度^*，最高可达 ^o{25,50,75,100} 点^*。\n\n你的攻击有 ^o20% 的几率^* 生成一棵 ^o小型活化树木^*，持续 ^o20 秒^*（每生成一棵树木，几率降低 40%），对无法移动的敌方英雄几率为 ^o100%^*。它们拥有 ^o{170,205,240,275} 点生命值^*、^o{18,22,26,30} 点攻击力^* 和 ^o300 点移动速度（每级英雄等级额外增加 1.75 点）^*。\n\n^o幻象^* 只有 33% 的原始触发几率。\n\n^g大师之仗^* 赋予一个主动技能，可附魔一棵树木，在其周围提供 800 范围的真实视野。
+entities	Ability_KingKlout4_IMPACT_effect	指定一个方向发射一个直线飞行的能量球。任何被击中的敌人将受到最高 ^o{200,300,400} 点魔法伤害^*，玩家控制的单位将被 ^o恐惧最长 {1.5,2,2.5} 秒^*。\n\n再次激活该技能可传送到能量球的位置，并向你传送前的位置发送另一波 ^o权力巡游^*。\n\n击中敌方英雄会升级你的小兵。\n\n- 初始能量球每击中一个敌方英雄，若你未满 7 个小兵，则会生成一个新的 ^r红色^* 小兵；若已满，则会将你现有的一个小兵升级为更高级的小兵。\n- 权力巡游的移动速度为 1750。\n- 初始造成 {100,150,200} 点魔法伤害，随着距离你越远，伤害每段增加 {100,150,200} 点。在 3500 距离处，敌人将受到最大伤害。\n- 恐惧效果最短为 {0.5} 秒，随着距离你越远，恐惧时长每段增加 {1,1.5,2} 秒。在 3500 距离处，敌人将被恐惧最大时长。\n- 恐惧效果无视魔法免疫。
+entities	Ability_KingKlout4_IMPACT_effect:ult_boost	指定一个方向发射一个直线飞行的能量球。任何被击中的敌人将受到最高 ^o{200,300,400} 点魔法伤害^*，玩家控制的单位将被 ^o恐惧最长 {1.5,2,2.5} 秒^*。\n\n再次激活该技能可传送到能量球的位置，并向你传送前的位置发送另一波 ^o权力巡游^*。\n\n击中敌方英雄会升级你的小兵。\n\n- 初始能量球每击中一个敌方英雄，若你未满 7 个小兵，则会生成一个新的 ^r红色^* 小兵；若已满，则会将你现有的一个小兵升级为更高级的小兵。\n- 权力巡游的移动速度为 1750。\n- 初始造成 {100,150,200} 点魔法伤害，随着距离你越远，伤害每段增加 {100,150,200} 点。在 3500 距离处，敌人将受到最大伤害。\n- 恐惧效果最短为 {0.5} 秒，随着距离你越远，恐惧时长每段增加 {1,1.5,2} 秒。在 3500 距离处，敌人将被恐惧最大时长。\n- 恐惧效果无视魔法免疫。
+entities	Ability_Succubus4_description2	^g此技能可被大师之仗强化。^*\n\n^g大师之仗效果：^* 技能不再需要引导，持续时间增加 1 秒，冷却时间减少 15 秒。拥有 1200 码的连接距离限制。
+entities	Ability_Solstice1_description:Day_Solstice	索尔丝聚集能量，向她的敌人发起冲锋。
+entities	Ability_Solstice1_description:Day_Solstice_Ult	索尔丝聚集能量，向她的敌人发起冲锋。
+entities	State_MasterOfArms_Ability4_FRAME_effect	吸收 {200,400,600} 点减伤后的伤害
+entities	State_LordSalforis_Ability2_description	下一次攻击将 100% 的攻击伤害转化为高级魔法伤害
+entities	Item_FauxBow_description	^g远程^*英雄的^o攻击距离增加 100^*，^g近战^*英雄的^o攻击距离增加 50^*。
+entities	Ability_Nitro3_description_simple	被动提供 ^o{5,10,15,20} 移动速度^*.\n\n激活后，将移动速度加成提高至 {40,75,110,145},并赋予尼特罗 ^o单位穿行^* 能力，持续4秒.如果300范围内有敌人，移动速度加成仅增加0.5倍，但在此条件下尼特罗还会获得50%的闪避率。
+entities	Ability_Tarot4_description_simple:ult_boost	被动提供 ^o25% 的概率^* 在攻击时造成 ^o{2,2.8,3.6} 倍暴击伤害^*。\n\n^g在接下来的 6 秒内强化下一次施放的技能：\n\n - 弹射：缴械并沉默初始爆炸命中的所有敌人，持续 2 秒。\n - 远视：对目标的接下来 4 次攻击获得 165 攻击速度。\n - 命运羁绊：额外绑定一对敌人，并束缚所有受此影响的敌人。^*
+entities	Ability_Goldenveil1_IMPACT_effect	在 3 秒内每 0.25 秒对最近的可见敌方单位造成 ^o{15,25,35,45} 魔法伤害^*,对其他敌方单位造成 {3.5,5,6.5,8} 魔法伤害。\n\n对主要目标总计造成 ^o{180,300,420,540} 魔法伤害^*.
+entities	Ability_Behemoth2_description_simple:ult_boost	强化你 14 秒内的 ^o下一次攻击^*,造成额外的 ^o{125,200,275,350}% 基础伤害^*.
+entities	Ability_WarBeast_Ability1_Pet_Ability1_description_simple	对中立生物造成 10 点额外攻击伤害.同时提供 ^o30% 的几率^* 造成 ^o{1.5,1.6,1.7,1.8} 倍^* 的致命一击伤害。
+entities	State_Succubus_Ability4_FRAME_effect:ult_boost	每秒造成 {100,160,220} 点魔法伤害\n每秒抽取 5% 的最大魔法值并转移给施法者\n拥有 1200 码的连接距离限制。
+entities	Ability_Pandamonium4_description_simple	^o禁用^* 一个敌方单位并将其痛打一顿，^o眩晕他们 4.5 秒^* 并攻击他们 ^o5 次^*，每次攻击附带 ^o{30,75,120}% 额外基础伤害^*。\n\n在释放这 5 次攻击期间，你受到的伤害 ^o减少 50%^*。
+entities	Ability_Legionnaire4_IMPACT_effect:ult_boost	如果目标生命值低于 ^o{300,450,600}^*,则 ^o直接将其击杀^*,^g若击杀的是英雄则刷新所有技能冷却^*.否则，对目标造成 ^o{150,250,350} 点魔法伤害^*.
+entities	Ability_DoctorRepulsor1_description_simple	在你的当前位置放置一个 ^o装置^*,该装置有 ^o1 秒的激活延迟，并持续 16 秒^*.当敌人进入 ^o装置^* 周围 ^o235 范围^* 时，它将爆炸，在 ^o260 范围^* 内造成 ^o{105,160,215,270} 点魔法伤害^*.提供周围 400 范围的 ^o真实视野^*.
+entities	Ability_Sapphire4_description_simple	激活后，在 0.8 秒施法时间后，将范围内所有敌方英雄 ^o结晶化^*,持续最多 ^o{4,5.5,7} 秒^*.结晶化期间，敌人将被眩晕且 ^o无敌^*.效果结束后，敌人将受到 ^o{20,40,60} 点真实伤害并被束缚 1 秒^*.\n\n此技能可以 ^o再次激活以提前结束效果^*.
+entities	Item_FlameBelcher_description	^g远程^*英雄的^o攻击距离增加 150^*。^g近战^*英雄的^o攻击距离增加 75，护甲增加 5^*。可击退敌人。
+entities	State_ShadowBlade_Ability4_Agility_description	额外敏捷.你的主要属性现在是敏捷。
+entities	Ability_FlintBeastwood1_description_simple	在目标位置发射一枚 ^o爆裂照明弹^*，对命中的敌人造成 ^o{25,50,75,100} 魔法伤害^*，并在随后的 2 秒内额外造成 ^o{50,100,150,200} 魔法伤害^*。\n\n初始伤害对建筑有效。使目标 ^o移动速度减缓 {15,20,25,30}%^*。提供该区域 4 秒的视野。
+entities	State_ShadowBlade_Ability4_Intelligence_description	额外智力.你的主要属性现在是智力。
+entities	Item_AlchemistsBones_IMPACT_effect	^o击杀^*目标敌方小兵，^o获得 190 金币^*，本次击杀获得的经验为通常的 2 倍。
+entities	Ability_Prisoner3_description	囚犯向来对伤害事物充满热情，只不过他比所有人都做得更好。
+entities	Ability_Ravenor2_description	为你的 ^o接下来 2 次攻击^* 充能闪电，附加额外的魔法伤害，该伤害会弹射至附近的敌人。
+entities	Item_Shieldbreaker_description2	攻击时，对目标施加^o破碎护甲^*效果，持续^o5秒^*.\n\n在^y3级^*时，对你攻击的^o建筑^*和小工具施加可叠加的^o-1护甲^*减益效果.最多^c7层^*.
+entities	Ability_Andromeda3_description2	^g该技能可被大师之仗强化.^*\n\n^g大师之仗效果: ^* 当你使用的技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^* 秒。
+entities	Ability_Andromeda3_description2:ult_boost	^g当你使用的技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^g 秒.^*\n\n^g大师之仗: ^* 当你使用的技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^g 秒。
+entities	Ability_Nitro3_IMPACT_effect	激活后，将移动速度加成提高至 {40,75,110,145},并赋予尼特罗 ^o单位穿行^* 能力，持续4秒.如果300范围内有敌人，移动速度加成仅增加0.5倍，但在此条件下尼特罗还会获得50%的闪避率。
+entities	Item_Bottle_IMPACT_effect:bottle_empty	右键点击或指向一个^o神符^*以将其储存^o最多2分钟^*.\n\n储存神符会^o完全装满^*瓶子。
+entities	Ability_Succubus1_description_simple	用你的美貌令 400 范围内的敌方单位陷入 ^o神魂颠倒^*，使其造成的所有伤害降低 ^o{20,25,30,35}%^*，持续 {6.25,6.5,6.75,7} 秒。
+entities	Ability_Ravenor3_description	每进行 2 次普通攻击，被动电击目标及 1 个附近的敌人，造成 ^o20 点魔法伤害^*.\n\n优先选择英雄为目标，对非英雄单位造成 300% 的伤害。
+entities	Ability_Rally4_description_simple:ult_boost	选择一个地点蓄力1秒.蓄力完成后，对前方250范围内的锥形区域造成 ^o{600,850,1100} 点物理伤害^*.
+entities	Ability_AmunRa2_description	^r施法消耗 10% 最大生命值^*\n\n阿蒙拉以星形图案射出 8 枚投射物，这些投射物会在延迟后返回，熔化敌人的防御。
+entities	Ability_Tundra3_Sub_description	派遣 ^o凛翼^* 前往目标位置，或对自己使用以让它重新跟随你。\n\n当 ^o凛翼^* 死亡时，该技能将进入 ^c{80,70,60,50} 秒冷却时间^*。
+entities	Ability_Tundra3_Sub_description_simple	派遣 ^o凛翼^* 前往目标位置，或对自己使用以让它重新跟随你。\n\n当 ^o凛翼^* 死亡时，该技能将进入 ^c{80,70,60,50} 秒冷却时间^*。
+entities	Ability_Andromeda3_description_simple:ult_boost	为附近的 ^o友方单位^* 或 ^o仅附近的友方英雄^* 提供 ^o{10,14,18,22}% 基础伤害^* 光环.^o切换^* 以更改目标模式。\n\n^g当你使用的技能命中敌方英雄时，获得 +1000 攻击距离，持续 4 秒.^*
+entities	Ability_Pestilence4_description2	^g该技能可以被大师之仗增强。^*\n\n^g大师之仗效果：^* 使技能作用于目标锥形区域内的所有敌人，并在命中时造成 {50,100,150} 点物理伤害。
+entities	Ability_Devourer1_IMPACT_effect	发射一个钩子，抓住第一个接触到的有机单位.命中时，如果目标是敌方单位，则造成 ^o{135,210,285,360} 点物理伤害^*,并将该单位 ^o拖拽回自身^*.目标在被拖拽期间处于眩晕状态。
+entities	Ability_Andromeda4_description2	^g该技能可被大师之仗强化.^*\n\n^g大师之仗效果: ^* 冷却时间减少至 20 秒.同时赋予安德洛墨达 2 秒魔法免疫。
+entities	Ability_Madman4_description_simple:ult_boost	获得 ^o{5,7,9}% 移动速度^* 和 ^o{80,120,160} 点攻击速度^*,持续 30 秒。\n\n^g死亡时刷新其他法术冷却时间.激活期间，阻止你死亡 4 秒，且每击杀一个敌人，死亡延迟时间额外延长 4 秒^*.
+entities	Item_PsionicHood_description_simple	^o魔法抗性修正^*\n10点魔法抗性\n通过受到伤害来获得冷却时间减少与魔法抗性。
+entities	State_Ravenor_Ability2_FRAME_effect	你的攻击会造成 {50,75,100,125} 点额外魔法伤害，并链接至 300 范围内的 {3,4,5,6} 个敌人。
+entities	Item_NullfireBlade_ATTACK_IMPACT_effect:manacombustion	燃烧目标最多^o{30,50,70}点魔法值^*,并造成等同于燃烧魔法值50%的物理伤害。\n\n该效果对幻象以33%的强度传播。
+entities	Ability_Madman2_description_simple	快速翻滚至目标位置并返回，对穿过的敌人造成 ^o{100,165,230,295} 点魔法伤害^*,并使其移动速度降低 ^o{-30,-37,-44,-50}%,持续 3.5 秒^*.
+entities	State_Geomancer_Ability3_FRAME_effect	每 2 秒感知 {1200,1800,2400,3000} 半径内的敌人\n近战\n隐身\n对 400 范围内的敌人显形
+entities	Ability_WarBeast_Ability1_Pet_Ability3_description	^g攻击会增加 600 范围内友军 4% 的基础攻击力，持续 6 秒，最多叠加 20 次.^*
+entities	Ability_WarBeast_Ability1_Pet_Ability3_description_simple	^g攻击会增加 600 范围内友军 4% 的基础攻击力，持续 6 秒，最多叠加 20 次.^*
+entities	Ability_NightHound2_description_simple:ult_boost	指定一个单位并传送至其背后（或指定一个位置）,对 ^g300 范围内的所有敌人^* 发动攻击并附带 ^o{25,50,75,100} 额外物理伤害^*,且自动对他们触发背刺。
+entities	Ability_Deadwood4_description2	^g该技能可被大师之仗强化。^*\n\n^g大师之仗效果：^* 力量汲取持续时间增加至 30 秒。冷却时间减少至 {85,65,45} 秒。
+entities	Ability_Revenant4_description	被动改变亡魂施放技能的方式。此技能可在 4、8 和 12 级时学习并升级。
+entities	Ability_Solstice3_IMPACT_effect:Night_Solstice	激活此技能以随意在白天和夜晚模式之间切换.当前处于 ^b夜晚模式^*.\n\n不会被动切换模式。
+entities	Ability_Solstice3_IMPACT_effect:Night_Solstice_Ult	激活此技能以随意在白天和夜晚模式之间切换.当前处于 ^b夜晚模式^*.\n\n不会被动切换模式。
+entities	Item_NihilCrystal_description	受到敌方 ^o60点以上法术伤害^* 时，在10秒内恢复 ^o40点生命值和20点法力值^*.
+entities	Ability_Zephyr3_description	如果攻击者是^o远程^*单位且处于^o250范围之外^*,则提供^o{15,25,35,45}%闪避^*.
+entities	Ability_Zephyr3_description_simple	如果攻击者是^o远程^*单位且处于^o250范围之外^*,则提供^o{15,25,35,45}%闪避^*.
+entities	Ability_Vindicator1_IMPACT_effect	对目标位置300范围内的所有敌人造成 ^o{95,150,205,260} 点魔法伤害^*,并 ^o缴械^* 玩家控制的敌方单位 ^o{1,1.25,1.5,1.75} 秒^*.
+entities	Ability_Vindicator1_description_simple	对目标位置300范围内的所有敌人造成 ^o{95,150,205,260} 点魔法伤害^*,并 ^o缴械^* 玩家控制的敌方单位 ^o{1,1.25,1.5,1.75} 秒^*.
+entities	Ability_Pandamonium3_IMPACT_effect	在 0.85 秒内将自己发射至目标位置。落地时，对 200 半径内的敌人造成 {100,175,250,325} 点物理伤害并眩晕他们 {1.5,1.75,2,2.25} 秒。
+entities	Ability_Bombardier3_description2	在伤害敌人时，将多余的炸弹扔到敌人身上，在 250 范围内造成 ^o{20,30,40,50} 点魔法伤害^*。\n\n对单个目标 ^o每 15 秒^* 最多触发 ^o6 次^*。
+entities	Ability_Bombardier3_description_simple	在伤害敌人时，将多余的炸弹扔到敌人身上，在 250 范围内造成 ^o{20,30,40,50} 点魔法伤害^*。\n\n对单个目标 ^o每 15 秒^* 最多触发 ^o6 次^*。
+entities	Ability_HeadlessBoss3_description	被动使自身受到的^o负面效果持续时间缩短 75%^*。\n\n每损失 1% 的生命值，增加 3 点攻击力。
+entities	Ability_HeadlessBoss3_description_simple	被动使自身受到的^o负面效果持续时间缩短 75%^*。\n\n每损失 1% 的生命值，增加 3 点攻击力。
+entities	Ability_PuppetMaster4_description2	^g此技能可被大师之仗增强.^*\n\n^g大师之仗效果: ^* 目标受到的魔法伤害提高至 {130,155,180}%.牵引范围增加至 2000.
+entities	Ability_NightHound3_description_simple	从 ^o背后^* 攻击时，为你的攻击附加相当于 ^o{30,60,90,120}% 敏捷值^* 的额外伤害。
+entities	Ability_Legionnaire4_IMPACT_effect	如果目标生命值低于 ^o{300,450,600}^*,则 ^o直接将其击杀^*.否则，对目标造成 ^o{150,250,350} 点魔法伤害^*.
+entities	Ability_Legionnaire4_IMPACT_effect:hellbourne	如果目标生命值低于 ^o{300,450,600}^*,则 ^o直接将其击杀^*.否则，对目标造成 ^o{150,250,350} 点魔法伤害^*.
+entities	Ability_Empath5_description_simple	激活后为宿主提供 ^o200 点移动速度^*，该效果在 2 秒内递减至 0。
+entities	State_Chronos_Ability4_description	被冻结在时间中.无法执行任何操作。
+entities	State_Revenant_Ability2_Debuff_Aura_2_description	每秒受到 {15,25,35,45} 点魔法伤害
+entities	State_Revenant_Ability2_Debuff_Aura_2_description_simple	每秒受到 {15,25,35,45} 点魔法伤害
+entities	State_Revenant_Ability2_Debuff_Aura_FRAME_effect	每秒受到 {15,25,35,45} 点魔法伤害
+entities	State_Revenant_Ability2_Debuff_Aura_description	每秒受到 {15,25,35,45} 点魔法伤害
+entities	State_Revenant_Ability2_Debuff_Aura_description_simple	每秒受到 {15,25,35,45} 点魔法伤害
+entities	Ability_Accursed4_description2	^g该技能可被大师之仗强化。^*\n\n^g大师之仗效果：^* 持续时间增加至 {5,6,7} 秒，且可在被沉默或眩晕时使用。
+entities	Item_LoggersHatchet_IMPACT_effect	摧毁目标^o树木^*,或对^o敌方小兵、道具或守卫^*造成你的^o攻击力^*伤害。\n\n如果目标是树木、道具或守卫，冷却时间将缩短至20秒。
+entities	Ability_Solstice3_IMPACT_effect:Day_Solstice	激活此技能以随意在白天和夜晚模式之间切换.当前处于 ^r白天模式^*.\n\n不会被动切换模式。
+entities	Ability_Solstice3_IMPACT_effect:Day_Solstice_Ult	激活此技能以随意在白天和夜晚模式之间切换.当前处于 ^r白天模式^*.\n\n不会被动切换模式。
+entities	Item_Bottle_IMPACT_effect:bottle_merricks	给予使用者35金币，加上每经过一分钟额外获得2金币。
+entities	Grimm_Hunt_DOT_FRAME_effect	英雄攻击会使构造体燃烧，在 2 秒内造成相当于其最大生命值 5% 的伤害\n\n该伤害不会致死
+entities	Item_DevourersGauntlet_description	击杀敌方单位获得一层充能，击杀敌方英雄则获得 3 层。^o每层永久增加 2 点生命值^*，最多 ^c60 层^*。\n\n^c充能叠满^*后，额外获得 ^o2 点魔法护甲^*。
+entities	Ability_Arachna3_description2	目标^o已损失的生命值^*越多，你对其造成的^o攻击伤害^*越高，最高增加 ^o{20,40,60,80}%^*。加成至少为 5%，目标生命值降至^o最大生命值的 20%^* 时达到^o最高加成^*。\n\n对^o非英雄单位^*仅造成 50% 的额外伤害。
+entities	Ability_Arachna3_description_simple	目标^o已损失的生命值^*越多，你对其造成的^o攻击伤害^*越高，最高增加 ^o{20,40,60,80}%^*。加成至少为 5%，目标生命值降至^o最大生命值的 20%^* 时达到^o最高加成^*。\n\n对^o非英雄单位^*仅造成 50% 的额外伤害。
+entities	Ability_Goldenveil4_description2	^g此技能可被大师之仗强化.^*\n\n^g大师之仗效果: ^* 主动效果现在会影响目标 400 范围内的所有敌人。
+entities	Ability_Hammerstorm4_description_simple:ult_boost	释放你内心的野蛮愤怒，为你的攻击增加 ^o{toolvalue1}% 基础攻击力^*,并为 900 范围内的其他友方英雄提供 ^g{toolvalue2}% 基础攻击力光环^*,持续 ^o30 秒^*.
+entities	Ability_Soulstealer1_description_simple	在 ^o3 个不同的距离^* 对 250 范围内的每个目标造成 ^o{100,175,250,325} 点魔法伤害^*.
+entities	Ability_Solstice2_description_simple:Night_Solstice	^b夜晚^*\n召唤月光揭示一片区域，并为你提供 ^o{15,30,45,60} 攻击力和移动速度^*,持续 8 秒。
+interface	tutorial_slide_rune_illusion_desc	制造 2 个较弱的幻象，并使冷却时间和魔法消耗降低 30%，持续 45 秒。
+entities	State_Chipper_Ability2_Tooltip_FRAME_effect	10% 移动速度减缓\n每层额外减缓 {0.1,0.3,0.5,0.7}% 移动速度\n每层额外减缓 {0.1,0.2,0.3,0.4}% 攻击速度

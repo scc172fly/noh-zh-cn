@@ -1,0 +1,7 @@
+chat_connecting	^279* 正在连接聊天服务器…
+chat_reconnecting	^279* 正在连接聊天服务器…（第 {attempt} 次，共 {maxattempts} 次）
+chat_new_channel	^279* 已加入聊天频道 ^090{channel}^279。
+rejected_session_expired	登录已过期，请重新登录。
+lobby_connection_lost	^900* 与大厅断开连接。重新连接前，聊天和英雄选择暂不可用。
+lobby_connection_restored	^090* 已重新连接大厅。
+lobby_unreachable_action_refused	^900* 重新连接大厅前，聊天和英雄选择暂不可用。

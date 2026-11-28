@@ -1,0 +1,193 @@
+﻿table	line	key	flag	English	Simplified Chinese
+interface	2547	create_acc_state_dc	english	DC	DC
+interface	3104	main_local_browser_ip	english	IP	IP
+interface	3201	ccserverlist_editbox_ip	english	IP:	IP:
+interface	3840	mainlobby_label_custom_game_RU	english	RU	RU
+interface	5613	mm_region_code_unitedstateseast	english	USE	USE
+interface	5614	mm_region_code_unitedstateswest	english	USW	USW
+interface	5615	mm_region_code_europe	english	EU	EU
+interface	5616	mm_region_code_australia	english	AU	AU
+interface	5617	mm_region_code_southamerica	english	BR	BR
+interface	5618	mm_region_code_russia	english	RU	RU
+interface	5619	mm_region_code_southeastasia	english	SEA	SEA
+interface	5620	mm_region_code_singapore	english	SG	SG
+interface	5621	mm_region_code_thailand	english	TH	TH
+interface	5622	mm_region_code_malaysia	english	MY	MY
+interface	5623	mm_region_code_philippines	english	PH	PH
+interface	5624	mm_region_code_indonesia	english	ID	ID
+interface	5625	mm_region_code_vietnam	english	VN	VN
+interface	5626	mm_region_code_china	english	CN	CN
+interface	5627	mm_region_code_korea	english	KR	KR
+interface	5628	mm_region_code_turkey	english	TR	TR
+interface	5629	mm_region_code_latinamerica	english	LAT	LAT
+client_messages	398	chat_command_whisper	command	/whisper	/whisper
+client_messages	399	chat_command_whisper	command	/w	/w
+client_messages	400	chat_command_whisper_info	command	^279*^707 /whisper <name> <message>.	^279*^707 /whisper <name> <message>.
+client_messages	401	chat_command_staffmessage	command	/staffmessage	/staffmessage
+client_messages	402	chat_command_staffmessage_info	command	^279*^707 /staffmessage <message>.	^279*^707 /staffmessage <message>.
+client_messages	403	chat_command_servermessage	command	/servermessage	/servermessage
+client_messages	404	chat_command_servermessage_info	command	^279*^707 /servermessage <message>.	^279*^707 /servermessage <message>.
+client_messages	405	chat_command_reply	command	/reply	/reply
+client_messages	406	chat_command_reply	command	/r	/r
+client_messages	408	chat_command_reply_info	command	^279*^707 /reply <message>.	^279*^707 /reply <message>.
+client_messages	409	chat_command_buddy	command	/buddy	/buddy
+client_messages	410	chat_command_friend	command	/friend	/friend
+client_messages	411	chat_command_friend_info	command	^279*^707 /friend add <name>.	^279*^707 /friend add <name>.
+client_messages	412	chat_command_buddy_short	command	/b	/b
+client_messages	413	chat_command_friend_short	command	/f	/f
+client_messages	414	chat_command_buddy_list	command	list	list
+client_messages	415	chat_command_buddy_list_short	command	l	l
+client_messages	418	chat_command_buddy_list_help	command	^279*^707 /friend list.	^279*^707 /friend list.
+client_messages	419	chat_command_buddy_message	command	message	message
+client_messages	420	chat_command_buddy_message_short	command	m	m
+client_messages	421	chat_command_buddy_message_help	command	^279*^707 /friend message <message>.	^279*^707 /friend message <message>.
+client_messages	422	chat_command_buddy_add	command	add	add
+client_messages	423	chat_command_buddy_add_short	command	a	a
+client_messages	424	chat_command_buddy_add_help	command	^279*^707 /friend add <nick>.	^279*^707 /friend add <nick>.
+client_messages	425	chat_command_buddy_delete	command	delete	delete
+client_messages	426	chat_command_buddy_delete_short	command	d	d
+client_messages	427	chat_command_buddy_delete_help	command	^279*^707 /friend delete <nick>.	^279*^707 /friend delete <nick>.
+client_messages	428	chat_command_clan	command	/clan	/clan
+client_messages	429	chat_command_clan_short	command	/c	/c
+client_messages	430	chat_command_clan_list	command	list	list
+client_messages	431	chat_command_clan_list_short	command	l	l
+client_messages	434	chat_command_clan_list_help	command	^279*^707 /clan list.	^279*^707 /clan list.
+client_messages	435	chat_command_clan_message	command	message	message
+client_messages	436	chat_command_clan_message_short	command	m	m
+client_messages	437	chat_command_clan_message_help	command	^279*^707 /clan message <message>.	^279*^707 /clan message <message>.
+client_messages	438	chat_command_clan_promote	command	promote	promote
+client_messages	439	chat_command_clan_promote_short	command	p	p
+client_messages	440	chat_command_clan_promote_help	command	^279*^707 /clan promote <name>.	^279*^707 /clan promote <name>.
+client_messages	441	chat_command_clan_demote	command	demote	demote
+client_messages	442	chat_command_clan_demote_short	command	d	d
+client_messages	443	chat_command_clan_demote_help	command	^279*^707 /clan demote <name>.	^279*^707 /clan demote <name>.
+client_messages	444	chat_command_clan_remove	command	remove	remove
+client_messages	445	chat_command_clan_remove_short	command	r	r
+client_messages	446	chat_command_clan_remove_help	command	^279*^707 /clan remove <name>.	^279*^707 /clan remove <name>.
+client_messages	447	chat_command_clan_invite	command	invite	invite
+client_messages	448	chat_command_clan_invite_short	command	i	i
+client_messages	449	chat_command_clan_invite_help	command	^279*^707 /clan invite <name>.	^279*^707 /clan invite <name>.
+client_messages	450	chat_command_clan_leave	command	leave	leave
+client_messages	451	chat_command_clan_leave_short	command	l	l
+client_messages	452	chat_command_clan_leave_help	command	^279*^707 /clan leave.	^279*^707 /clan leave.
+client_messages	453	chat_command_clear	command	/clear	/clear
+client_messages	454	chat_command_clear_short	command	/cl	/cl
+client_messages	455	chat_command_join	command	/join	/join
+client_messages	457	chat_command_join_short	command	/j	/j
+client_messages	458	chat_command_invite	command	/invite	/invite
+client_messages	459	chat_command_invite_short	command	/i	/i
+client_messages	460	chat_command_invite_info	command	^279*^707 /invite <user>.	^279*^707 /invite <user>.
+client_messages	461	chat_command_whois	command	/whois	/whois
+client_messages	462	chat_command_whois_short	command	/who	/who
+client_messages	463	chat_command_whois_help	command	^279*^707 /whois <user>.	^279*^707 /whois <user>.
+client_messages	464	chat_command_stats	command	/stats	/stats
+client_messages	465	chat_command_stats_short	command	/s	/s
+client_messages	466	chat_command_stats_pop	command	pop	pop
+client_messages	467	chat_command_stats_help	command	^279*^707 /stats <user> [pop].	^279*^707 /stats <user> [pop].
+client_messages	468	chat_command_joingame	command	/joingame	/joingame
+client_messages	469	chat_command_joingame_short	command	/jg	/jg
+client_messages	470	chat_command_joingame_buddy	command	friend	friend
+client_messages	471	chat_command_joingame_buddy_short	command	f	f
+client_messages	472	chat_command_joingame_name	command	name	name
+client_messages	473	chat_command_joingame_name_short	command	n	n
+client_messages	474	chat_command_joingame_ip	command	ip	ip
+client_messages	475	chat_command_joingame_ip_short	command	i	i
+client_messages	476	chat_command_joingame_buddy_help	command	^279*^707 /joingame friend <name>	^279*^707 /joingame friend <name>
+client_messages	477	chat_command_joingame_name_help	command	^279*^707 /joingame name <name>	^279*^707 /joingame name <name>
+client_messages	478	chat_command_joingame_ip_help	command	^279*^707 /joingame ip <address>	^279*^707 /joingame ip <address>
+client_messages	480	chat_command_topic	command	/topic	/topic
+client_messages	481	chat_command_topic_short	command	/t	/t
+client_messages	482	chat_command_topic_help	command	^279*^707 /topic	^279*^707 /topic
+client_messages	484	chat_command_kick	command	/kick	/kick
+client_messages	485	chat_command_kick_short	command	/k	/k
+client_messages	487	chat_command_ban	command	/ban	/ban
+client_messages	489	chat_command_unban	command	/unban	/unban
+client_messages	491	chat_command_silence	command	/silence	/silence
+client_messages	493	chat_command_message_all_long	command	/messageall	/messageall
+client_messages	494	chat_command_message_all	command	/msgall	/msgall
+client_messages	495	chat_command_banlist	command	/banlist	/banlist
+client_messages	496	chat_command_banlist_short	command	/bl	/bl
+client_messages	497	chat_command_banlist_list	command	list	list
+client_messages	498	chat_command_banlist_list_short	command	l	l
+client_messages	502	chat_command_banlist_list_help	command	^279*^707 /banlist list.	^279*^707 /banlist list.
+client_messages	503	chat_command_banlist_add	command	add	add
+client_messages	504	chat_command_banlist_add_short	command	a	a
+client_messages	505	chat_command_banlist_add_help	command	^279*^707 /banlist add <nick> <reason>.	^279*^707 /banlist add <nick> <reason>.
+client_messages	506	chat_command_banlist_delete	command	delete	delete
+client_messages	507	chat_command_banlist_delete_short	command	d	d
+client_messages	508	chat_command_banlist_delete_help	command	^279*^707 /banlist delete <nick>.	^279*^707 /banlist delete <nick>.
+client_messages	509	chat_command_ignorechat	command	/ignorechat	/ignorechat
+client_messages	510	chat_command_ignorechat_short	command	/ic	/ic
+client_messages	516	chat_command_friendlychat	command	/friendlychat	/friendlychat
+client_messages	517	chat_command_friendlychat_short	command	/fc	/fc
+client_messages	520	chat_command_ignore	command	/ignore	/ignore
+client_messages	521	chat_command_ignore_list	command	list	list
+client_messages	522	chat_command_ignore_list_short	command	l	l
+client_messages	526	chat_command_ignore_list_help	command	^279*^707 /ignore list.	^279*^707 /ignore list.
+client_messages	527	chat_command_ignore_add	command	add	add
+client_messages	528	chat_command_ignore_add_short	command	a	a
+client_messages	529	chat_command_ignore_add_help	command	^279*^707 /ignore add <nick>.	^279*^707 /ignore add <nick>.
+client_messages	530	chat_command_ignore_delete	command	delete	delete
+client_messages	531	chat_command_ignore_delete_short	command	d	d
+client_messages	532	chat_command_ignore_delete_help	command	^279*^707 /ignore delete <nick>.	^279*^707 /ignore delete <nick>.
+client_messages	533	chat_command_notes	command	/notes	/notes
+client_messages	534	chat_command_notes_short	command	/n	/n
+client_messages	535	chat_command_notes_list	command	list	list
+client_messages	536	chat_command_notes_list_short	command	l	l
+client_messages	540	chat_command_notes_list_help	command	^279*^707 /notes list.	^279*^707 /notes list.
+client_messages	541	chat_command_notes_add	command	add	add
+client_messages	543	chat_command_notes_add_short	command	a	a
+client_messages	544	chat_command_notes_add_help	command	^279*^707 /notes add <note>.	^279*^707 /notes add <note>.
+client_messages	545	chat_command_notes_delete	command	delete	delete
+client_messages	546	chat_command_notes_delete_short	command	d	d
+client_messages	547	chat_command_notes_delete_help	command	^279*^707 /notes delete <id>.	^279*^707 /notes delete <id>.
+client_messages	550	chat_command_promote	command	/promote	/promote
+client_messages	551	chat_command_promote_short	command	/p	/p
+client_messages	553	chat_command_demote	command	/demote	/demote
+client_messages	554	chat_command_demote_short	command	/d	/d
+client_messages	556	chat_command_auth	command	/auth	/auth
+client_messages	557	chat_command_auth_short	command	/a	/a
+client_messages	558	chat_command_auth_list	command	list	list
+client_messages	559	chat_command_auth_list_short	command	l	l
+client_messages	563	chat_command_auth_list_help	command	^279*^707 /auth list.	^279*^707 /auth list.
+client_messages	564	chat_command_auth_add	command	add	add
+client_messages	565	chat_command_auth_add_short	command	a	a
+client_messages	566	chat_command_auth_add_help	command	^279*^707 /auth add <nick>.	^279*^707 /auth add <nick>.
+client_messages	567	chat_command_auth_delete	command	delete	delete
+client_messages	568	chat_command_auth_delete_short	command	d	d
+client_messages	569	chat_command_auth_delete_help	command	^279*^707 /auth delete <nick>.	^279*^707 /auth delete <nick>.
+client_messages	570	chat_command_auth_enable	command	enable	enable
+client_messages	572	chat_command_auth_disable	command	disable	disable
+client_messages	573	chat_command_auth_disable_help	command	^279*^707 /auth disable.	^279*^707 /auth disable.
+client_messages	574	chat_command_password	command	/password	/password
+client_messages	575	chat_command_password_short	command	/pass	/pass
+client_messages	578	chat_command_roll	command	/roll	/roll
+client_messages	580	chat_command_emote	command	/emote	/emote
+client_messages	581	chat_command_emote_help	command	^279*^707 /emote <emote message>.	^279*^707 /emote <emote message>.
+client_messages	582	chat_command_emote_short	command	/em	/em
+client_messages	583	chat_command_time	command	/time	/time
+client_messages	584	chat_command_ping	command	/ping	/ping
+client_messages	585	chat_command_matchup	command	/matchup	/matchup
+client_messages	586	chat_command_matchup_short	command	/ma	/ma
+client_messages	588	chat_command_gameinfo	command	/gameinfo	/gameinfo
+client_messages	589	chat_command_gameinfo_short	command	/gi	/gi
+client_messages	590	chat_command_ping_all	command	/pingall	/pingall
+client_messages	591	chat_command_ping_all_short	command	/pa	/pa
+client_messages	592	chat_command_available	command	/available	/available
+client_messages	594	chat_command_afk	command	/afk	/afk
+client_messages	596	chat_command_dnd	command	/dnd	/dnd
+client_messages	598	chat_command_dnd_info	command	^279*^707 /dnd <dnd message>	^279*^707 /dnd <dnd message>
+client_messages	599	chat_command_streaming	command	/streaming	/streaming
+client_messages	601	chat_command_streaming_info	command	^279*^707 /streaming <streaming message>	^279*^707 /streaming <streaming message>
+client_messages	603	chat_command_weather	command	/weather	/weather
+client_messages	605	chat_command_weather_entry	command	^279* /weather {name}	^279* /weather {name}
+client_messages	611	chat_command_colors	command	/colors	/colors
+client_messages	622	chat_command_server	command	/serverchat	/serverchat
+client_messages	623	chat_command_server_short	command	/sc	/sc
+client_messages	624	chat_command_admin_pause	command	/adminpause	/adminpause
+client_messages	625	chat_command_admin_unpause	command	/adminunpause	/adminunpause
+client_messages	627	chat_command_toast	command	/toast	/toast
+client_messages	629	chat_command_admin_cmd	command	/admincmd	/admincmd
+client_messages	632	chat_command_help	command	/help	/help
+client_messages	633	chat_command_help_short	command	/h	/h
+interface_test_suite	405	test_client_type_eap	english	EAP	EAP

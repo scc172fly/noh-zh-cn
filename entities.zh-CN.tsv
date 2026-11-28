@@ -1,0 +1,115 @@
+Hero_Gravekeeper_name	守墓者
+State_Bephelgor_Ability1_FRAME_effect	每秒造成 {40,60,85,110} 点魔法伤害
+State_Revenant_Ability1_Haste_name	亵渎
+State_Revenant_Ability1_Haste_description	获得 120 点攻击速度，攻击一次后消耗此效果。
+Ability_Gravekeeper1_name	投掷尸体
+Ability_Gravekeeper1_name:ult_boost	^g投掷尸体*^*
+Ability_Gravekeeper1_description	向敌人投掷一具尸体。
+Ability_Gravekeeper1_description2	^g大师之杖可强化此技能。^*\n\n^g法杖效果：^*尸体会弹向目标周围 400 范围内最近的一名敌人，优先选择英雄，造成相同的伤害和眩晕，并在其脚下留下尸体。充能时间缩短至 6 秒。
+Ability_Gravekeeper1_description_simple	向一名敌人投掷尸体，^o造成 {50,80,110,140} 点魔法伤害^*和 ^o{0.9,1,1.1,1.2} 秒眩晕^*。\n\n可连续施放 ^c{2}^* 次，每 ^c10 秒^*恢复一层充能。\n\n在目标脚下留下一具尸体。\n\n^g大师之杖^*：尸体会向目标周围 400 范围内最近的敌人^o弹跳一次^*，优先选择英雄，造成相同的伤害和眩晕，并留下一具尸体。充能时间缩短至 ^g6 秒^*。
+Ability_Gravekeeper1_IMPACT_effect	向目标投掷尸体，造成 ^o{50,80,110,140} 点魔法伤害^*和 ^o{0.9,1,1.1,1.2} 秒眩晕^*，并在目标位置留下一具尸体。\n\n每 ^c10 秒^*恢复一层充能，至多 ^c{2} 层^*。
+Ability_Gravekeeper2_name	尸体爆炸
+Ability_Gravekeeper2_description	引爆区域内的尸体，对敌人造成伤害。
+Ability_Gravekeeper2_description_simple	选择一片区域，造成 ^o{70,90,120,170} 点魔法伤害^*，并引爆该区域内的尸体。\n\n每具尸体的爆炸都会在原区域额外造成 ^o{10,20,30,50} 点魔法伤害^*。\n\n一次最多引爆 {3,4,5,6} 具尸体。
+Ability_Gravekeeper2_IMPACT_effect	选择一片区域，造成 ^o{70,90,120,170} 点魔法伤害^*，并引爆该区域内的尸体。\n\n每具尸体的爆炸都会在原区域额外造成 ^o{10,20,30,50} 点魔法伤害^*。\n\n一次最多引爆 {3,4,5,6} 具尸体。
+Ability_Gravekeeper3_name	亵渎之触
+Ability_Gravekeeper3_name:gravekeeper_aura_hero	亵渎之触（英雄）
+Ability_Gravekeeper3_description	拾起一具尸体，在下一次普攻时将其投出。
+Ability_Gravekeeper3_description_simple	^o激活^*后只会对^o英雄^*投掷尸体。\n\n走过尸体时将其拾起，下一次攻击会投出尸体，额外造成 ^o{20,40,60,80} 点物理伤害，并使目标减速 {25,30,35,40}%，持续 2 秒^*。\n\n攻击会在目标脚下留下 1 具尸体。
+Ability_Gravekeeper3_IMPACT_effect	激活后只会对敌方英雄投掷尸体。\n\n走过尸体时将其拾起，下一次攻击会投出尸体，额外造成 {20,40,60,80} 点物理伤害，使目标移动速度降低 {25,30,35,40}%，持续 2 秒，并在目标位置留下一具尸体。
+State_Gravekeeper_Ability3_Slow_name	亵渎之触
+Ability_Gravekeeper4_name	亡者天灾
+Ability_Gravekeeper4_name:ult_boost	^g亡者天灾*^*
+Ability_Gravekeeper4_description	在目标地点召唤亡者大军。
+Ability_Gravekeeper4_description2	^g大师之杖可强化此技能。^*\n\n^g法杖效果：^*每当你施放投掷尸体、尸体爆炸或亡者天灾时，都会随机召唤一只僵尸。
+Ability_Gravekeeper4_description_simple	在目标地点召唤 ^o{10,16,24} 只不稳定僵尸和腐朽僵尸^*。^o不稳定僵尸爆炸时造成 {55,70,85} 点魔法伤害，腐朽僵尸每次攻击造成 {30,35,40} 点物理伤害^*，无视伤害格挡。\n\n^o僵尸^*有 {350,500,650} 点生命值，无法操控。腐朽僵尸持续 8 秒，不稳定僵尸持续 5 秒。\n\n^g大师之杖^*：施放投掷尸体、尸体爆炸或亡者天灾时，随机召唤一只^o僵尸^*。
+Ability_Gravekeeper4_IMPACT_effect	在目标地点召唤 ^o{10,16,24} 只无法操控的僵尸^*，每只随机为不稳定僵尸或腐朽僵尸。不稳定僵尸在 200 范围内爆炸并^o造成 {55,70,85} 点魔法伤害^*，腐朽僵尸每次攻击^o造成 {30,35,40} 点物理伤害^*，无视伤害格挡，攻击间隔 1.25 秒。\n\n腐朽僵尸持续 8 秒，不稳定僵尸持续 5 秒。两种僵尸均有 400 移动速度、{350,500,650} 生命值和 5.5 护甲。\n\n- 被僵尸追逐的敌人会暴露视野。
+Pet_Gravekeeper_Ability4_name	腐朽僵尸
+Pet_Gravekeeper_Ability4_Explode_name	不稳定僵尸
+Shop_Basic_Boots_name	鞋类
+Shop_Basic_Consumables_name	消耗品
+Shop_Basic_Damage_name	攻击
+Shop_Basic_Defense_name	防御
+Shop_Basic_Enchantment_name	附魔
+Shop_Basic_Supportive_name	辅助
+State_ManiacLord_Ability2_FRAME_effect	{10,12,14,16}% 吸血
+Shoutout_StopFeeding_name	别送了！
+Shoutout_StopFeeding_description	提醒队友别继续送人头！
+Shoutout_StopFeeding_description_simple	别送了！
+Ability_Bephelgor4_tooltip_flavor	。我死杀须必你，戏游得赢要
+Ability_Andromeda1_description	从异次元召来一颗彗星掷向敌人，造成伤害并使其眩晕。
+Ability_Andromeda1_description_simple	向敌人掷出一颗彗星，造成 ^o{100,175,250,325} 点魔法伤害^*，并^o使其眩晕 {1.5,1.6,1.7,1.8} 秒^*。
+Ability_Andromeda1_IMPACT_effect	命中时造成 ^o{100,175,250,325} 点魔法伤害^*，并使目标^o眩晕^* ^o{1.5,1.6,1.7,1.8} 秒^*。
+Ability_Andromeda2_description	扰动纽沃斯的磁场，释放极光，对前方敌人造成伤害并降低其护甲。
+Ability_Andromeda2_description_simple	向前方释放一道^o极光^*，对命中的敌人造成 ^o{45,70,95,120} 点魔法伤害^*，并使其获得 ^o{-3,-4,-5,-6} 点护甲^*减益，持续 ^o8 秒^*。\n\n沿极光路径提供^o视野^*，持续 ^o5 秒^*。
+Ability_Andromeda2_IMPACT_effect	对长度 1400、半径 275 的直线范围内的目标造成 ^o{45,70,95,120} 点魔法伤害^*，并施加^o极光^*效果，持续 ^o8 秒^*。
+Ability_Andromeda3_description	与故乡维度的联结赋予附近友军力量，提高他们的攻击伤害。
+Ability_Andromeda3_description2	^g大师之杖可强化此技能。^*\n\n^g法杖效果：^*技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^* 秒。
+Ability_Andromeda3_description2:ult_boost	^g技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^g 秒。^*\n\n^g大师之杖：^*技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^g 秒。
+Ability_Andromeda3_description_simple	为附近友方单位提供光环，使其^o基础攻击伤害提高 {10,14,18,22}%^*。\n\n^o切换^*后，光环仅影响附近的友方英雄。\n\n^g大师之杖：^*技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^* 秒。
+Ability_Andromeda3_description_simple:andromedaauratoggle_heroes	为附近友方英雄提供光环，使其^o基础攻击伤害提高 {10,14,18,22}%^*。\n\n^o切换^*后，光环影响附近所有友方单位。\n\n^g大师之杖：^*技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^* 秒。
+Ability_Andromeda3_description_simple:ult_boost	提供^o基础攻击伤害提高 {10,14,18,22}%^*的光环。可^o切换^*作用目标，在附近^o所有友方单位^*和^o仅友方英雄^*之间转换。\n\n^g技能命中敌方英雄时，获得 +1000 攻击距离，持续 4 秒。^*
+Ability_Andromeda3_IMPACT_effect	将光环作用目标切换为友方英雄。
+Ability_Andromeda3_IMPACT_effect:andromedaauratoggle_heroes	将光环作用目标切换为所有友方单位。
+Ability_Andromeda3_IMPACT_effect:ult_boost	在友方单位与友方英雄之间切换光环作用目标。^g技能命中敌方英雄时，获得 +1000 攻击距离，持续 ^o4^g 秒。^*
+Ability_Andromeda4_description	凝滞时空，立即与另一名英雄交换位置，并在原地留下自己的幻象。
+Ability_Andromeda4_description2	^g大师之杖可强化此技能。^*\n\n^g法杖效果：^*冷却时间缩短至 20 秒，施法后获得 2 秒魔法免疫。
+Ability_Andromeda4_description_simple	立即^o与另一名英雄交换位置^*，并^o在原地留下自己的幻象^*。目标^o移动速度降低 {10,20,30}%，持续 3 秒^*。若目标是^o敌方英雄^*，还会^o短暂眩晕^*。^o幻象^*持续 20 秒，造成 25% 的伤害，受到 200% 的伤害。\n\n^o自身移动速度提高 {10,20,30}%，且彗星冲击的施法距离提升至与割裂时空相同，持续 3 秒^*。\n\n^g大师之杖^*使冷却时间缩短至 ^o20 秒^*，并使你获得 ^o2 秒魔法免疫^*。
+Ability_Andromeda4_description_simple:ult_boost	立即^o与另一名英雄交换位置^*，并^o在原地留下自己的幻象^*。目标^o移动速度降低 {10,20,30}%，持续 3 秒^*。若目标是^o敌方英雄^*，还会^o短暂眩晕^*。^o幻象^*持续 20 秒，造成 25% 的伤害，受到 200% 的伤害。\n\n^o自身移动速度提高 {10,20,30}%，且彗星冲击的施法距离提升至与割裂时空相同，持续 3 秒^*。同时获得 ^g2 秒魔法免疫^*。
+Ability_Andromeda4_IMPACT_effect	与目标友方或敌方英雄^o交换位置^*，使其移动速度降低 {10,20,30}%，持续 3 秒。若目标是敌人，还会使其短暂眩晕。^o在原地留下一个幻象^*，持续 20 秒，造成 25% 的伤害，受到 200% 的伤害。\n\n^o自身移动速度提高 {10,20,30}%，且彗星冲击的施法距离提升至与割裂时空相同，持续 3 秒^*。同时获得 ^g2 秒魔法免疫^*。
+Item_Bottle_description	使用消耗充能。在泉水或拾取神符时可补满。
+Item_Bottle_description_simple	在 3 秒内恢复生命值和法力值。可在泉水补充充能，也可储存神符。
+Item_Bottle_IMPACT_effect:bottle_empty	右键点击或选中一个^o神符^*，可将其^o储存最多 2 分钟^*。\n\n储存神符会^o补满^*魔瓶的充能。
+Item_Bottle_IMPACT_effect:bottle_damage	使自身获得^o双倍伤害^*，持续 ^o45 秒^*。
+Item_Bottle_IMPACT_effect:bottle_illusion	使自身的冷却时间和法力消耗降低 30%，持续 45 秒。制造两个持续 75 秒的幻象，各造成 35% 的伤害，并受到 300% 的伤害。
+Item_Bottle_IMPACT_effect:bottle_movespeed	使自身获得^o急速^*，持续 ^o30 秒^*。
+Item_Bottle_IMPACT_effect:bottle_regen	使自身获得^o恢复^*效果，持续 ^o30 秒^*。
+Item_Bottle_IMPACT_effect:bottle_stealth	使自身获得^o隐身^*，持续 ^o60 秒^*。
+Item_Bottle_IMPACT_effect:bottle_merricks	获得 35 金币，比赛每经过一分钟额外获得 2 金币。
+Item_Bottle_IMPACT_effect:bottle_super	使自身获得^o强力神符效果^*，持续 ^o60 秒^*。
+State_Bottle_name	魔瓶
+State_Bottle_FRAME_effect	每秒恢复 41.67 点生命值\n受伤时解除。兵线小兵和中立首领的伤害除外。
+Item_HealthPotion_description_simple	在 10 秒内为目标恢复 400 点生命值。
+Item_HealthPotion_IMPACT_effect	^g中路乱斗模式中无冷却时间^*。\n\n使目标获得^o生命药水^*效果，在 ^o10 秒^*内恢复 ^o400 点生命值^*。
+State_HealthPotion_FRAME_effect	每秒恢复 40 点生命值\n受伤时解除。兵线小兵和中立首领的伤害除外。
+Item_ManaPotion_description_simple	在 20 秒内为目标恢复 125 点法力值。
+Item_ManaPotion_IMPACT_effect	使目标获得^o法力药水^*效果，在 ^o20 秒^*内恢复 ^o125 点法力值^*。
+State_ManaPotion_FRAME_effect	受伤时解除。兵线小兵和中立首领的伤害除外。
+Item_NullfireBlade_description	燃烧目标的法力值，并根据燃烧量造成伤害。\n\n^r可升级 2 次^*。^c从 2 级起，主动使用可驱散敌人身上的增益^*。^c升至 3 级后，也可对自己使用以驱散减益^*。
+Item_NullfireBlade_description2	此物品的^y法力燃烧^*效果不可叠加。
+Item_NullfireBlade_description_simple	^o法力燃烧效果^*\n燃烧敌人的法力值并使其减速。\n^r可升级 2 次^*。
+Item_NullfireBlade_IMPACT_effect	使敌方目标^o移动速度降低 60%，减速效果在 4 秒内逐渐衰减^*。对召唤单位造成 800 点真实伤害，并立即消灭幻象。
+Item_NullfireBlade_ATTACK_IMPACT_effect:manacombustion	最多燃烧目标 ^o{30,50,70} 点法力值^*，并造成相当于燃烧量 50% 的物理伤害。\n\n自身幻象也能触发此效果，效果强度为 33%。
+Item_Marchers_description2	被动增加^y移动速度^*，不可与本物品或其他鞋类的移速加成叠加。
+Item_PortalKey_IMPACT_effect	^o传送^*至目标位置。\n\n受到其他玩家伤害或拾取此物品时，进入 3 秒冷却。
+Item_WardOfSight_IMPACT_effect	在目标位置放置一个^o侦查守卫^*，持续 ^o6 分钟^*或直至被摧毁。\n\n守卫处于^o隐形^*状态，昼夜均提供 1700 视野，被攻击 4 次后摧毁。
+Item_ManaBattery_description	附近的^o敌人施放技能^*时获得一层充能。主动使用会消耗所有充能。
+Item_ManaBattery_IMPACT_effect	每层充能恢复 ^o10 点生命值^*和 ^o15 点法力值^*。最多储存 ^c10 层充能^*。
+Item_LoggersHatchet_IMPACT_effect	摧毁目标^o树木^*，或对^o敌方小兵、装置或守卫^*造成相当于自身^o攻击伤害^*的伤害。\n\n若目标是树木、装置或守卫，冷却时间缩短至 20 秒。
+Item_Bottle_name	魔瓶 (3/3)
+Item_Bottle_name:bottle_3	魔瓶 (3/3)
+Item_Bottle_name:bottle_2	魔瓶 (2/3)
+Item_Bottle_name:bottle_1	魔瓶 (1/3)
+Item_Bottle_name:bottle_empty	空魔瓶 (0/3)
+Item_Bottle_name:bottle_damage	魔瓶（双倍伤害）
+Item_Bottle_name:bottle_illusion	魔瓶（幻象）
+Item_Bottle_name:bottle_movespeed	魔瓶（急速）
+Item_Bottle_name:bottle_regen	魔瓶（恢复）
+Item_Bottle_name:bottle_stealth	魔瓶（隐身）
+Item_Bottle_name:bottle_merricks	魔瓶（梅里克神符）
+Item_Bottle_name:bottle_super	魔瓶（强力神符）
+Item_Bottle_IMPACT_effect	在 ^o3 秒^*内为自身恢复 ^o135 点生命值^*和 ^o80 点法力值^*。受到伤害时解除。
+Item_Bottle_IMPACT_effect:bottle_3	在 ^o3 秒^*内为自身恢复 ^o135 点生命值^*和 ^o80 点法力值^*。受到伤害时解除。
+Item_Bottle_IMPACT_effect:bottle_2	在 ^o3 秒^*内为自身恢复 ^o135 点生命值^*和 ^o80 点法力值^*。受到伤害时解除。
+Item_Bottle_IMPACT_effect:bottle_1	在 ^o3 秒^*内为自身恢复 ^o135 点生命值^*和 ^o80 点法力值^*。受到伤害时解除。
+Ability_Devourer1_description_simple	向指定位置掷出^o肉钩^*，将第一个命中的单位拉到身边。若命中敌人，会使其^o短暂眩晕^*并造成 ^o{135,210,285,360} 点物理伤害^*。
+Ability_Devourer1_IMPACT_effect	掷出肉钩，钩住第一个命中的有机单位。若目标是敌人，造成 ^o{135,210,285,360} 点物理伤害^*。随后^o将目标拉到身边^*，期间目标处于眩晕状态。
+Ability_Devourer2_description_simple	^o可切换^*。\n\n身体开始腐烂并释放毒气，持续^r消耗自身生命值^*，对附近敌人^o每秒造成 {30,60,90,120} 点魔法伤害^*，并使其^o移动速度受到 -20% 的减益^*。
+Ability_Devourer2_IMPACT_effect	开启后，对自身和范围内的敌人^o每秒造成 {30,60,90,120} 点魔法伤害^*，并对敌人施加^o腐烂^*。腐烂效果会残留 2 秒。
+Ability_Devourer3_description_simple	获得 ^o{0,2,3,4,5} 点魔法抗性^*。\n\n附近每有一名敌方英雄死亡，你便^o永久^*获得 ^o{0,1,1.25,1.5,1.75} 点力量^*。
+Ability_Devourer4_description_simple	持续吞噬一名敌人，最多 ^o3 秒^*。^o每秒造成 {75,125,175} 点魔法伤害，并回复等量生命值^*，同时^o使目标眩晕^*。每引导^o吞噬^*一秒，^o腐烂的范围会暂时扩大^*。\n\n^g大师之杖：^*解锁^o吞咽^*。将敌人整个吞下，使其无法行动，^o每秒损失 {55,95,135} 点生命值^*，你则^o每秒恢复 {55,95,135} 点生命值^*。期间你也会^o受到束缚^*。
+Ability_Devourer4_IMPACT_effect	引导技能，^o每秒对敌方目标造成 {75,125,175} 点魔法伤害，并回复等量生命值^*，同时使其眩晕，最长 ^o3 秒^*。每引导一秒，^o腐烂^*的范围会暂时扩大。
+Ability_Devourer4_description_simple:ult_boost	引导技能，^o每秒对敌方目标造成 {75,125,175} 点魔法伤害，并回复等量生命值^*，同时使其眩晕，最长 ^o3 秒^*。每引导一秒，^o腐烂^*的范围会暂时扩大。
+Ability_Devourer4_Staff_description_simple	将敌人整个吞下，持续 ^o3 秒^*。期间目标无法行动，^o每秒损失 {55,95,135} 点生命值^*，你则^o每秒恢复 {55,95,135} 点生命值^*，但也会^o受到束缚^*。如果你^o死亡^*或^o传送^*，会吐出敌人。
+Ability_Devourer4_Staff_IMPACT_effect	将敌人整个吞下，持续 ^o3 秒^*。期间目标无法行动，^o每秒损失 {55,95,135} 点生命值^*，你则^o每秒恢复 {55,95,135} 点生命值^*。如果你^o死亡^*或^o传送^*，会吐出敌人。
+Hero_Devourer_description	肥硕腐朽的吞噬者只为进食而活，所到之处无物幸免。再深的伤痛也比不过饥饿的折磨。他无视敌人的攻击，把腐烂与疫病带到战场的每个角落。

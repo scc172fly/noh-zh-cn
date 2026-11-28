@@ -1,0 +1,121 @@
+{"ui/scripts/game/game_shop_hd.lua":[
+  ["'This purchased item goes to Backpack'","'购买后放入背包'",1],
+  ["'This purchased item goes to Courier Stash'","'购买后放入信使储物栏'",1],
+  ["'Cannot Shop - Courier Not in Range'","'信使不在商店范围内，无法购买'",1],
+  ["'Cost: '","'费用：'",1]
+],
+"ui/scripts/game/clientinfo.lua":[
+  ["'Server Name: '","'服务器名称：'",1]
+],
+"ui/scripts/game/game.lua":[
+  ["'Alive'","'存活'",1]
+],
+"ui/scripts/shared/avoid_player.lua":[
+  ["'Your avoid list is full. Please remove a player before adding another.'","'规避名单已满，请移除一名玩家再添加。'",1]
+],
+"ui/scripts/fe3/notifications_v2.lua":[
+  ["'Open Link'","'打开链接'",1],
+  ["'Close'","'关闭'",2]
+],
+"juvio_options.json":[
+  ["\"Heroes of Newerth Options\"","\"客户端设置\"",1],
+  ["\"Fullscreen (Borderless Window)\"","\"全屏（无边框窗口）\"",1],
+  ["\"Windowed\"","\"窗口模式\"",1],
+  ["\"Off\"","\"关闭\"",1],
+  ["\"SSAA 2x\"","\"SSAA 2 倍\"",1],
+  ["\"SSAA 3x\"","\"SSAA 3 倍\"",1],
+  ["\"SSAA 4x\"","\"SSAA 4 倍\"",1],
+  ["\"Clamp\"","\"截断\"",1],
+  ["\"Filmic\"","\"胶片\"",1],
+  ["\"Low\"","\"低\"",1],
+  ["\"Medium\"","\"中\"",1],
+  ["\"High\"","\"高\"",1]
+],
+"ui/options.interface":[
+  ["placeholder=\"Search\"","placeholder=\"搜索设置…\"",1],
+  ["'Search Options...'","'搜索设置…'",3],
+  ["content=\"Show {label}\"","content=\"显示{label}\"",3],
+  ["content=\"Hide {label}\"","content=\"隐藏{label}\"",3]
+],
+"ui/fe3/sections/system_bar.package":[
+  ["label=\"LEARN\"","label=\"指南\"",1],
+  ["label=\"LADDER\"","label=\"排行榜\"",1],
+  ["label=\"PLINKO\"","label=\"弹珠\"",1],
+  ["label=\"STORE\"","label=\"商城\"",1],
+  ["label=\"Hero List\"","label=\"英雄列表\"",1],
+  ["label=\"Item List\"","label=\"物品列表\"",1],
+  ["tooltip=\"Exit\"","tooltip=\"退出\"",1],
+  ["tooltip=\"Logout\"","tooltip=\"退出登录\"",1],
+  ["tooltip=\"Disconnect\"","tooltip=\"断开连接\"",1],
+  ["tooltip=\"Replays\"","tooltip=\"回放\"",1],
+  ["tooltip=\"Stats DEBUG\"","tooltip=\"数据调试\"",1],
+  ["tooltip=\"AutoPlay\"","tooltip=\"自动播放\"",1],
+  ["tooltip=\"News\"","tooltip=\"公告\"",1],
+  ["tooltip=\"Settings\"","tooltip=\"设置\"",1]
+],
+"ui/fe3/sections/communicator.package":[
+  ["'Search...'","'搜索…'",1]
+],
+"ui/scripts/fe3/communicator.lua":[
+  ["'Search...'","'搜索…'",2]
+],
+"ui/scripts/shared/options_manager.lua":[
+  ["local value, label = next(entry)","local value, label = next(entry)\r\n\t\tif cvar == 'vid_refreshRate' and type(label) == 'string' then\r\n\t\t\tlabel = label:gsub('^Same as Desktop', '与桌面相同')\r\n\t\tend",1]
+],
+"ui/fe3/sections/bottom_bar.package":[
+  ["tooltip=\"Friends\"","tooltip=\"好友\"",1],
+  ["tooltip=\"Messages\"","tooltip=\"消息\"",1],
+  ["tooltip=\"Notifications\"","tooltip=\"通知\"",1]
+],
+"ui/fe3/sections/motd.package":[
+  ["source=\"https://hon-public.juvio.com/motd/remote.zip\" root=\":/remote/cdn/\"","source=\"/preact-remote/dist/index.html\" root=\"/preact-remote/dist/\"",1]
+],
+"ui/fe3/sections/marketplace_announce.package":[
+  ["{cta=GET IT NOW}","{cta=立即获取}",1],
+  ["content=\"DEMO\"","content=\"演示\"",1],
+  ["{cta=DEMO}","{cta=演示}",1],
+  ["content=\"LEVEL\"","content=\"等级\"",1],
+  ["content=\"WHAT'S NEW:\"","content=\"新增内容\"",1],
+  ["label=\"New Visual Effects\"","label=\"全新特效\"",1],
+  ["label=\"New Sound Effects\"","label=\"全新音效\"",1],
+  ["label=\"New Voice Lines\"","label=\"全新配音\"",1],
+  ["label=\"New Animations\"","label=\"全新动画\"",1],
+  ["label=\"New Icons\"","label=\"全新图标\"",1],
+  ["content=\"COMPLETE BUNDLE\"","content=\"完整套装\"",1]
+],
+"ui/fe3/sections/login_form.package":[
+  ["content=\"© 2026 Kongor Studios. All rights reserved.\"","content=\"© 2026 Kongor Studios。保留所有权利。\"",1]
+],
+"ui/fe3/templates/itemlist_templates.package":[
+  ["placeholder=\"Search\"","placeholder=\"搜索\"",1]
+],
+"ui/hd_ui/sections/game_shop_hd_classic_section.package":[
+  ["placeholder=\"Search\"","placeholder=\"搜索\"",1]
+],
+"ui/hd_ui/templates/game_shop_hd_modern_templates.package":[
+  ["placeholder=\"Search\"","placeholder=\"搜索\"",1]
+],
+"ui/hd_ui/templates/vanity_templates.package":[
+  ["placeholder=\"Search\"","placeholder=\"搜索\"",1]
+],
+"ui/fe3/templates/store_featured_templates.package":[
+  ["label=\"VFX\"","label=\"特效\"",1],
+  ["label=\"SFX\"","label=\"音效\"",1]
+],
+"ui/hd_ui/sections/kick_player.package":[
+  ["content=\" Confirm\"","content=\" 确认\"",1]
+],
+"ui/hd_ui/templates/heroframe_templates.package":[
+  ["content=\"LEAVER\"","content=\"已离开\"",1],
+  ["text=\"LEAVER\"","text=\"已离开\"",1]
+],
+"ui/scripts/game/ig_vanity_shop.lua":[
+  ["'0 JADES'","'0 Jade'",1],
+  ["'0 TICKETS'","'0 张券'",1]
+],
+"ui/hd_ui/templates/options_manager_templates.package":[
+  ["content=\"Select In-Game Shop Layout\"","content=\"选择对局内商店布局\"",1],
+  ["content=\"Modern\"","content=\"新版\"",4],
+  ["content=\"Classic\"","content=\"经典\"",4]
+]
+}
