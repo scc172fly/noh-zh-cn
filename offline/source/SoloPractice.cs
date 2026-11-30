@@ -13,11 +13,14 @@ using System.Windows.Forms;
 
 internal static class SoloPractice
 {
-    private const string ProfileName = "hon-zh-cn-offline";
-    private const string EngineFileName = "HoNOfflineEngine.exe";
+    private const string DisplayName = "NoH";
+    private const string BaseModName = "noh";
+    private const string LanguageModName = "noh-zh-cn";
+    private const string ProfileName = LanguageModName + "-offline";
+    private const string EngineFileName = "noh-engine.exe";
     private const int PracticePort = 12235;
     private const uint LoadWithAlteredSearchPath = 8;
-    private const string ModArguments = "-mod \"heroes of newerth;hon-zh-cn;" + ProfileName + "\"";
+    private const string ModArguments = "-mod \"" + BaseModName + ";" + LanguageModName + ";" + ProfileName + "\"";
 
     private static string ProfileDirectory(string root)
     {
@@ -27,7 +30,7 @@ internal static class SoloPractice
     private static bool IsRunConfig(string file)
     {
         Guid id;
-        return file.Length == 45 && file.StartsWith("hon-solo-", StringComparison.Ordinal)
+        return file.Length == 45 && file.StartsWith("noh-solo-", StringComparison.Ordinal)
             && file.EndsWith(".cfg", StringComparison.Ordinal)
             && Guid.TryParseExact(file.Substring(9, 32), "N", out id);
     }
@@ -60,6 +63,36 @@ internal static class SoloPractice
     [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
     private static extern IntPtr GetModuleHandle(string name);
 
+    [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    private static extern bool SetWindowText(IntPtr window, string text);
+
+    private delegate bool WindowCallback(IntPtr window, IntPtr state);
+
+    [DllImport("user32.dll")]
+    private static extern bool EnumWindows(WindowCallback callback, IntPtr state);
+
+    [DllImport("user32.dll")]
+    private static extern uint GetWindowThreadProcessId(IntPtr window, out uint processId);
+
+    [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+    private static extern int GetWindowText(IntPtr window, StringBuilder text, int capacity);
+
+    private static void RefreshEngineWindowTitle(object state)
+    {
+        uint engineProcessId = (uint)state;
+        var title = new StringBuilder(64);
+        EnumWindows(delegate(IntPtr window, IntPtr unused)
+        {
+            uint processId;
+            GetWindowThreadProcessId(window, out processId);
+            if (processId == engineProcessId && GetWindowText(window, title, title.Capacity) > 0
+                && title.ToString() == "Heroes of Newerth")
+                SetWindowText(window, DisplayName);
+            return true;
+        }, IntPtr.Zero);
+    }
+
     [STAThread]
     private static int Main(string[] args)
     {
@@ -83,15 +116,17 @@ internal static class SoloPractice
                     throw new Win32Exception();
 
                 var entry = (EngineEntry)Marshal.GetDelegateForFunctionPointer(address, typeof(EngineEntry));
-                return entry(GetModuleHandle(null));
+                using (var process = Process.GetCurrentProcess())
+                using (var captionTimer = new System.Threading.Timer(RefreshEngineWindowTitle, (uint)process.Id, 0, 500))
+                    return entry(GetModuleHandle(null));
             }
 
             bool isFirst;
-            using (var instance = new Mutex(true, @"Local\HoNRebornOfflineTest", out isFirst))
+            using (var instance = new Mutex(true, @"Local\noh-offline", out isFirst))
             {
                 if (!isFirst)
                 {
-                    MessageBox.Show("地图选择或单机练习已经打开。退出当前练习后即可更换地图。", "HoN 单机练习");
+                    MessageBox.Show("地图选择或单机练习已经打开。退出当前练习后即可更换地图。", DisplayName + " 单机练习");
                     return 0;
                 }
 
@@ -103,7 +138,7 @@ internal static class SoloPractice
         }
         catch (Exception error)
         {
-            MessageBox.Show(error.Message, "HoN 单机练习", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show(error.Message, DisplayName + " 单机练习", MessageBoxButtons.OK, MessageBoxIcon.Error);
             return 1;
         }
     }
@@ -148,7 +183,7 @@ internal static class SoloPractice
             profile = ProfileDirectory(gameRoot);
             logPath = Path.Combine(profile, "console.log");
 
-            Text = "HoN 简体中文单机测试版";
+            Text = DisplayName + " 简体中文单机测试版";
             var windowIcon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath);
             Icon = windowIcon;
             ClientSize = new Size(410, 147);
@@ -188,7 +223,7 @@ internal static class SoloPractice
         {
             try
             {
-                foreach (string mod in new[] { "heroes of newerth", "hon-zh-cn" })
+                foreach (string mod in new[] { BaseModName, LanguageModName })
                 {
                     if (!File.Exists(Path.Combine(gameRoot, mod, "resources0.jz")))
                         throw new FileNotFoundException("找不到游戏或简体中文资源：" + mod);
@@ -217,7 +252,7 @@ internal static class SoloPractice
                 }
 
                 var map = (PracticeMap)maps.SelectedItem;
-                gameConfig = "hon-solo-" + Guid.NewGuid().ToString("N") + ".cfg";
+                gameConfig = "noh-solo-" + Guid.NewGuid().ToString("N") + ".cfg";
                 // The autoexec runs after the engine has loaded the game definitions.
                 File.WriteAllLines(Path.Combine(profile, gameConfig), new[]
                 {
@@ -359,7 +394,7 @@ internal static class SoloPractice
         {
             try
             {
-                foreach (string old in Directory.EnumerateFiles(profile, "hon-solo-*.*"))
+                foreach (string old in Directory.EnumerateFiles(profile, "noh-solo-*.*"))
                 {
                     string configName = Path.GetFileName(Path.ChangeExtension(old, ".cfg"));
                     string extension = Path.GetExtension(old);
